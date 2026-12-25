@@ -154,6 +154,36 @@ for (const date of ['2025-06-09', '2025-06-10', '2026-05-25', '2026-05-26', '202
   checkDay('1962', date, { dayKey: null, sundayKey: 'spiritus-domini', season: 'easter', color: 'red' });
 }
 
+// 1962 weekdays that repeat the Ascension's Mass or the Epiphany's (1962 Missal,
+// pp. 35-38 and 332; Acta Apostolicae Sedis 52, 1960, pp. 617, 710 and 712-713).
+checkDay('1962', '2026-05-15', { title: 'Friday after the Ascension', sundayKey: 'viri-galilaei' });
+checkDay('1962', '2026-05-21', { title: 'Thursday after the Sunday after the Ascension', sundayKey: 'viri-galilaei' });
+checkDay('1962', '2027-01-07', { title: 'Thursday after Epiphany', sundayKey: 'ecce-advenit', color: 'white' });
+checkDay('1962', '2027-01-11', { title: 'Monday of the First Week after Epiphany', sundayKey: 'epiph-1', color: 'white' });
+checkDay('1962', '2027-01-13', { dayKey: 'ecce-advenit', color: 'white' });
+checkDay('1962', '2027-01-15', { sundayKey: 'epiph-1', color: 'green' });
+checkDay('1962', '2027-01-18', { sundayKey: 'epiph-2', color: 'green' });
+// The 1960 reform dropped St. Anacletus (Acta, p. 707).
+checkDay('1962', '2027-07-13', { rank: 'Feria' });
+
+// Martyrs are red, and rose belongs to Gaudete and Laetare Sundays alone.
+for (const calendar of Object.keys(calendars)) {
+  for (let t = Date.UTC(2024, 0, 1); t < Date.UTC(2035, 0, 1); t += 86400000) {
+    const date = new Date(t).toISOString().slice(0, 10);
+    const day = calendars[calendar](date);
+    if (/Martyr/.test(day.title)) checkDay(calendar, date, { color: 'red' });
+    if (day.color === 'rose') checkDay(calendar, date, { isSunday: true });
+  }
+}
+
+// Modern: only Solemnities and Feasts of the Lord replace an Ordinary Time Sunday
+// (Universal Norms on the Liturgical Year and the Calendar, no. 5).
+checkDay('modern', '2027-07-25', { dayKey: 'ot-17', color: 'green' }); // St. James
+checkDay('modern', '2029-11-18', { dayKey: 'ot-33', color: 'green' }); // Dedication of the Basilicas
+checkDay('modern', '2026-06-28', { dayKey: 'ot-13', color: 'green' }); // vigil of Sts. Peter and Paul
+checkDay('modern', '2025-11-09', { dayKey: 'dedication-lateran', color: 'white' });
+checkDay('modern', '2028-07-25', { dayKey: 'common-apostles', color: 'red' }); // St. James on a Tuesday
+
 for (const calendar of Object.keys(calendars)) {
   checkDay(calendar, '2026-04-05', { dayKey: 'resurrexi' }, new Date(2026, 3, 5, 0, 15));
   checkDay(calendar, '2025-11-30', { dayKey: 'ad-te-levavi' }, new Date(2025, 10, 30, 23, 45));
