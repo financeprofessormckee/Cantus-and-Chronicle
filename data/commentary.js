@@ -4,7 +4,7 @@
 // Folded into chant-index.js by tools/build-index.py.
 window.COMMENTARY = {
   "gb1": {
-    "text": "Laudem Domini takes its verse from the very last line of Psalm 145, the psalm's closing act of praise. The Clementine Vulgate ends that verse with the phrase \"in sæculum, et in sæculum sæculi,\" meaning forever and ever, but the chant stops short of it, ending simply with \"nomen sanctum ejus,\" his holy name.",
+    "text": "Laudem Domini takes its verse from the very last line of Psalm 145, the psalm's closing act of praise. The Clementine Vulgate ends that verse with the phrase \"in sæculum, et in sæculum sæculi,\" meaning forever and ever, but the chant stops short of it, ending with \"nomen sanctum ejus,\" his holy name.",
     "source": "Ps. 145:21 (Vulgate numbering Ps. 144:21) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1001": {
@@ -52,11 +52,11 @@ window.COMMENTARY = {
     "source": "Ps. 68:6-7, 36 (Vulgate numbering Ps. 67:6-7, 36) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1027": {
-    "text": "Probasti Domine draws on a single verse of Psalm 17, adding the word \"Dómine\" to the opening line, a word that does not appear in the Vulgate text of that verse. The gradual's versicle then singles out the second clause of the same verse, repeating only the fire imagery: \"Igne me examinásti, et non est invénta in me iníquitas.\" The feast's collect reaches for the same image in the opposite direction, asking God to extinguish the flames of sin in us as he granted blessed Lawrence to overcome the flames of his torments, \"tormentórum suórum incéndia superáre.\"",
+    "text": "Psalm 17:3 speaks of being tried by fire as a metaphor for divine testing of the heart, but on the feast of Lawrence, who was martyred by fire, the phrase carries a more literal weight. The gradual's versicle repeats only the fire clause: \"Igne me examinásti, et non est invénta in me iníquitas.\" The collect for the same Mass draws the same connection openly, asking God to help the faithful extinguish their vices as Lawrence was granted to overcome \"tormentórum suórum incéndia,\" the flames of his torments.",
     "source": "Ps. 17:3 (Vulgate numbering Ps. 16:3) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-08-10 (Missale Romanum formulary)"
   },
   "gb1028": {
-    "text": "Matthew 19:28 answers Peter's question about those who have left everything to follow Christ. The Communion takes Christ's promise of twelve seats and judgment of the twelve tribes for the Common of Apostles.",
+    "text": "Matthew 19:28 is the answer to Peter's question about those who have left everything to follow Christ. The Communion takes Christ's promise of twelve seats and judgment of the twelve tribes and applies it to the Apostles in particular.",
     "source": "Matt. 19:28 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
   },
   "gb103": {
@@ -64,15 +64,15 @@ window.COMMENTARY = {
     "source": "Ps. 5:2 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1031": {
-    "text": "Both verses 7 and 8 of Psalm 124 belong to this gradual, giving it two distinct movements. The respond carries the image of the sparrow freed from the snare, while the following verse, \"Adjutorium nostrum in nomine Domini, qui fecit cælum et terram,\" names the ground of that deliverance: help is in the Lord who made heaven and earth. The psalm's preceding verses, which speak of enemies' teeth and an overpowering torrent, are left aside; the chant enters only at the moment of escape and resolution.",
+    "text": "Anima nostra takes both verses 7 and 8 of Psalm 124:7-8. The image of a sparrow freed from the fowler's snare gives way to the confession that the snare is broken and deliverance has come. The psalm's earlier images of enemies' teeth and an overwhelming torrent are left outside the chant, which begins at the moment of escape.",
     "source": "Ps. 124:7-8 (Vulgate numbering Ps. 123:7-8) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1032": {
-    "text": "Confundantur superbi draws from two verses of Psalm 119, with the verse between them set aside. It takes most of verse 78, then skips verse 79 and moves to the close of verse 80, adding \"in tuis justificationibus, ut non confundar\" while the opening words of that verse, \"Fiat cor meum immaculatum,\" are quietly left out. The Gospel appointed for the Common of a Virgin Martyr, at Matthew 25:1-13, is the parable of the ten virgins.",
+    "text": "Confundantur superbi draws from two verses of Psalm 119. It takes most of verse 78, then moves to the close of verse 80, \"in tuis justificationibus, ut non confundar,\" leaving out that verse's opening words, \"Fiat cor meum immaculatum.\" The Gospel of this Mass, Matthew 25:1-13, is the parable of the ten virgins, and the chant's closing prayer, that I may not be confounded, asks to be spared the shame of the foolish virgins shut out of the wedding feast.",
     "source": "Ps. 119:78, 80 (Vulgate numbering Ps. 118:78, 80) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C6 (Missale Romanum formulary)"
   },
   "gb10326": {
-    "text": "Psalm 139:17 opens in the Vulgate with \"Mihi autem,\" making the line personal to the psalmist: \"But to me, thy friends, O God, are made exceedingly honourable.\" The offertory drops those two opening words and begins instead with \"Nimis honorati sunt amici tui,\" turning a private confession of wonder into a direct proclamation about the apostles. The formulary that pairs this offertory with the Gospel of John 20:24-29 places it beside the scene in which Thomas, absent when the risen Christ first appeared, demands to touch the wounds before he will believe.",
+    "text": "Psalm 139:17 opens in the Vulgate with \"Mihi autem,\" making the line personal to the psalmist: \"But to me, thy friends, O God, are made exceedingly honourable.\" Like the Alleluia, the Offertory drops those two opening words and begins instead with \"Nimis honorati sunt amici tui,\" turning a private confession of wonder into a direct proclamation about the apostles.",
     "source": "Ps. 139:17 (Vulgate numbering Ps. 138:17) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-12-21 (Missale Romanum formulary)"
   },
   "gb1033": {
@@ -80,7 +80,7 @@ window.COMMENTARY = {
     "source": "CPDL ChoralWiki, \"In nomine Jesu a 4 (Jacob Handl)\"; CPDL ChoralWiki, \"In nomine Jesu a 5 (Jacob Handl).\""
   },
   "gb1035": {
-    "text": "Dulcis et rectus Dominus takes its words from Psalm 25, verses 8 and 9, drawn from a prayer whose surrounding verses dwell on sin and the need for pardon. The verses immediately before speak of the sins of youth, and those immediately after ask God to overlook great transgression. The chant sets aside that penitential frame and holds only these two verses about God's sweetness and his teaching of the gentle. It leads into a Gospel, John 19:31-37, in which a soldier opens Christ's side with a lance, the passage that grounds the theology of the Sacred Heart feast.",
+    "text": "Dulcis et rectus Dominus takes its words from Psalm 25, verses 8 and 9, drawn from a prayer whose surrounding verses dwell on sin and the need for pardon. The verses immediately before speak of the sins of youth, and those immediately after ask God to overlook great transgression. The chant sets aside that penitential frame and holds only these two verses about God's sweetness and his teaching of the gentle, then closes by naming the ways in which he guides them.",
     "source": "Ps. 25:8-9 (Vulgate numbering Ps. 24:8-9) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent02-5 (Missale Romanum formulary)"
   },
   "gb1036": {
@@ -112,7 +112,7 @@ window.COMMENTARY = {
     "source": "Chant of the Day (this project's own chant entry)"
   },
   "gb105": {
-    "text": "Confessio et pulchritudo draws a single verse from Psalm 96, a psalm calling all nations to praise God. The verses immediately before it declare that the Lord is to be feared above all gods, and the verses immediately after summon the peoples of the earth to bring offerings into his courts. The offertory lifts just this one still moment of adoration from within that wider movement. Its Latin also differs slightly from the Clementine Vulgate: where the psalm reads sanctimonia, the chant sings sanctitas, a word that tends toward personal holiness rather than ritual consecration.",
+    "text": "Confessio et pulchritudo sets a single verse from Psalm 96: \"Praise and beauty are in his sight: holiness and majesty in his sanctuary.\" The verses that follow it in the psalm call the nations to bring glory and honour to the Lord, to bring sacrifices and come into his courts. That immediate context, a summons to offer and to enter, makes the verse a fitting choice for an Offertory.",
     "source": "Ps. 96:6 (Vulgate numbering Ps. 95:6) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1052": {
@@ -128,11 +128,11 @@ window.COMMENTARY = {
     "source": "Dan. 3:31, 29, 35 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1057": {
-    "text": "Tota pulchra es draws on Canticle of Canticles 4:7, but makes two deliberate changes. Where the Canticle reads \"amica mea\", my love, the chant replaces those words with \"María\", applying the verse directly to the Virgin by name. It also inserts \"originális\", turning the Canticle's unspecified \"macula\" into \"macula originális\", the stain of original sin, sharpening the verse into an explicit statement of the Immaculate Conception.",
+    "text": "Canticle of Canticles 4:7 underlies this chant, but two deliberate changes shape it for the feast. Where the Vulgate reads \"amica mea\" (my love), the chant substitutes \"María\" directly. It also inserts \"originális,\" so the Canticle's unspecific spot becomes the stain of original sin, pointing the verse precisely at the doctrine the feast celebrates.",
     "source": "Cant. 4:7 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1058": {
-    "text": "The Gospel of the day, Luke 15:1-10, ends at exactly the verse this chant quotes, so the two parables of the lost sheep and the lost coin have just been proclaimed when the Communion is sung. The antiphon draws its text from the closing line of that reading, though it compresses the Vulgate slightly. Where Luke 15:10 reads \"gaudium erit coram angelis Dei,\" the chant has \"gaudium est Angelis Dei,\" shifting from future to present tense and placing joy among the angels rather than before them.",
+    "text": "Dico vobis gaudium est quotes Luke 15:10, the closing line of the parable sequence about the lost sheep and lost coin. The antiphon compresses the Vulgate slightly: where Luke reads \"gaudium erit coram angelis Dei,\" the chant has \"gaudium est Angelis Dei,\" shifting from future to present tense and placing joy among the angels rather than before them.",
     "source": "Luke 15:10 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent03-0r (Missale Romanum formulary)"
   },
   "gb106": {
@@ -160,7 +160,7 @@ window.COMMENTARY = {
     "source": "Ps. 98:1 (Vulgate numbering Ps. 97:1) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1079": {
-    "text": "Psalm 27:6 opens with triumph over enemies before turning to the temple offering, but this antiphon takes only the second half of the verse, beginning where the psalmist enters the tabernacle to sacrifice and sing. The wording parts from the Clementine Vulgate: where the psalm has \"hostiam vociferationis,\" a sacrifice of outcry, the antiphon sings \"hostiam jubilatiónis,\" shifting the tone toward joy. The Vulgate verse is in the past tense, \"Circuivi, et immolavi\"; the antiphon moves to \"Circuibo, et immolabo,\" as if the act of offering is still approaching.",
+    "text": "Psalm 27:6 opens with triumph over enemies before turning to the temple offering. This antiphon takes only the second half of the verse, where the psalmist goes round the tabernacle to sacrifice and sing, and both of its changes to the wording point to Communion. The Vulgate's \"hostiam vociferationis,\" a sacrifice of outcry, becomes \"hostiam jubilatiónis,\" a sacrifice of joy. The past tense \"Circuivi, et immolavi,\" I went round and offered, becomes the future \"Circuibo, et immolabo,\" I will go round and offer, as the faithful approach the altar to share in the sacrifice just offered.",
     "source": "Ps. 27:6 (Vulgate numbering Ps. 26:6) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb108": {
@@ -196,8 +196,8 @@ window.COMMENTARY = {
     "source": "Ps. 84:4-5 (Vulgate numbering Ps. 83:4-5) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1091": {
-    "text": "Pater cum essem cum eis takes Christ's prayer that those given to him were kept while he was with them. As he comes to the Father, the Communion continues his request that they remain in the world but be guarded from evil.",
-    "source": "John 17:12-13, 15 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pasc6-0.txt [Officium heading]; Divinum Officium, Pasc6-0 (Missale Romanum formulary)"
+    "text": "Pater cum essem cum eis joins three nonconsecutive verses from John 17: Christ's keeping of those given to him, his return to the Father, and his prayer that they be kept from evil. It is sung after the Ascension.",
+    "source": "John 17:12-13, 15 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
   },
   "gb10950": {
     "text": "Quotiescumque manducabitis panem hunc takes its text from 1 Corinthians 11, the very passage proclaimed as the Epistle earlier in the same Mass. The antiphon draws on verses 26 and 27 precisely, moving from the proclamation that eating and drinking announces the Lord's death until he comes into Paul's warning that eating or drinking unworthily makes one guilty of the body and blood of the Lord. Verse 28, which calls each person to examine themselves before eating, is passed over, so that exhortation rests in the silence after Communion rather than in the sung text.",
@@ -212,15 +212,15 @@ window.COMMENTARY = {
     "source": "Ps. 119:133 (Vulgate numbering Ps. 118:133) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb11": {
-    "text": "Sapientiam Sanctorum draws from two consecutive verses in Ecclesiasticus 44, but reverses their order: verse 15 comes first in the chant, and verse 14 supplies the closing phrase, \"nomen eorum vivit in generationem et generationem,\" their name lives unto generation and generation. The surrounding verses of Ecclesiasticus 44 speak of the seed and children of the holy fathers enduring forever, so the most proclamatory lines were drawn from a longer meditation on inheritance and memory. At this Mass, the Introit leads into a Gospel from Luke 6 that closes with Christ's own promise to the persecuted: \"merces vestra multa est in cœlo,\" your reward is great in heaven.",
+    "text": "Sapientiam Sanctorum draws from two consecutive verses in Ecclesiasticus 44, but reverses their order: verse 15 comes first in the chant, and verse 14 supplies the closing phrase, \"nomen eorum vivit in generationem et generationem,\" their name lives unto generation and generation. The surrounding verses speak of the seed and children of the holy fathers enduring forever. By removing them, the Introit emphasizes the Church as the spiritual children of the martyrs rather than their biological descendants.",
     "source": "Ecclus. 44:15, 14 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C3a (Missale Romanum formulary)"
   },
   "gb1100": {
-    "text": "Scapulis suis takes Psalm 91's sheltering images from verses 4 and 5: wings, trust, and truth as a shield. The communion for the first Sunday of Lent gathers those images into a brief prayer of protection.",
-    "source": "Ps. 91:4-5 (Vulgate numbering Ps. 90:4-5) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
+    "text": "Scapulis suis trusts in God's sheltering wings and in the shield of his truth. The Psalm goes on to name the terror of night and dangers of day, yet keeps the prayer within the safety of God's protection.",
+    "source": "Ps. 91:4-5 (Vulgate numbering Ps. 90:4-5) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Quad1-0.txt [Officium heading]; Divinum Officium, Quad1-0 (Missale Romanum formulary)"
   },
   "gb1103": {
-    "text": "Saint Michael's Alleluia asks for defense in battle before the dreadful judgment. On the feast of Michael, Gabriel, and Raphael, the chant makes that plea a prayer for God's protection.",
+    "text": "Saint Michael's Alleluia asks for defense in battle, that we may not perish at the dreadful judgment. Its opening words, \"Sancte Michael Archangele, defende nos in proelio,\" also begin the prayer to St. Michael that Pope Leo XIII added to the prayers said after every Low Mass.",
     "source": "Chant of the Day (this project's own chant entry)"
   },
   "gb1108": {
@@ -228,7 +228,7 @@ window.COMMENTARY = {
     "source": "Ps. 90:1-2 (Vulgate numbering Ps. 89:1-2) (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"Psalm 90\" (rev. 1323218217)"
   },
   "gb1111": {
-    "text": "Factus est Dominus opens at the midpoint of Psalm 18's verse 19, dropping the first half of that verse entirely. The full Vulgate line includes the enemies coming before the psalmist in the day of affliction, but the Introit sets that dark opening aside and begins where deliverance is already accomplished. The two quoted verses then move straight to being brought forth into a large place, leaving behind the surrounding verses, which explain the psalmist's own righteousness as the reason for rescue.",
+    "text": "Factus est Dominus opens at the midpoint of Psalm 18's verse 19. The full Vulgate line includes the enemies coming before the psalmist in the day of affliction, but the Introit sets that dark opening aside and begins where deliverance is already accomplished. The two quoted verses then move straight to being brought forth into a large place, leaving behind the surrounding verses, which explain the psalmist's own righteousness as the reason for rescue.",
     "source": "Ps. 18:19-20 (Vulgate numbering Ps. 17:19-20) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1115": {
@@ -268,8 +268,8 @@ window.COMMENTARY = {
     "source": "Ps. 85:2 (Vulgate numbering Ps. 84:2) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Adv3-0 (Missale Romanum formulary); Wikipedia, \"Gaudete Sunday\" (rev. 1343206205)"
   },
   "gb1134": {
-    "text": "Vovete et reddite calls those gathered around the Lord to make vows and bring gifts, before the Lord who is terrible with kings. Psalm 76 places that offering beside praise from human thought and God's judgment to save the meek, turning the Communion into a reverent act of surrender.",
-    "source": "Ps. 76:12-13 (Vulgate numbering Ps. 75:12-13) (Douay-Rheims; Latin from the Clementine Vulgate)"
+    "text": "Psalm 76 praises the God who broke the bow, the shield, and the sword, and who rose in judgment to save the meek of the earth. Its last two verses, the text of this Communion, tell all who are around him to pay their vows and bring him gifts. The faithful have just offered their gifts at the altar, and as this chant is sung they receive the Lord himself in return.",
+    "source": "Ps. 76:12-13 (Vulgate numbering Ps. 75:12-13) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent17-0.txt [Officium heading]; Divinum Officium, Pent17-0 (Missale Romanum formulary)"
   },
   "gb1136": {
     "text": "Omnes gentes plaudite manibus, the antiphon of this Introit, draws its words from Psalm 47 (46 in the Vulgate numbering). Its melody survives with musical notation in the tenth-century antiphonary Codex Einsiedeln 121, one of the oldest sources to preserve a Gregorian melody in readable neumes. The same psalm's exuberant call for \"all peoples\" to clap their hands anchors the Ascension liturgy in several rites, and inspired Giovanni Gabrieli's sixteen-voice polychoral setting, published in his 1597 Symphoniae sacrae.",
@@ -280,8 +280,8 @@ window.COMMENTARY = {
     "source": "Ps. 98:3 (Vulgate numbering Ps. 97:3) (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"Chant Noël: Chants for the Holiday Season\" (rev. 1269226005)"
   },
   "gb1140": {
-    "text": "Unusually for an Introit, this text isn't drawn from Scripture: it's two lines lifted from Sedulius's 5th-century Latin poem Carmen Paschale (Book II, lines 63-64), adapted in the late Middle Ages to enrich a Marian chant repertoire that was otherwise thin. By tradition it is sung to the same melody as the Introit for Epiphany.",
-    "source": "Liturgia Latina blog, \"Our Lady on Saturday.\""
+    "text": "Like the Introit for the Visitation, this Introit takes its text from the poet Sedulius instead of from Scripture, using two lines of his 5th-century Carmen Paschale. By tradition it is sung to the same melody as the Epiphany Introit \"Ecce advenit,\" pairing two texts about a newborn King's universal rule. A polyphonic setting was published by the contemporary composer Robert Hugill.",
+    "source": "Liturgia Latina blog, \"Our Lady on Saturday\"; CPDL ChoralWiki, \"Salve, sancta parens (Robert Hugill).\""
   },
   "gb1141": {
     "text": "Ne timeas, Zacharia draws words from three verses of Luke 1 rather than quoting any single one of them. The angel's opening address in verse 13 is followed by the promise that John will be great before the Lord and filled with the Holy Spirit, which Luke does not give until verse 15, and between those two the chant quietly passes over verse 14's line that Zachary himself shall have joy and gladness, along with verse 15's detail that John shall drink no wine nor strong drink. The Gospel sung at the same Mass picks up the story from Luke 1:5, so the assembly hears the angel's announcement first as this Introit and then again, in its fuller narrative setting, during the Gospel.",
@@ -304,7 +304,7 @@ window.COMMENTARY = {
     "source": "Luke 4:22 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1154": {
-    "text": "Beatus servus draws its text from the closing verses of the Gospel sung at this Mass, Matthew 24:42-47, which moves from the command to watch through the parable of the faithful servant. The antiphon quotes those final two verses, but with one quiet change: where the Vulgate reads \"invenerit sic facientem,\" finding the servant doing so, the chant substitutes \"invenerit vigilantem,\" finding him watching. That single word draws the parable's closing promise of reward back into contact with the command to keep vigil that opens the passage.",
+    "text": "Beatus servus draws its text from the closing verses of the Gospel sung at this Mass, Matthew 24:42-47, which moves from the command to watch through the parable of the faithful servant. The antiphon quotes those final two verses with one change. Where the Vulgate reads \"invenerit sic facientem,\" finding the servant doing so, the chant substitutes \"invenerit vigilantem,\" finding him watching. That small change loops the antiphon back to the command to keep vigil.",
     "source": "Matt. 24:46-47 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C4d (Missale Romanum formulary)"
   },
   "gb1163": {
@@ -316,11 +316,11 @@ window.COMMENTARY = {
     "source": "Ps. 86:1, 2-3 (Vulgate numbering Ps. 85:1, 2-3) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1168": {
-    "text": "Set as a polyphonic Introit by Heinrich Isaac in his Choralis Constantinus (Nuremberg, Formschneider, 1550). The same words are also shared with a responsory for the Office of the Dead, and in that guise were set by Hernando Franco — chapelmaster of Mexico City Cathedral (1575-85) — in what one modern study identifies as the first polyphonic composition for the dead written in early colonial America.",
+    "text": "Heinrich Isaac set this Introit polyphonically in his Choralis Constantinus (Nuremberg, Formschneider, 1550). The same words are shared with a responsory for the Office of the Dead, and in that form they were set by Hernando Franco, chapelmaster of Mexico City Cathedral from 1575 to 1585. One modern study identifies his setting as the first polyphonic composition for the dead written in early colonial America.",
     "source": "CPDL ChoralWiki, \"Circumdederunt me (Heinrich Isaac)\"; Javier Marín López, \"Hernando Franco's Circumdederunt me: The First Piece for the Dead in Early Colonial America.\""
   },
   "gb1169": {
-    "text": "Universi qui te exspectant draws from two consecutive verses of Psalm 25, trimming each one. Verse 3 reads in full, \"Neither let my enemies laugh at me: for none of them that wait on thee shall be confounded\"; the chant keeps only the second half, the promise of consolation, and drops the reference to enemies entirely. Verse 4 opens with an imprecation, \"Let all them be confounded that act unjust things without cause,\" before turning to the prayer for guidance, and the chant omits that imprecation, beginning only where the psalm turns toward God.",
+    "text": "Psalm 25 verse 3 opens with a petition that enemies not mock the psalmist, but the Gradual sets that aside and draws only the confident second clause: none of them that wait on thee shall be confounded. Verse 4 similarly begins with a curse on the unjust, and the Gradual again leaves that behind, taking only the prayer to be shown the Lord's ways and taught his paths. Both times, the compiler chose supplication and trust and let the adversarial language go.",
     "source": "Ps. 25:3, 4 (Vulgate numbering Ps. 24:3, 4) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb117": {
@@ -332,11 +332,11 @@ window.COMMENTARY = {
     "source": "Chant Café, \"The Changing Moods in the Chants for Palm Sunday\"; New Liturgical Movement, coverage of the 1955 Holy Week reform."
   },
   "gb1173": {
-    "text": "Timebunt gentes looks toward a Lord whose name is feared by nations and whose glory kings behold. Psalm 102 follows this vision with God's rebuilding of Sion and regard for the prayer of the humble, holding majesty and mercy together.",
-    "source": "Ps. 102:16-17 (Vulgate numbering Ps. 101:16-17) (Douay-Rheims; Latin from the Clementine Vulgate)"
+    "text": "Timebunt gentes takes Psalm 102's vision of nations fearing the Lord's name and earthly kings his glory. Its verse names the Lord's building of Sion and his appearing in glory, holding both declarations together.",
+    "source": "Ps. 102:16-17 (Vulgate numbering Ps. 101:16-17) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Epi3-0.txt [Officium heading]; Divinum Officium, Epi3-0 (Missale Romanum formulary)"
   },
   "gb1175": {
-    "text": "This Introit — Psalm 2's declaration “You are my Son, this day have I begotten you” — opens the Church's oldest Christmas liturgy, the Mass at Midnight, traditionally celebrated by the Pope at Rome's Basilica of Saint Mary Major beside the relic of the Holy Crib, a practice tracing back to Pope Sixtus III (r. 432–440).",
+    "text": "Dominus dixit ad me takes its text from Psalm 2, “You are my Son, this day have I begotten you.” It opens the Church's oldest Christmas liturgy, the Mass at Midnight. The Pope traditionally celebrated that Mass at Rome's Basilica of Saint Mary Major, beside the relic of the Holy Crib. The practice traces back to Pope Sixtus III (r. 432–440).",
     "source": "Basilica of Saint Mary Major official site; Wikipedia, “Midnight Mass.”"
   },
   "gb1176": {
@@ -368,7 +368,7 @@ window.COMMENTARY = {
     "source": "Apoc. 3:21 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry); Divinum Officium, Sancti-06-05 (Missale Romanum formulary)"
   },
   "gb1192": {
-    "text": "Confitemini et invocate joins praise with proclamation: give thanks to the Lord, call upon his name, and make his deeds known among the nations. The Alleluia turns remembered mercy into public witness.",
+    "text": "Psalm 105 opens by calling on Israel to thank the Lord and to \"declare his deeds among the Gentiles.\" The Alleluia sings that verse just before the Gospel, in which God's word is proclaimed to the nations.",
     "source": "Ps. 105:1 (Vulgate numbering Ps. 104:1) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1194": {
@@ -376,7 +376,7 @@ window.COMMENTARY = {
     "source": "Ps. 92:2 (Vulgate numbering Ps. 91:2) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C4a.txt [Officium heading]; Divinum Officium, Commune/C4a (Missale Romanum formulary)"
   },
   "gb1198": {
-    "text": "Dies irae moves from the trumpet that summons creation before the Judge to the speaker's plea for mercy and pardon. Its last prayer asks Jesus to grant rest to the dead, which gives the Mass for the Dead its final word.",
+    "text": "The Dies irae imagines the day when the Judge comes, the dead rise, and the hidden book is opened. Its prayer moves from fear and contrition to a plea for pardon, ending with the request that the dead be given rest.",
     "source": "Chant of the Day (this project's own chant entry)"
   },
   "gb1199": {
@@ -384,7 +384,7 @@ window.COMMENTARY = {
     "source": "Wikipedia, \"Requiem (Berlioz)\" (rev. 1371621694)"
   },
   "gb1201": {
-    "text": "Qui sequitur me draws from a single verse, John 8:12, but drops the opening words of that verse. Where the Gospel reads \"Ego sum lux mundi: qui sequitur me, non ambulat in tenebris, sed habebit lumen vitæ,\" the chant omits \"I am the light of the world\" entirely and begins with the conditional promise that follows, placing the follower, rather than Christ's self-declaration, at the centre of what is sung.",
+    "text": "Qui sequitur me draws from John 8:12 but drops the opening words of the verse. Where the Gospel reads \"Ego sum lux mundi: qui sequitur me, non ambulat in tenebris, sed habebit lumen vitæ,\" the chant omits \"I am the light of the world\" and begins with the promise that follows. The martyr followed Christ to death and now holds the light of life the verse promises.",
     "source": "John 8:12 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1203": {
@@ -396,7 +396,7 @@ window.COMMENTARY = {
     "source": "Ps. 8:2 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Nat2-0 (Missale Romanum formulary)"
   },
   "gb1206": {
-    "text": "Psalm 8 opens its sixth verse with the words \"Minuisti eum paulominus ab angelis,\" he was made a little less than the angels, but the Gradual passes over that phrase and begins in the middle of the verse, with the crowning in glory and honor. The psalm continues in verse 8 with all things subjected under his feet, sheep and oxen and the beasts of the field, and that too is left aside. What remains is a compact two-clause arc: crown, then dominion over God's works, drawn from a psalm addressed to humankind and applied here to a martyr bishop.",
+    "text": "Psalm 8 opens its sixth verse with the words \"Minuisti eum paulominus ab angelis,\" he was made a little less than the angels, but the Gradual passes over that phrase and begins in the middle of the verse, with the crowning in glory and honor. The psalm continues in verse 8 with all things subjected under his feet, sheep and oxen and the beasts of the field. What remains is a compact two-clause arc: crown, then dominion over God's works, drawn from a psalm addressed to humankind and applied here to a martyr bishop.",
     "source": "Ps. 8:6-7 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1209": {
@@ -436,19 +436,19 @@ window.COMMENTARY = {
     "source": "Ps. 29:10, 11 (Vulgate numbering Ps. 28:10, 11) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1230": {
-    "text": "Oculi omnium sets Psalm 145's verses about food given in due season and every living creature filled with blessing. The same Latin text was also set as a three-voice motet by Pierre Moulu, a composer active in France and associated with the royal chapel and Meaux Cathedral.",
-    "source": "Ps. 145:15-16 (Vulgate numbering Ps. 144:15-16) (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"Pierre Moulu\" (rev. 1258601544)"
+    "text": "Oculi omnium in te sperant sets two consecutive verses of Psalm 145. In the first, creatures wait upon the Lord for food, and in the second he opens his hand to fill them with blessing. Sung between the Epistle and the Gospel, the Gradual places that prayer for food right before the faithful are fed with the word of God.",
+    "source": "Ps. 145:15-16 (Vulgate numbering Ps. 144:15-16) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent01-4.txt [Officium heading]; Divinum Officium, Pent01-4 (Missale Romanum formulary)"
   },
   "gb1231": {
-    "text": "Psalm 145 opens verse 10 with all creation giving praise, \"Let all thy works, O Lord, praise thee,\" before turning to the saints. This Introit drops that first half entirely, beginning instead with the saints alone, then borrows only the first clause of verse 11, setting aside its continuation, \"et potentiam tuam loquentur,\" they shall tell of thy power. Two verses are drawn down to a single beam of attention on the saints and their proclamation of God's kingdom, fitting for a feast in their honor.",
+    "text": "Psalm 145 opens verse 10 with all creation giving praise, \"Let all thy works, O Lord, praise thee,\" before turning to the saints. This Introit drops that first half entirely, beginning instead with the saints alone, then ends verse 11 early, using only \"gloriam regni tui dicent,\" they shall speak of the glory of thy kingdom. The Introit thus focuses on the saints and their proclamation of God's kingdom through their witness.",
     "source": "Ps. 145:10-11 (Vulgate numbering Ps. 144:10-11) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1232": {
-    "text": "Respice Domine gathers Psalm 74's pleas for the covenant, the poor, and the servants who bear reproach. The thirteenth Sunday Gospel ends when one healed man returns to give glory to God, so the Gradual's appeal stands within a day of remembered mercy.",
+    "text": "Respice Domine takes its pleas from Psalm 74, asking God to look upon his covenant and not to forget the souls of his poor. The day's Gospel ends with Christ healing ten lepers who had cried out for mercy. God remembered all ten, and yet nine of them forgot him. Only a Samaritan came back to give thanks.",
     "source": "Ps. 74:20, 19, 22 (Vulgate numbering Ps. 73:20, 19, 22) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent13-0.txt [Officium heading]; Divinum Officium, Pent13-0 (Missale Romanum formulary)"
   },
   "gb1235": {
-    "text": "Psalm 25 (24 in the Vulgate numbering), which supplies this Introit's plea to \"look upon me, and have mercy,\" is an acrostic in the original Hebrew: each verse begins with a successive letter of the alphabet, a mnemonic structure shared by only a handful of psalms. A few lines further into the same psalm also furnish the Introit for the Third Sunday in Lent in the older Roman rite, so the two Sundays' chants are close neighbors within a single acrostic poem.",
+    "text": "Psalm 25 (24 in the Vulgate numbering), which supplies this Introit's plea to \"look upon me, and have mercy,\" is an acrostic in the original Hebrew: each verse begins with a successive letter of the alphabet, a mnemonic structure shared by only a handful of psalms. A few lines further into the same psalm also furnish the Introit for the Third Sunday in Lent in the older Roman rite, so the two Sundays' chants are close neighbors.",
     "source": "propria.org, “The Third Sunday in Lent”; USCCB, Psalm 25."
   },
   "gb1236": {
@@ -472,7 +472,7 @@ window.COMMENTARY = {
     "source": "Ps. 95:1 (Vulgate numbering Ps. 94:1) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1249": {
-    "text": "Posuisti Domine draws from Psalm 21:4, but takes only the second half of the verse. The full verse in the Douay-Rheims reads: \"For thou hast prevented him with blessings of sweetness: thou hast set on his head a crown of precious stones.\" The chant carries only the crown image, leaving the opening clause aside. The chant text also reads \"super caput ejus\" where the Clementine Vulgate has \"in capite ejus,\" a small but deliberate variation in the Latin.",
+    "text": "Posuisti Domine draws from Psalm 21:4 but takes only the second half of the verse. The full verse in the Douay-Rheims reads: \"For thou hast prevented him with blessings of sweetness: thou hast set on his head a crown of precious stones.\" The chant carries only the crown image, allowing the crown to refer to the crown of martyrdom won by today's saint. The chant text also reads \"super caput ejus\" where the Clementine Vulgate has \"in capite ejus.\"",
     "source": "Ps. 21:4 (Vulgate numbering Ps. 20:4) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1254": {
@@ -524,7 +524,7 @@ window.COMMENTARY = {
     "source": "Is. 56:7 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb128": {
-    "text": "Christ the King is a young feast, instituted by Pope Pius XI only in 1925, so its Introit has no medieval pedigree of its own: its melody was newly adapted from an older chant, \"Dum sanctificatus fuero\" — the very Introit this app uses for the Pentecost Vigil Mass.",
+    "text": "Christ the King is a young feast, instituted by Pope Pius XI only in 1925, so its Introit has no medieval pedigree of its own. Its melody was newly adapted from an older chant, \"Dum sanctificatus fuero,\" the very Introit this app uses for the Pentecost Vigil Mass.",
     "source": "MusicaSacra Church Music Forum, \"Dignus est Agnus\" (citing Dom Johner); chantblog, \"The Introit for the Solemnity of Christ the King: Dignus Est Agnus.\""
   },
   "gb1282": {
@@ -532,7 +532,7 @@ window.COMMENTARY = {
     "source": "Matt. 2:20 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1289": {
-    "text": "Benedictus es draws from Daniel 3:52, the opening line of a canticle sung by three men inside a fiery furnace after the flames left them unharmed. The chant takes only the first clause of the verse, setting aside the second: \"and blessed is the holy name of thy glory: and worthy to be praised and exalted above all, in all ages.\" The verse belongs to a passage that St. Jerome noted was absent from the Hebrew text in his time but present in the Greek manuscripts and received by the Church as canonical scripture in her liturgy.",
+    "text": "Daniel 3:52 is longer than what appears in this chant. The full verse continues: \"et laudabilis, et gloriosus, et superexaltatus in sæcula. Et benedictum nomen gloriæ tuæ sanctum: et laudabile, et superexaltatum in omnibus sæculis.\" The chant keeps only its opening words. Those words were first spoken inside a furnace: Daniel 3:51 shows the three young men, just rescued from the flames by an angel, breaking into praise together before a pagan king.",
     "source": "Dan. 3:52 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1290": {
@@ -544,7 +544,7 @@ window.COMMENTARY = {
     "source": "Gal. 3:27 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
   },
   "gb1294": {
-    "text": "Joins this app's own family of Sundays named for their Introit's opening word (Judica, Laetare, Gaudete, Jubilate): this is \"Reminiscere Sunday,\" so called because its Introit begins \"Reminiscere miserationum tuarum, Domine\" (\"Remember, O Lord, your mercies\"), from Psalm 25 (24 in the Vulgate numbering).",
+    "text": "Like the other Sundays named for their Introit's opening word (Judica, Laetare, Gaudete, Jubilate), Reminiscere Sunday takes its name from the Introit \"Reminiscere miserationum tuarum, Domine\" (\"Remember, O Lord, your mercies\"), from Psalm 25.",
     "source": "joyfilledfamily.com, \"REMINISCERE {Second Sunday in Lent}.\""
   },
   "gb1296": {
@@ -556,11 +556,11 @@ window.COMMENTARY = {
     "source": "Ps. 9:20, 4 (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"Exsurge Domine\" (rev. 1372857273)"
   },
   "gb13": {
-    "text": "This Introit's summons for \"all the earth\" to sing God's praise comes from Psalm 66 (65 in the Vulgate numbering), a communal hymn of thanksgiving whose universal scope suited Epiphany's theme of a light for every nation: before the 1970 calendar reform folded most of the year into \"Ordinary Time,\" the same chant served as the Introit for the Second Sunday after Epiphany. Its Mode IV melody lingers over \"adoret\" and \"nomini,\" the two words carrying the verse's invitation to worship.",
+    "text": "This Introit's summons for \"all the earth\" to sing God's praise comes from Psalm 66 (65 in the Vulgate numbering), a communal hymn of thanksgiving whose universal scope suited Epiphany's theme of a light for every nation. Before the 1970 calendar reform folded most of the year into \"Ordinary Time,\" the same chant served as the Introit for the Second Sunday after Epiphany. Its Mode IV melody lingers over \"adoret\" and \"nomini,\" the two words carrying the verse's invitation to worship.",
     "source": "chantblog, “The Introit for the Second Sunday after Epiphany: Omnis terra.”"
   },
   "gb130": {
-    "text": "Nimis honorati sunt draws its verse from Psalm 139:17, but trims the opening words. The psalm's own line begins \"Mihi autem,\" meaning \"But to me,\" making it a personal confession of wonder at God's friends. The chant drops those two words, so what was an individual's aside becomes a direct proclamation addressed to God.",
+    "text": "Nimis honorati sunt draws its verse from Psalm 139:17, but trims the opening words. The psalm's own line begins \"Mihi autem,\" meaning \"But to me,\" making it a personal confession of wonder at God's friends. The chant drops those two words, so what was an individual's aside becomes a direct proclamation to God about his apostles.",
     "source": "Ps. 139:17 (Vulgate numbering Ps. 138:17) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1301": {
@@ -568,15 +568,15 @@ window.COMMENTARY = {
     "source": "Matt. 25:4-6 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C6b (Missale Romanum formulary)"
   },
   "gb1302": {
-    "text": "Anima nostra draws its verse from Psalm 124:7, which the psalm pairs with a second verse: \"Our help is in the name of the Lord, who made heaven and earth.\" The chant stops before that line, letting the image of the broken snare stand on its own, without the explanatory turn that follows it in the psalm.",
+    "text": "Anima nostra draws its verse from Psalm 124:7, which the psalm pairs with a second verse: \"Our help is in the name of the Lord, who made heaven and earth.\" The chant stops before that line, letting the image of the broken snare stand on its own.",
     "source": "Ps. 124:7-8 (Vulgate numbering Ps. 123:7-8) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1303": {
-    "text": "Benedictus sit Deus Pater blesses the Father, the only-begotten Son, and the Holy Spirit for divine mercy. Tobias calls the faithful to bless the God of heaven for mercy shown to them; the Offertory gives that praise a threefold form.",
-    "source": "Tob. 12:6 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent01-0.txt [Officium heading]; Divinum Officium, Pent01-0 (Missale Romanum formulary)"
+    "text": "Tobit 12:6 calls the faithful to bless God before all who live. Benedictus sit Deus Pater receives that blessing as praise of the Father, Son, and Holy Spirit for mercy.",
+    "source": "Tob. 12:6 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
   },
   "gb1308": {
-    "text": "Speciosus forma draws its respond and verse from Psalm 45, but reverses the order in which they appear there. The psalm's verse 2, beginning \"Eructavit cor meum,\" comes before verse 3, \"Speciosus forma,\" yet the Gradual opens with verse 3 and sets verse 2 as its verse. The chant also stops short of the full text of verse 3: the Douay-Rheims reads, \"Thou art beautiful above the sons of men: grace is poured abroad in thy lips; therefore hath God blessed thee for ever,\" but the closing clause, \"therefore hath God blessed thee for ever,\" is not included.",
+    "text": "Speciosus forma draws its two verses from Psalm 45 in reverse order, opening the respond with verse 3, \"Speciosus forma prae filiis hominum,\" then stepping back to verse 2, \"Eructavit cor meum verbum bonum,\" for the versicle. The respond also breaks off before the end of verse 3: the psalm's line continues \"propterea benedixit te Deus in aeternum,\" therefore hath God blessed thee for ever, but the gradual leaves that phrase aside.",
     "source": "Ps. 45:3, 2 (Vulgate numbering Ps. 44:3, 2) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1317": {
@@ -588,11 +588,11 @@ window.COMMENTARY = {
     "source": "Ps. 71:16-17, 18 (Vulgate numbering Ps. 70:16-17, 18) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1319": {
-    "text": "Constitues eos principes draws from Psalm 45, verses 17 and 18, but takes only the second half of verse 17 and runs into verse 18, leaving aside the closing doxology, \"propterea populi confitebuntur tibi in æternum, et in sæculum sæculi.\" That trimmed text turns a royal wedding psalm into a direct acclamation of Peter and Paul as princes over all the earth. The Gospel of the Vigil Mass then supplies the moment behind that title, the passage in Matthew 16 where Christ tells Peter, \"et tibi dabo claves regni cœlórum.\"",
+    "text": "Constitues eos principes draws from Psalm 45, verses 17 and 18, but takes only the second half of verse 17 and runs into verse 18, leaving aside the closing doxology, \"propterea populi confitebuntur tibi in æternum, et in sæculum sæculi.\" That trimmed text turns a royal wedding psalm into a direct acclamation of Peter and Paul as princes over all the earth.",
     "source": "Ps. 45:17-18 (Vulgate numbering Ps. 44:17-18) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C4b (Missale Romanum formulary)"
   },
   "gb132": {
-    "text": "As the Introit for the First Sunday of Advent, this chant opens not just the liturgical year but the entire Graduale Romanum — the first chant on the first page of the medieval chant books, a place of honor still marked today: the modern Graduale Novum edition stamps this Introit's opening notes in gold on its front cover.",
+    "text": "Ad te levávi is the Introit for the First Sunday of Advent, and so it opens not only the liturgical year but the entire Graduale Romanum, standing as the first chant on its first page. The modern Graduale Novum edition stamps this Introit's opening notes in gold on its front cover.",
     "source": "PrayTell blog, “Introitus: 1st Sunday of Advent.”"
   },
   "gb1320": {
@@ -600,27 +600,27 @@ window.COMMENTARY = {
     "source": "Church Music Association of America, Simple English Propers commentary, \"Introit: The Sacred Heart of Jesus, Cogitationes Cordis eius.\""
   },
   "gb1321": {
-    "text": "Under its variant title Sederunt principes, this same text was set polyphonically by the Notre-Dame composer Pérotin (c. 1160-1230) as one of only a handful of surviving organa quadrupla — four-voice polyphony, among the most complex music written anywhere in Europe up to that point.",
+    "text": "Under its variant title Sederunt principes, this same text was set by the Notre-Dame composer Pérotin (c. 1160-1230). His setting is one of only a handful of surviving organa quadrupla, which are written in four voices. They were among the most complex music written anywhere in Europe up to that point.",
     "source": "chantblog, \"Sederunt principes (Pérotin)\"; chantblog, \"The Introit for St. Stephen: Etenim sederunt.\""
   },
   "gb1328": {
-    "text": "Sperent in te omnes draws from three consecutive verses of Psalm 9, shaped carefully by the compiler. From verse 12, the phrase \"annuntiate inter gentes studia ejus\" is dropped, and from verse 13 the opening clause, \"quoniam requirens sanguinem eorum recordatus est,\" is also dropped, leaving a continuous plea of trust. The chant closes with one further change: where the Vulgate of verse 13 reads \"non est oblitus clamorem pauperum,\" he has not forgotten the cry of the poor, the offertory text substitutes \"orationem pauperum,\" the prayer of the poor.",
+    "text": "Sperent in te omnes draws from three consecutive verses of Psalm 9, but reshapes them by omission and one substitution. From verse 12, it sets aside the call to proclaim God's deeds among the nations. From verse 13, it keeps only the closing phrase, leaving behind \"requirens sanguinem eorum recordatus est.\" In that same closing phrase, the psalm's \"clamorem pauperum\" becomes \"oratiónem páuperum,\" quietly turning the poor man's cry into his prayer.",
     "source": "Ps. 9:11-13 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1329": {
-    "text": "Ad te levavi oculos meos turns the eyes of servants and handmaid toward the Lord until he shows mercy. Psalm 123 calls this prayer one of affliction with confidence in God, and the 3rd Sunday of Lent Tract lets that patient dependence unfold in several verses.",
-    "source": "Ps. 123:1-3 (Vulgate numbering Ps. 122:1-3) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
+    "text": "Psalm 123 begins by lifting the eyes toward the one who dwells in heaven. Psalm 123:2 compares that waiting to servants watching their masters' hands, until the prayer reaches its repeated plea for mercy.",
+    "source": "Ps. 123:1-3 (Vulgate numbering Ps. 122:1-3) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Quad3-0.txt [Officium heading]; Divinum Officium, Quad3-0 (Missale Romanum formulary)"
   },
   "gb133": {
-    "text": "The day's Gospel reading ends at Luke 1:68, the moment Zachary's tongue is loosed and he begins to praise God. The Communion antiphon draws from verse 76, part of the canticle Zachary sang immediately after, addressing the newborn child directly. It quotes that single verse and stops there, omitting the lines that follow about the remission of sins and the mercy of God.",
+    "text": "Tu puer propheta draws from Luke 1:76, part of the canticle Zachary sang after the birth of his son. It quotes that single verse and stops there, omitting the lines that follow about the remission of sins and the mercy of God.",
     "source": "Luke 1:76 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-06-24 (Missale Romanum formulary)"
   },
   "gb1333": {
-    "text": "Filiae regum draws its text from Psalm 45, verse 10, but that verse sits mid-sentence in the psalm. Verse 9 ends with the daughters of kings as the subject of a verb meaning \"have delighted thee,\" and verse 10 completes that thought before turning to the queen at the king's right hand. The offertory lifts its words from that joint, so \"Filiae regum in honore tuo\" opens the chant as a declaration in its own right, rather than as the conclusion of the thought begun in the verse before.",
+    "text": "Filiae regum draws its text from Psalm 45, verse 10, but that verse sits mid-sentence in the psalm. Verse 9 ends with the daughters of kings as the subject of a verb meaning \"have delighted thee,\" and verse 10 completes that thought before turning to the queen at the king's right hand. The offertory lifts its words from that pivot, so \"Filiae regum in honore tuo\" opens the chant as a declaration about today's virgin saint.",
     "source": "Ps. 45:10 (Vulgate numbering Ps. 44:10) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1337": {
-    "text": "Amen dico vobis draws from two consecutive verses of Matthew 19 but weaves them together selectively. It opens with the beginning of verse 28 and then moves directly to the closing promise of verse 29, passing over the vision of the apostles seated on twelve thrones judging the twelve tribes of Israel. Verse 29 in Matthew lists each thing abandoned, \"house, or brethren, or sisters, or father, or mother, or wife, or children, or lands\"; the chant replaces the whole enumeration with omnia, \"all things.\" Where verse 29 speaks of \"every one\" in the third person singular, the chant carries the second-person address from verse 28 all the way through, so the promise lands directly on those who are singing.",
+    "text": "Amen dico vobis weaves together two consecutive verses of Matthew 19, opening with the beginning of verse 28 and moving directly to the closing promise of verse 29. Verse 29 lists each thing abandoned, \"house, or brethren, or sisters, or father, or mother, or wife, or children, or lands,\" and the chant replaces the whole list with omnia, \"all things.\" Where verse 29 speaks of \"every one\" in the third person, the chant carries the second-person address of verse 28 all the way through, making the promise one directed toward the Confessor.",
     "source": "Matt. 19:28-29 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1338": {
@@ -668,15 +668,15 @@ window.COMMENTARY = {
     "source": "Matt. 2:18 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-12-28 (Missale Romanum formulary)"
   },
   "gb1363": {
-    "text": "Vir erat presents Job as simple, upright, fearing God, and avoiding evil, then recounts Satan's request to test him. Job's opening chapter places this trial under God's permission, inviting the hearer to hold fidelity amid suffering.",
-    "source": "Job 1:1 (Douay-Rheims; Latin from the Clementine Vulgate)"
+    "text": "Vir erat in terra Hus takes Job's opening description of a man who is \"simple and upright, and fearing God,\" and then tells of his trial. During the Offertory the priest washes his hands with the words of Psalm 26, \"I will wash my hands among the innocent,\" and prays to be redeemed as one who has walked in innocence. The chant describes in Job the uprightness the priest is asking for before he offers the sacrifice.",
+    "source": "Job 1:1 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent21-0.txt [Officium heading]; Divinum Officium, Pent21-0 (Missale Romanum formulary)"
   },
   "gb1366": {
     "text": "Dicit Dominus Petro opens with words not found in John's Gospel: the scripture moves straight from Jesus asking Peter three times whether he loves him into the prophecy, but the Introit names the speaker and the one addressed before the prophecy begins. The chant draws on John 21:18-19, yet stops before the closing words of that passage, which in the Vulgate continue with \"dicit ei: Sequere me,\" Christ's command to Peter to follow him.",
     "source": "John 21:18-19 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1374": {
-    "text": "Psalm 37, verses 30 and 31, supply the text, but the introit stops before the end of verse 31. The full verse reads: \"Lex Dei ejus in corde ipsius, et non supplantabuntur gressus ejus,\" the law of his God is in his heart, and his steps shall not be supplanted. The final clause is left aside, and the antiphon closes on the image of the law dwelling in the heart. The Gospel of the day then opens, in Matthew 5:13-19, with Christ addressing his disciples: \"Vos estis sal terrae,\" you are the salt of the earth.",
+    "text": "Psalm 37, verses 30 and 31, supply the text, but the introit truncates verse 31. The full verse reads: \"Lex Dei ejus in corde ipsius, et non supplantabuntur gressus ejus,\" the law of his God is in his heart, and his steps shall not be supplanted. The antiphon closes on the image of the law dwelling in the confessor's heart. The Gospel of the day then opens, in Matthew 5:13-19, with Christ addressing not just his disciples but all confessors: \"Vos estis sal terrae,\" you are the salt of the earth.",
     "source": "Ps. 37:30-31 (Vulgate numbering Ps. 36:30-31) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C4a (Missale Romanum formulary)"
   },
   "gb1377": {
@@ -688,8 +688,12 @@ window.COMMENTARY = {
     "source": "Ps. 114:1 (Vulgate numbering Ps. 113:1) (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"Psalm 114\" (rev. 1351239947)"
   },
   "gb1381": {
-    "text": "Esto mihi, the opening words of this Introit, gave Quinquagesima, the last Sunday before Lent in the pre-1970 calendar, its popular nickname \"Estomihi Sunday.\" The text is drawn from Psalm 31, numbered 30 in the Vulgate, whose sixth verse, \"into your hands I commend my spirit,\" Christ himself prays from the cross, making it one of the few psalms the Gospels show Jesus quoting in his final hours.",
+    "text": "Esto mihi, the opening words of this Introit, gave Quinquagesima, the last Sunday before Lent in the pre-1970 calendar, its popular nickname \"Estomihi Sunday.\" The text is drawn from Psalm 31 (30 in the Vulgate), whose sixth verse, \"into your hands I commend my spirit,\" Christ himself prays from the cross.",
     "source": "Oxford Reference, “Esto mihi”; St Mary Magdalen Choir, “Introit ‘Esto Mihi’.”"
+  },
+  "gb1382": {
+    "text": "Confitebuntur caeli draws a single verse from Psalm 89, lifting it out of a passage about God's covenant with David. The verses just before speak of God settling David's seed and throne forever, and two verses further on the psalm continues, \"Deus, qui glorificatur in consilio sanctorum,\" God glorified in the assembly of the saints. The chant takes the verse that falls between these two, letting the single mention of truth in the church of the saints carry the weight of a martyr's feast.",
+    "source": "Ps. 89:6 (Vulgate numbering Ps. 88:6) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb1383": {
     "text": "Dolorosa et lacrimabilis alludes to John 19:25 without quoting it directly: where that verse speaks of Mary standing by the cross in the third person, the Gradual turns toward her in the second person, addressing her directly as the one standing there. The day's Gospel, John 19:25-27, opens at that same moment, and the Gradual prepares it by first drawing the heart toward Mary herself. The verse, Virgo Dei Génitrix, quem totus non capit orbis, hoc crucis fert supplicium, auctor vitae factus homo, is not drawn from scripture but is a composed text, dwelling on the paradox of the Author of life made man and put to death.",
@@ -704,19 +708,19 @@ window.COMMENTARY = {
     "source": "Ps. 16:7, 8 (Vulgate numbering Ps. 15:7, 8) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb146": {
-    "text": "Psalm 13 (12 in the Vulgate numbering), sung here, is one of the Psalter's shortest laments, just six verses that pivot in the space of a single line from the fourfold cry \"How long, O Lord?\" to trust in God's mercy. The Introit quotes only this closing note of resolution, leaving the psalm's opening desperation for the chant's own verse, sung by the choir moments later in the same Mass.",
+    "text": "Psalm 13 (12 in the Vulgate numbering), sung here, is one of the Psalter's shortest laments, just six verses that pivot in the space of a single line from the fourfold cry \"How long, O Lord?\" to trust in God's mercy. The Introit quotes only this closing note of resolution, leaving the psalm's opening desperation for the chant's own verse, sung by the choir moments later.",
     "source": "chantblog, “The Seventh Sunday after the Epiphany: Domine In Tua.”"
   },
   "gb148": {
-    "text": "Nimis honorati sunt draws both its respond and its verse from Psalm 139, verses 17 and 18. The verse as the psalm has it does not end where the chant ends: the full line in the Vulgate continues, \"Exsurrexi, et adhuc sum tecum,\" meaning \"I rose up, and am still with thee,\" but the gradual sets that closing phrase aside, leaving the verse on the image of multiplication above the sand. In the Thomas formulary, this image is heard alongside the account in John 20 of Thomas refusing to believe until he had touched the wounds, and then confessing Christ.",
+    "text": "Nimis honorati sunt draws both its respond and its verse from Psalm 139, verses 17 and 18. The verse as the psalm has it does not end where the chant ends: the full line in the Vulgate continues, \"Exsurrexi, et adhuc sum tecum,\" meaning \"I rose up, and am still with thee,\" but the gradual sets that closing phrase aside, leaving the verse on the image of multiplication above the sand. The Gospel of the day, from John 20, is the account of Thomas refusing to believe until he had touched the wounds, and then confessing Christ.",
     "source": "Ps. 139:17-18 (Vulgate numbering Ps. 138:17-18) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-12-21 (Missale Romanum formulary)"
   },
   "gb149": {
-    "text": "Stabant juxta crucem and its verse together stage the whole of John 19:25-27 in miniature: the antiphon sets the scene of Mary and the other women standing at the cross, and the verse then quotes Christ's own words from it, entrusting his mother to the disciple John. That verse is traditionally counted among the Seven Last Words of Christ from the cross, sometimes labeled the word of relationship, since it is the one saying addressed not to God but to two of the people standing before him.",
+    "text": "Stabant juxta crucem and its verse use a scene from the crucifixion in John 19:25-27. The antiphon shows Mary and the other women standing at the cross, and the verse quotes Christ's own words entrusting his mother to the disciple John. That quote is counted among the Seven Last Words of Christ from the cross, sometimes labeled the Word of Relationship.",
     "source": "USCCB, New American Bible, John 19; Wikipedia, \"Sayings of Jesus on the cross.\""
   },
   "gb150": {
-    "text": "Sung on the evening of December 24th, this anonymous chant's own transmission history mirrors its promise of something not-yet-fully-arrived: a comparison of the surviving manuscripts suggests the 8th-century original ended a step lower than the melody now in use, meaning generations of scribes let the final cadence drift a whole tone sharp over the centuries before it settled into today's version.",
+    "text": "Sung on the evening of December 24th, this anonymous chant's own transmission history mirrors its promise of something not-yet-fully-arrived. A comparison of the surviving manuscripts suggests the 8th-century original ended a step lower than the melody now in use, meaning generations of scribes let the final cadence drift a whole tone sharp over the centuries before it settled into today's version.",
     "source": "AllMusic, \"Hodie scietis, introit (for Christmas Vigil Mass).\""
   },
   "gb153": {
@@ -727,10 +731,6 @@ window.COMMENTARY = {
     "text": "Benedictus Dominus Deus Israel opens both this Gradual and the canticle of Zechariah in Luke 1:68, the song Zechariah sang at the circumcision of his son John the Baptist, and the canticle takes its Latin name from those opening words. The canticle falls into two parts: the first is a song of thanksgiving, and the second is Zechariah's direct address to his son John, foretelling the son's mission as the prophet who would go before the Lord to prepare his way.",
     "source": "Wikipedia, \"Benedictus (canticle)\" (rev. 1366992158)"
   },
-  "gb156": {
-    "text": "Confitebuntur caeli draws a single verse from Psalm 89, set at a hinge between two movements in the psalm. The verses just before it speak of God's oath to establish David's seed and throne forever; the verses just after ask who in the clouds can be compared to the Lord, and call God great and terrible above all them that are about him. The chosen verse turns from that covenant faithfulness toward the assembly of saints who declare his wonders, and that turning gives it a natural fitness as the alleluia verse for a martyr's feast.",
-    "source": "Ps. 89:6 (Vulgate numbering Ps. 88:6) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
-  },
   "gb1581": {
     "text": "Laetare Sunday takes its name from this Introit, and it is also traditionally called Dominica de Rosa. Lent's rose vestments and relaxed penance belong to this one day. Popes historically blessed the Golden Rose, a gift for a Catholic sovereign, at Rome's station church of Santa Croce in Gerusalemme on this day.",
     "source": "Liturgical Arts Journal, \"The Tradition of the Rosa d'Oro (Golden Rose) of Laetare Sunday\"; Catholic Encyclopedia, \"Laetare Sunday.\""
@@ -740,7 +740,7 @@ window.COMMENTARY = {
     "source": "Ps. 118:16 (Vulgate numbering Ps. 117:16) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
   },
   "gb160": {
-    "text": "Beata viscera alludes to Luke 11:27, where a woman in the crowd calls out to Jesus, in the Latin of the Vulgate: \"Beatus venter qui te portavit, et ubera quæ suxisti.\" The chant text draws on that cry but reshapes it, naming Mary by name, specifying her virginity, and identifying the child as the Son of the eternal Father. The same text was also set as a monophonic conductus by Pérotin (fl. c. 1200), the Notre Dame composer: Anonymous IV, a late-thirteenth-century English student who studied in Paris, lists \"Beata viscera etc.\" among Pérotin's works of that form.",
+    "text": "Beata viscera alludes to Luke 11:27, where a woman in the crowd calls out to Jesus, in the Latin of the Vulgate: \"Beatus venter qui te portavit, et ubera quæ suxisti.\" The chant text draws on that cry but reshapes it, naming Mary by name, specifying her virginity, and identifying the child as the Son of the eternal Father. Around 1200 the Notre Dame composer Pérotin set the same words as a conductus, a song for one voice. We know it is his because a later English student in Paris, known as Anonymous IV, named \"Beata viscera\" among Pérotin's works.",
     "source": "Cf. Luke 11:27 (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"Pérotin\" (rev. 1367640205)"
   },
   "gb167": {
@@ -752,27 +752,27 @@ window.COMMENTARY = {
     "source": "Ps. 47:6 (Vulgate numbering Ps. 46:6) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb171": {
-    "text": "Psalm 24 repeats its command to the gates in verses 7 and 9, framing the question of the King of glory. The Christmas Vigil Offertory uses the first of those refrains as Christ's coming draws near.",
-    "source": "Ps. 24:7 (Vulgate numbering Ps. 23:7) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
+    "text": "The Christmas Offertory takes Psalm 24's call for the gates to be lifted for the entry of the King of Glory. It gives the feast a summons to welcome the Lord.",
+    "source": "Ps. 24:7 (Vulgate numbering Ps. 23:7) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C10a.txt [Officium heading]; Divinum Officium, Commune/C10a (Missale Romanum formulary)"
   },
   "gb172": {
     "text": "Da pacem Domine has a life well beyond this one Sunday. The same antiphon text became a cantus firmus for Renaissance polyphony, most famously Josquin des Prez's five-voice motet and the Mass built on it, and it was set again in 2004 by Arvo Pärt, who began composing his own Da pacem Domine just two days after the Madrid train bombings as a tribute to the victims.",
     "source": "Emmanuel Music, \"Motet Notes - Pärt: Da pacem, Domine\"; Wikipedia, \"Da pacem Domine (Pärt).\""
   },
   "gb174": {
-    "text": "Specie tua draws its respond and versicle from a single verse of Psalm 45, splitting verse 5 across the two parts: the respond takes the first half, the versicle the second. The Gospel appointed for this Common is the parable of the ten virgins from Matthew 25, in which the virgins go out to meet the bridegroom. The gradual's address to one who will \"proceed prosperously, and reign\" leads directly into that parable.",
+    "text": "Specie tua draws its respond and versicle from a single verse of Psalm 45, splitting verse 5 across the two parts: the respond takes the first half, the versicle the second. The Gospel appointed for this Common is the parable of the ten virgins from Matthew 25, in which the virgins go out to meet the bridegroom. The gradual's address to one who will \"proceed prosperously, and reign\" points directly at today's saint, who like the wise virgins entered the wedding feast.",
     "source": "Ps. 45:5 (Vulgate numbering Ps. 44:5) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C6 (Missale Romanum formulary)"
   },
   "gb1767": {
-    "text": "The opening word of this Introit gives the Third Sunday of Advent its own name, Gaudete Sunday. Its chorus melody was first printed in the 1582 Finnish/Swedish songbook Piae Cantiones, and went on to a life well beyond the liturgy as the popular carol \"Gaudete,\" most famously recorded by the British folk-rock band Steeleye Span in 1973.",
+    "text": "This Introit's opening word gives the Third Sunday of Advent its own name, Gaudete Sunday. The popular carol “Gaudete” opens with the same word but has its own text and melody. It was printed in the 1582 songbook Piae Cantiones, and the British folk-rock band Steeleye Span had a hit with it in 1973.",
     "source": "Wikipedia, “Gaudete”; California Bach Society program notes, “Program notes for Gaudete.”"
   },
   "gb177": {
-    "text": "Diffusa est gratia begins in the middle of Psalm 45:3, dropping the verse's opening phrase, which in the Douay-Rheims reads \"Thou art beautiful above the sons of men.\" The psalm verse itself closes with \"benedixit te Deus in æternum,\" blessing \"for ever,\" but the Offertory extends that ending with \"et in saéculum saéculi,\" a second, emphatic phrase meaning \"and for ages of ages\" that does not appear in the psalm verse as it stands.",
+    "text": "Diffusa est gratia begins in the middle of Psalm 45:3, dropping the verse's opening phrase, \"Thou art beautiful above the sons of men.\" The verse closes with \"benedixit te Deus in æternum,\" and the Offertory extends it with \"et in saéculum saéculi,\" and for ages of ages. A version of that phrase, \"per omnia sæcula sæculorum,\" ends many of the prayers spoken throughout every Mass.",
     "source": "Ps. 45:3 (Vulgate numbering Ps. 44:3) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb18120": {
-    "text": "\"Gaudeamus omnes in Domino\" is a reusable festal formula whose melody and text shape remain the same while the saint's name and feast are swapped in for different occasions. This Nativity-of-Mary version is one of the formula's historical uses documented from the 11th century onward, as is the All Saints version noted elsewhere in this app.",
+    "text": "\"Gaudeamus omnes in Domino\" follows a reusable festal formula where the melody and text stay the same save for the saint's name and feast. This Nativity-of-Mary version is documented from the 11th century onward.",
     "source": "chantblog, \"The Introit for the Solemnity of All Saints: Gaudeamus Omnes.\""
   },
   "gb182": {
@@ -804,11 +804,11 @@ window.COMMENTARY = {
     "source": "Acts 2:2, 4 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb205": {
-    "text": "Omnes de Saba venient joins the gifts of gold and frankincense with the praise of the Lord. Isaiah's oracle begins by calling Jerusalem to rise because the Lord's glory has risen upon her, so the Gradual holds gift and praise within that light.",
-    "source": "Is. 60:6, 1 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-01-06 (Missale Romanum formulary)"
+    "text": "Omnes de Saba venient sees the nations arriving with gold and incense while proclaiming the Lord's praise. At Epiphany, the Gradual makes the prophet's procession a prayer of worship before Christ.",
+    "source": "Is. 60:6, 1 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
   },
   "gb208": {
-    "text": "Adducentur Regi virgines draws on Psalm 45:15-16, but the compiler shaped the text carefully. Verse 15 opens with \"circumamicta varietatibus\" (clothed round about with varieties), which the chant skips entirely, beginning instead with \"Adducentur regi virgines post eam.\" From verse 16 the compiler borrows only \"in laetitia,\" dropping both \"et exsultatione\" and the closing phrase \"adducentur in templum regis.\" The result is a single, focused image of the virgins being led to the King in gladness, with the temple destination left aside.",
+    "text": "Adducentur Regi virgines draws on Psalm 45:15-16, but the compiler shaped the text carefully. Verse 15 opens with \"circumamicta varietatibus\" (clothed round about with varieties), which the chant skips entirely, beginning instead with \"Adducentur regi virgines post eam.\" From verse 16 the compiler borrows only \"in laetitia,\" dropping both \"et exsultatione\" and the closing phrase \"adducentur in templum regis.\" The result is a single, focused image of the virgins being led to the King in gladness.",
     "source": "Ps. 45:15-16 (Vulgate numbering Ps. 44:15-16) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb210": {
@@ -868,11 +868,11 @@ window.COMMENTARY = {
     "source": "Blue Letter Bible, \"The Hymn of Christ (Philippians 2:5-11)\"; USCCB, Philippians, chapter 2."
   },
   "gb238": {
-    "text": "Psalm 88 (87 in the Vulgate numbering), the source of this Introit's single verse, stands out among the psalms of lament for having no turn toward hope or praise at all. Nearly every other lament in the Psalter ends by professing trust in God, but this one closes in unrelieved darkness, which is why it is often singled out as the bleakest of all 150 psalms.",
+    "text": "Psalm 88 (87 in the Vulgate numbering), the source of this Introit's single verse, stands out among the psalms of lament for having no turn toward hope or praise. Nearly every other lament in the Psalter ends by professing trust in God, but this one closes in unrelieved darkness, which is why it is often singled out as the bleakest of all 150 psalms.",
     "source": "The Gospel Coalition, \"The Saddest Psalm in Scripture\"; USCCB, Psalms, chapter 88."
   },
   "gb239": {
-    "text": "Psalm 31 begins by placing hope in the Lord and asking never to be confounded. The Alleluia carries the prayer onward, asking God to bend his ear, hasten to deliver, and be a house of refuge.",
+    "text": "In te Domine speravi places hope in the Lord and asks for deliverance, an attentive ear, and haste to save. The Alleluia gathers these urgent petitions into a prayer of steadfast trust.",
     "source": "Ps. 31:2-3 (Vulgate numbering Ps. 30:2-3) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb241": {
@@ -888,11 +888,11 @@ window.COMMENTARY = {
     "source": "Ps. 138:2 (Vulgate numbering Ps. 137:2) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb25": {
-    "text": "Quasi modo géniti infántes opens with words that gave the world a famous name: in Victor Hugo's The Hunchback of Notre-Dame, the foundling abandoned on the cathedral steps is discovered on this Sunday and christened for it, Quasimodo.",
+    "text": "Quasi modo géniti infántes opens with words that gave the world a famous name. In Victor Hugo's The Hunchback of Notre-Dame, the foundling abandoned on the cathedral steps is discovered on this Sunday and christened Quasimodo.",
     "source": "wordhistories.net, \"the liturgical origin of 'Quasimodo'\"; Wikipedia, \"Quasimodo.\""
   },
   "gb251": {
-    "text": "Laetabitur justus draws its single verse from the close of Psalm 64, where it serves as the psalm's resolving line. The verses immediately before it describe persecutors falling into confusion, bystanders struck with fear, and the people at last declaring the works of God. The antiphon lifts only that final turn toward rejoicing, leaving the account of affliction behind. What reaches the singer is the psalm's destination, stripped of the journey that leads there.",
+    "text": "Laetabitur justus draws its single verse from the close of Psalm 64, where it serves as the psalm's resolving line. The verses immediately before it describe persecutors falling into confusion, bystanders struck with fear, and the people at last declaring the works of God. The antiphon includes only the martyr's final moment of rejoicing.",
     "source": "Ps. 64:11 (Vulgate numbering Ps. 63:11) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb255": {
@@ -904,7 +904,7 @@ window.COMMENTARY = {
     "source": "Ps. 27:4 (Vulgate numbering Ps. 26:4) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Epi1-0.txt [Officium heading]; Divinum Officium, Epi1-0 (Missale Romanum formulary)"
   },
   "gb261": {
-    "text": "Intret in conspectu draws its text from three verses of Psalm 79, trimming and adjusting as it goes. The second half of verse 11 and the closing phrase of verse 12 are dropped entirely. Most notably, the final clause borrows from verse 10, where the psalm reads \"ultio sanguinis servorum tuorum qui effusus est,\" but the compiler replaces \"servorum\" with \"Sanctórum,\" moving the word from servants to Saints and sharpening the text's fit for a feast of martyrs.",
+    "text": "Intret in conspectu draws its text from three verses of Psalm 79, trimming and adjusting as it goes. The second half of verse 11 and the closing phrase of verse 12 are dropped. Most notably, the final clause borrows from verse 10, where the psalm reads \"ultio sanguinis servorum tuorum qui effusus est,\" but the compiler replaces \"servorum\" with \"Sanctórum,\" moving the word from servants to Saints and sharpening the text's fit for a feast of martyrs.",
     "source": "Ps. 79:11-12, 10 (Vulgate numbering Ps. 78:11-12, 10) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb263": {
@@ -912,7 +912,7 @@ window.COMMENTARY = {
     "source": "Ps. 68:33-34 (Vulgate numbering Ps. 67:33-34) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pasc5-4 (Missale Romanum formulary)"
   },
   "gb265": {
-    "text": "Perfice gressus meos draws on three consecutive verses of Psalm 17, but it quietly trims the opening of the middle one. Psalm 17, verse 6 begins, in the Douay-Rheims, \"I have cried to thee, for thou, O God, hast heard me,\" yet the offertory drops that line entirely and picks up only with \"inclina aurem tuam,\" incline your ear, moving straight into the petition. The confident claim of being already heard disappears, and what remains is pure asking.",
+    "text": "Perfice gressus meos draws on three consecutive verses of Psalm 17. The middle verse, Psalm 17:6, opens in the Douay-Rheims with an acknowledgment, \"I have cried to thee, for thou, O God, hast heard me,\" before moving to the petition to incline and hear; the Offertory drops that opening acknowledgment and begins at the petition itself. The chant also adds \"Domine\" at the close, a word not present in verse 7 of the psalm.",
     "source": "Ps. 17:5, 6-7 (Vulgate numbering Ps. 16:5, 6-7) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb274": {
@@ -940,8 +940,8 @@ window.COMMENTARY = {
     "source": "Ps. 145:18, 21 (Vulgate numbering Ps. 144:18, 21) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb286": {
-    "text": "Beátam me dicent is drawn from two consecutive verses of the Magnificat, Luke 1:48-49, but it does not quote either verse whole. The opening of verse 48, \"quia respexit humilitatem ancillæ suæ,\" is left aside, and the chant picks up mid-verse with \"beatam me dicent omnes generationes,\" then continues into verse 49 while dropping its closing phrase, \"et sanctum nomen ejus.\" The Gospel appointed for the formulary that includes this Communion antiphon is Luke 1:41-50, so the congregation has heard these same words proclaimed aloud before receiving them again at Communion.",
-    "source": "Luke 1:48-49 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-08-15 (Missale Romanum formulary)"
+    "text": "Beatam me dicent draws from two consecutive verses of the Magnificat, but trims both. The opening of verse 48, \"quia respexit humilitatem ancillæ suæ\" (because he regarded the humility of his handmaid), is passed over, and the text begins mid-verse with the prophetic claim that all generations shall call Mary blessed. From verse 49, only the first clause is kept, and the closing phrase \"et sanctum nomen ejus\" (and holy is his name) is left aside.",
+    "source": "Luke 1:48-49 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb292": {
     "text": "Laetatus sum draws on only the opening line of Psalm 122, a nine-verse psalm. In the Vulgate, the psalm is headed \"Canticum graduum,\" marking it as one of fifteen psalms described as songs of ascents. The seven verses that follow the quoted line develop the image of pilgrims already standing in Jerusalem's courts, reflecting on the city's unity and praying for its peace, but the chant holds at the threshold, at the moment of first hearing the invitation to go.",
@@ -988,15 +988,15 @@ window.COMMENTARY = {
     "source": "Ps. 21:2-3 (Vulgate numbering Ps. 20:2-3) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb318": {
-    "text": "Confitebor tibi Domine moves from praising God with the whole heart to asking for life and fidelity to his word. Psalm 86 places that praise beside God's sweetness, mercy, and hearing of those who call, so the 5th Sunday of Lent Offertory becomes a prayer of trust in God's mercy.",
-    "source": "Ps. 86:12, 5 (Vulgate numbering Ps. 85:12, 5) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
+    "text": "Confitebor tibi Domine opens with Psalm 86's praise of the Lord with the whole heart. Its prayer asks God to give life to the servant and keep God's words, making praise a plea for faithfulness.",
+    "source": "Ps. 86:12, 5 (Vulgate numbering Ps. 85:12, 5) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Quad5-0.txt [Officium heading]; Divinum Officium, Quad5-0 (Missale Romanum formulary)"
   },
   "gb323": {
     "text": "Psalm 38 (37 in the Vulgate numbering), the source of this Introit, is one of the seven psalms the early Church grouped together as the Penitential Psalms, historically prayed as a set during Lent and on Fridays as prayers of contrition. This Introit's closing plea, \"do not depart from me,\" comes from the very last verses of that psalm.",
     "source": "USCCB, Psalms, chapter 38."
   },
   "gb324": {
-    "text": "Giovanni Pierluigi da Palestrina set this same text, \"Dies sanctificatus,\" as a motet for four voices, listed in volume 5 of his collected works as published by Breitkopf & Härtel between 1862 and 1907. The plainchant Alleluia verse and the polyphonic motet share their words exactly, the same proclamation of light descending on the earth for Christmas carried through two very different musical worlds.",
+    "text": "Giovanni Pierluigi da Palestrina set this same text as a four-voice motet, preserved in volume 5 of the Breitkopf & Härtel collected edition. The words sung here as plainchant are the words he chose for polyphonic elaboration.",
     "source": "Wikipedia, \"List of compositions by Giovanni Pierluigi da Palestrina\" (rev. 1309884587)"
   },
   "gb325": {
@@ -1012,7 +1012,7 @@ window.COMMENTARY = {
     "source": "Ps. 39:13 (Vulgate numbering Ps. 38:13) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb33": {
-    "text": "Exsultabunt sancti draws from two consecutive verses of Psalm 149, but stops mid-sentence. Verse 6 in full reads \"the high praises of God shall be in their mouth: and two-edged swords in their hands,\" yet the offertory ends after \"exaltationes Dei in faucibus eorum\" and leaves the sword imagery behind. What remains is pure praise, stripped of the martial continuation the psalm immediately supplies.",
+    "text": "Exsultabunt sancti draws from two consecutive verses of Psalm 149 but stops mid-sentence. Verse 6 in full reads \"the high praises of God shall be in their mouth: and two-edged swords in their hands,\" yet the offertory ends after \"exaltationes Dei in faucibus eorum.\" By stripping out the imagery of swords, the chant fits the martyrs of today's Mass, who took up no sword and accepted their deaths willingly.",
     "source": "Ps. 149:5-6 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb331": {
@@ -1036,7 +1036,7 @@ window.COMMENTARY = {
     "source": "Luke 10:42 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
   },
   "gb3317": {
-    "text": "The Assumption offertory announces Mary's entry into heaven and describes angels rejoicing as they praise and bless the Lord. The chant turns the celebration outward from Mary toward the praise of God.",
+    "text": "At the Assumption offertory, Assumpta est Maria sees angels rejoice. The angels' rejoicing becomes praise and blessing of the Lord, giving the offering its heavenly horizon.",
     "source": "Chant of the Day (this project's own chant entry)"
   },
   "gb3318": {
@@ -1048,7 +1048,7 @@ window.COMMENTARY = {
     "source": "Ps. 79:9, 10 (Vulgate numbering Ps. 78:9, 10) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent04-0.txt [Officium heading]; Divinum Officium, Pent04-0 (Missale Romanum formulary)"
   },
   "gb335": {
-    "text": "Miserere mihi Domine continues straight on from the previous Sunday's Introit: both are drawn from the same psalm, Psalm 86 (85 in the Vulgate numbering), the Prayer of David, this one picking up just a few verses further into the same continuous plea for mercy.",
+    "text": "Miserere mihi Domine continues straight on from the previous Sunday's Introit: both are drawn from the same psalm, Psalm 86 (85 in the Vulgate numbering), the Prayer of David.",
     "source": "USCCB, Psalms, chapter 86."
   },
   "gb336": {
@@ -1064,11 +1064,11 @@ window.COMMENTARY = {
     "source": "Ps. 31:3 (Vulgate numbering Ps. 30:3) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb34": {
-    "text": "Psalm 92 places the flourishing palm and cedar in the house of the Lord. Its verse then calls for God's mercy to be shown in the morning and God's truth through the night, giving the Doctor's Gradual a continuing proclamation.",
+    "text": "Psalm 92 places the just man, flourishing like the palm and the cedar, in the house of the Lord. Its verse goes on \"ad annuntiandum mane misericordiam tuam, et veritatem tuam per noctem,\" to show forth thy mercy in the morning and thy truth in the night. A Doctor of the Church is a saint whose writings and teaching the Church holds to be of special value, and that verse describes the work of such a saint: proclaiming God's mercy and truth without pause.",
     "source": "Ps. 92:13-14, 3 (Vulgate numbering Ps. 91:13-14, 3) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry); Divinum Officium, Commune/C4a (Missale Romanum formulary)"
   },
   "gb340": {
-    "text": "Protexisti me draws a single verse from Psalm 64, setting it as God's word of past protection rather than a petition. The verse just before it is a cry to be delivered from the fear of the enemy; the verses that follow describe those enemies as having whetted their tongues like a sword in order to shoot in secret the undefiled, the Latin word being immaculatum. Sung at a martyr's Mass, the introit lets that surrounding context of hidden violence against the innocent speak quietly in the background.",
+    "text": "Protexisti me draws a single verse from Psalm 64, setting it as God's word of past protection rather than a petition. The verse just before it is a cry to be delivered from the fear of the enemy; the verses that follow describe those enemies as having whetted their tongues like a sword in order to shoot in secret the undefiled. The surrounding context of violence against the innocent fits both the martyr and, given the Paschal season, Christ's own Passion.",
     "source": "Ps. 64:3 (Vulgate numbering Ps. 63:3) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb345": {
@@ -1080,7 +1080,7 @@ window.COMMENTARY = {
     "source": "Divinum Officium, Sancti-09-14 (Missale Romanum formulary); Chant of the Day (this project's own chant entry)"
   },
   "gb349": {
-    "text": "Trinity Sunday itself is a late feast — a high-theological solemnity, not tied to a Gospel event — that took until roughly the 9th-10th centuries to become established across the Latin Church, so its Introit text was newly composed rather than adapted from Scripture narrative. Tomás Luis de Victoria (c. 1548-1611) is among its polyphonic composers, setting the same \"Benedicta sit sancta Trinitas\" text.",
+    "text": "Trinity Sunday is a late feast, a high-theological solemnity not tied to a Gospel event, and it took until roughly the 9th-10th centuries to become established across the Latin Church. Its Introit text was newly composed rather than adapted from Scripture narrative. Tomás Luis de Victoria (c. 1548-1611) is among its polyphonic composers, setting the same \"Benedicta sit sancta Trinitas\" text.",
     "source": "canticasacra.org, \"Trinity Sunday\"; chantblog, \"The Introit for Trinity Sunday: Benedicta Sit.\""
   },
   "gb350": {
@@ -1092,7 +1092,7 @@ window.COMMENTARY = {
     "source": "Ps. 19:5, 2 (Vulgate numbering Ps. 18:5, 2) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb356": {
-    "text": "Isaiah 30:30 is the source of the second half of this Introit, but the verse in full speaks of wrath, devouring fire, whirlwind, and hailstones. The antiphon takes only the opening clause, that the Lord shall make the glory of his voice to be heard, and pairs it with the phrase \"in the joy of your heart,\" drawn not from verse 30 but from the verse before it, where Isaiah writes of joy of heart accompanying the ascent to the mountain of the Lord. The threatening imagery is set aside entirely. A passage of judgment becomes one of glad expectation.",
+    "text": "Isaiah 30:30 is the source of the second half of this Introit, but the verse in full speaks of wrath, devouring fire, whirlwind, and hailstones. The antiphon takes only the opening clause, that the Lord shall make the glory of his voice to be heard, and pairs it with the phrase \"in the joy of your heart,\" drawn not from verse 30 but from the verse before it, where Isaiah writes of joy of heart accompanying the ascent to the mountain of the Lord. A passage of judgment becomes one of glad expectation.",
     "source": "Is. 30:30 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb358": {
@@ -1140,19 +1140,19 @@ window.COMMENTARY = {
     "source": "Gregorien.info, \"Introitus - Salus populi ego sum\"; New Advent Catholic Encyclopedia, \"Introit.\""
   },
   "gb390": {
-    "text": "Postula a me hears the promise that the nations will be given as an inheritance and the earth's farthest reaches as possession. Psalm 2 places that promise after the declaration of the royal Son, so the Offertory places its request within the psalm's vision of his reign.",
-    "source": "Ps. 2:8 (Douay-Rheims; Latin from the Clementine Vulgate)"
+    "text": "Psalm 2 speaks to God's anointed king: ask, and the nations will be given as an inheritance and the earth's ends as a possession. The Offertory for Christ the King lets that promise sound at the offering.",
+    "source": "Ps. 2:8 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-10-DU (Missale Romanum formulary)"
   },
   "gb391": {
-    "text": "Benedicimus Deum caeli follows Raphael's command to bless the God of heaven before all the living. The next verse calls the works of God worthy of proclamation, so the Communion gives thanks for mercy openly received.",
-    "source": "Tob. 12:6 (Douay-Rheims; Latin from the Clementine Vulgate)"
+    "text": "Benedicimus Deum caeli carries Tobit 12:6 from blessing God before all the living to giving glory for mercy. The Trinity Communion makes public praise a response to the mercy already received.",
+    "source": "Tob. 12:6 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
   },
   "gb392": {
-    "text": "Benedicta et venerabilis is sung between the Epistle and the Gospel, and the Gospel of the day (Luke 11:27-28) opens with a woman crying out from the crowd: \"Beátus venter, qui te portávit,\" blessed is the womb that bore you. The Gradual has just sung the same opening word, \"Benedícta,\" of Mary. The verse then presses further into that same image, describing the one whom the whole world cannot contain enclosing himself in Mary's womb, which is precisely the womb the Gospel woman singles out for blessing.",
+    "text": "Benedicta et venerabilis sings of Christ enclosing himself in Mary's womb, and the Gospel appointed for this same Vigil Mass opens on precisely that mystery. A woman in the crowd cries out to Jesus in the Gospel of the day: \"Beátus venter, qui te portávit, et úbera, quæ suxísti,\" blessed is the womb that bore you, and the breasts you nursed at. The gradual has already answered her, in song, before the Gospel is proclaimed.",
     "source": "Divinum Officium, Commune/C10 (Missale Romanum formulary)"
   },
   "gb394": {
-    "text": "Dilexisti justitiam draws on a single verse of Psalm 45, but leaves out the closing phrase of the full verse. The Clementine Vulgate ends that verse with \"præ consortibus tuis,\" meaning \"above thy fellows,\" which the Gradual quietly omits. What remains is sung before the day's Gospel, the parable of the ten virgins from Matthew 25, where the prudent virgins carry oil for their lamps to meet the bridegroom, and the Gradual's own image of anointing with \"oleo lætitiæ,\" the oil of gladness, sounds directly into that parable.",
+    "text": "Psalm 45:8 supplies both the versicle and the verse of this gradual, though the chant sets aside the psalm's closing phrase: where the Vulgate reads \"oleo lætitiæ, præ consortibus tuis,\" the gradual omits \"above thy fellows.\" The Gospel of the day is the parable of the ten virgins, five of whom carry oil enough to meet the bridegroom. The gradual's image of anointing with the oil of gladness and the Gospel's lamp oil place the two texts in close conversation across the Mass.",
     "source": "Ps. 45:8 (Vulgate numbering Ps. 44:8) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C6 (Missale Romanum formulary)"
   },
   "gb395": {
@@ -1172,15 +1172,15 @@ window.COMMENTARY = {
     "source": "John 15:13 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry); Divinum Officium, Sancti-11-14 (Missale Romanum formulary)"
   },
   "gb403": {
-    "text": "Set for four voices (AATB) by William Byrd as no. 10 of Gradualia II (1607); the Polish composer Mikołaj Zieleński also set the text, in his 1611 polychoral collection Offertoria et Communiones totius anni.",
+    "text": "This chant was set for four voices (AATB) by William Byrd as no. 10 of Gradualia II (1607). The Polish composer Mikołaj Zieleński also set the text, in his 1611 polychoral collection Offertoria et Communiones totius anni.",
     "source": "CPDL ChoralWiki, \"Ecce advenit dominator Dominus (William Byrd)\"; Wikipedia, \"Mikołaj Zieleński.\""
   },
   "gb404": {
-    "text": "Tollite hostias draws from two consecutive verses of Psalm 96, trimming both ends. The opening of verse 8, \"Bring to the Lord glory unto his name,\" is dropped, and so is the close of verse 9, \"Let all the earth be moved at his presence.\" What remains is the direct invitation: bring offerings, enter the courts, adore the Lord in his holy place. The compression turns a broader hymn of cosmic praise into a focused call to approach.",
+    "text": "Tollite hostias draws from the middle of two consecutive verses of Psalm 96, trimming both ends. Verse 8 opens with \"Bring to the Lord glory unto his name\" before arriving at the chant's own first words, and verse 9 closes with \"Let all the earth be moved at his presence\" after the chant's final phrase. The antiphon keeps the movement inward toward the sanctuary, and sets aside the cosmic trembling that frames it in the psalm.",
     "source": "Ps. 96:8-9 (Vulgate numbering Ps. 95:8-9) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb405": {
-    "text": "Psalm 47 verse 9 reads in the Vulgate, \"Regnabit Deus super gentes,\" a future tense: God shall reign over the nations. The Alleluia verse quietly reshapes it into the past, \"Regnávit Dóminus super omnes gentes,\" the reign already accomplished, and substitutes \"Dóminus\" for \"Deus\" while adding \"omnes\" so that no nation is left outside. Sung on the Sunday after the Ascension, the shift in tense turns a prophecy into a proclamation.",
+    "text": "Psalm 47 supplies this verse, but the chant quietly reshapes it. The psalm's own line reads \"Regnabit Deus super gentes,\" God shall reign over the nations, a future tense, whereas the chant changes this to \"Regnávit Dóminus super omnes gentes,\" shifting to the past tense and inserting \"omnes,\" all. What the psalm anticipates, the chant proclaims as accomplished.",
     "source": "Ps. 47:9 (Vulgate numbering Ps. 46:9) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb406": {
@@ -1200,7 +1200,7 @@ window.COMMENTARY = {
     "source": "Wikipedia, \"Josaphat Kuntsevych.\""
   },
   "gb418": {
-    "text": "Dum sanctificátus fúero in vobis was later reused, with new words, as the Introit for Christ the King, found in this app's own Dignus est Agnus entry. Christ the King is a young 20th-century feast, and its chant was adapted from this older baptismal Introit rather than newly composed.",
+    "text": "Dum sanctificátus fúero in vobis was later reused, with new words, as Dignus est Agnus, the Introit for Christ the King. Christ the King is a new feast (1925), and like many new feasts its chant was adapted from an older one.",
     "source": "MusicaSacra Church Music Forum, \"Dignus est Agnus\" (citing Dom Johner) — same source already cited on christ-king."
   },
   "gb42": {
@@ -1224,20 +1224,20 @@ window.COMMENTARY = {
     "source": "John 1:6-7 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry); Divinum Officium, Sancti-06-23 (Missale Romanum formulary)"
   },
   "gb425": {
-    "text": "Domine non secundum opens with an allusion to Psalm 103's confession that God has not dealt with sinners according to their sins. The Tract then asks the Lord not to repay iniquities, to remember former sins no more, and to forgive for his name's sake.",
-    "source": "Ps. 103:10 (Vulgate numbering Ps. 102:10) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Quadp3-3.txt [Officium heading]; Divinum Officium, Quadp3-3 (Missale Romanum formulary)"
+    "text": "Domine non secundum begins with Psalm 103's refusal to repay sins according to their measure. Its later verses ask for mercy, help, deliverance, and forgiveness, making Ash Wednesday's Tract a sustained plea before God.",
+    "source": "Ps. 103:10 (Vulgate numbering Ps. 102:10) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry); Divinum Officium, Quadp3-3 (Missale Romanum formulary)"
   },
   "gb429": {
     "text": "William Byrd set this text twice in his Gradualia: ac cantiones sacrae, liber primus of 1605. One setting appears among pieces for the Purification, alongside Suscepimus Deus, Nunc dimittis, and Responsum accepit Simeon. A second setting appears among the miscellaneous four-voice pieces in the same collection.",
     "source": "Wikipedia, \"List of compositions by William Byrd\" (rev. 1353567302)"
   },
   "gb43": {
-    "text": "Domus mea hears Christ call the temple a house of prayer, then invites everyone who asks, seeks, and knocks. At the dedication of the Lateran Basilica, the Communion gives that welcome a home in the Church's prayer.",
+    "text": "Domus mea names Christ's house as a house of prayer and extends its invitation to all who ask, seek, and knock. The Communion lets the promise of receiving, finding, and an opened door follow the call to prayer.",
     "source": "Matt. 21:13 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
   },
   "gb432": {
-    "text": "Anima nostra sicut passer draws its respond and verse from the final two verses of Psalm 124. The verse immediately before, which the chant passes over, blesses the Lord for not giving the faithful as prey to their teeth, a raw image of enemies. The chant opens instead with the sparrow already free, the snare already broken. The Gospel of the day, from Luke 6, closes with Christ's words to those hated and cast out for his sake: your reward is great in heaven.",
-    "source": "Ps. 124:7-8 (Vulgate numbering Ps. 123:7-8) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C3a (Missale Romanum formulary)"
+    "text": "Both verses 7 and 8 of Psalm 124 belong to this gradual, giving it two distinct movements. The respond carries the image of the sparrow freed from the snare, while the following verse, \"Adjutorium nostrum in nomine Domini, qui fecit cælum et terram,\" names the ground of that deliverance: help is in the Lord who made heaven and earth. The psalm's preceding verses, which speak of enemies' teeth and an overpowering torrent, are left aside; the chant enters only at the moment of escape and resolution.",
+    "source": "Ps. 124:7-8 (Vulgate numbering Ps. 123:7-8) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb44": {
     "text": "Both the respond and the versicle are drawn from a single verse, Psalm 141:2, divided between them: the respond takes the first half and the versicle the second. The verse's image of prayer rising like incense stands in for a temple sacrifice the psalmist cannot offer, and it drew the verse into Christian evening worship from an early time. John Chrysostom records that it was sung every day.",
@@ -1252,7 +1252,7 @@ window.COMMENTARY = {
     "source": "Ps. 105:1 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb456": {
-    "text": "Statuit ei Dominus draws on Ecclesiasticus 45:30, adjusting the verse in two ways: it inserts \"Dominus\" to make the subject explicit, and it omits the phrase \"et semini ejus\" from the closing line on priestly dignity, fitting a text that was originally about Phinees and his descendants to any bishop. The surrounding verses, which praise Phinees for standing firm in the shameful fall of the people, stay off the page. The same Latin text inspired a polyphonic setting, Statuit ei Dominus, op. 30 (1924), by the Belgian composer Jules Van Nuffel.",
+    "text": "Statuit ei Dominus draws on Ecclesiasticus 45:30, adjusting the verse in two ways: it inserts \"Dominus\" to make the subject explicit, and it omits the phrase \"et semini ejus\" from the closing line on priestly dignity. Doing so allows a text that was originally about Phinees and his descendants to speak of any bishop. The same Latin text inspired a polyphonic setting, Statuit ei Dominus, op. 30 (1924), by the Belgian composer Jules Van Nuffel.",
     "source": "Ecclus. 45:30 (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"Jules Van Nuffel\" (rev. 1370427755)"
   },
   "gb462": {
@@ -1276,8 +1276,8 @@ window.COMMENTARY = {
     "source": "Ps. 113:5-7 (Vulgate numbering Ps. 112:5-7) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb475": {
-    "text": "Luke's own Gospel supplies three of the texts sung every single day in the Divine Office: the Magnificat (Mary's song, Luke 1:46-55) at Vespers, the Benedictus (Zechariah's song, Luke 1:68-79) at Lauds, and the Nunc dimittis (Simeon's song, Luke 2:29-32) at Compline. No other evangelist contributed so much standing repertoire to the Hours, and each canticle went on to draw its own vast setting tradition apart from this shared Apostles' Introit, with Monteverdi's and Bach's Magnificats and Rachmaninoff's Nunc dimittis among them.",
-    "source": "Wikipedia, \"Magnificat\"; Wikipedia, \"Benedictus (canticle)\"; Wikipedia, \"Nunc dimittis.\""
+    "text": "Shared by every apostle's feast (it also serves St. Thomas, Dec. 21), this text attracted an unusually large polyphonic tradition: settings survive by Dufay, Isaac, Stolzer, Carissimi, Palestrina (Offertoria totius anni, 1593), and Thomas Tallis, whose 1575 Latin motet (published in his and Byrd's joint Cantiones Sacrae) was later given new English words and sung as the anthem \"Blessed be thy name.\"",
+    "source": "CPDL ChoralWiki, \"Mihi autem nimis\"; CPDL ChoralWiki, \"Blessed be thy name (Thomas Tallis).\""
   },
   "gb477": {
     "text": "Tu es sacerdos quotes only the second half of Psalm 110:4. The full verse in the Clementine Vulgate opens with the divine oath, \"Juravit Dominus, et non pœnitebit eum\" (the Lord has sworn, and will not repent of it), before turning to the priesthood. The chant drops that oath entirely and begins where the verse pivots: \"Tu es sacerdos in æternum secundum ordinem Melchisedech.\" What the singer hears is the declaration of everlasting priesthood, shorn of its preamble.",
@@ -1288,11 +1288,11 @@ window.COMMENTARY = {
     "source": "CPDL ChoralWiki, \"Nunc scio vere (William Byrd)\"; Hyperion Records, CDA67653 (Ensemble Plus Ultra)."
   },
   "gb479": {
-    "text": "Tu mandasti draws two consecutive verses from Psalm 119, verses 4 and 5, without omission or interruption. It is sung as Communion at the Mass for the nineteenth Sunday after Pentecost, where the Gospel is the parable from Matthew 22 of a king whose invited guests ignored his summons to a wedding feast and went about their own business. The longing to have one's ways directed toward keeping God's commandments is prayed at the very moment of receiving that feast, and against the Gospel's picture of those who turned away.",
+    "text": "Tu mandasti draws two consecutive verses from Psalm 119, verses 4 and 5. The Gospel read just prior for the nineteenth Sunday after Pentecost is the parable of a king whose invited guests ignored his summons to a wedding feast and went about their own business. The chant prays for one's ways to be directed toward God's commandments, so as not to become like those invited guests.",
     "source": "Ps. 119:4-5 (Vulgate numbering Ps. 118:4-5) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent19-0 (Missale Romanum formulary); Divinum Officium, Pent19-0.txt [Officium heading]"
   },
   "gb481": {
-    "text": "Felix es sacra Virgo praises Mary as blessed and worthy of praise because Christ, the sun of justice, arose from her. The Visitation Alleluia gives that praise its brief proclamation of Mary.",
+    "text": "Felix es sacra Virgo praises Mary as worthy of every praise because Christ, the sun of justice, arose from her. The title comes from the prophet Malachi: \"unto you that fear my name, the Sun of justice shall arise.\" At the Visitation that sun is first greeted, when the child John leaps in Elizabeth's womb at Mary's approach.",
     "source": "Chant of the Day (this project's own chant entry)"
   },
   "gb486": {
@@ -1300,7 +1300,7 @@ window.COMMENTARY = {
     "source": "Ps. 69:21 (Vulgate numbering Ps. 68:21) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent02-5 (Missale Romanum formulary)"
   },
   "gb487": {
-    "text": "Posuisti Domine draws from two consecutive verses of Psalm 21, but trims both. Verse 4 opens with the words \"Quoniam prævenisti eum in benedictionibus dulcedinis\" before arriving at the crown; the chant drops that opening clause and begins with the crowning itself. Verse 5 ends with \"longitudinem dierum, in sæculum, et in sæculum sæculi\"; the chant omits that ending, closing simply after \"tribuisti ei.\" The word \"Domine\" that now opens the chant does not appear in either psalm verse.",
+    "text": "Posuisti Domine draws from two consecutive verses of Psalm 21, but trims both. Verse 4 opens with the words \"Quoniam prævenisti eum in benedictionibus dulcedinis\" before arriving at the crown; the chant drops that opening clause and begins with the crowning itself. Verse 5 ends with \"longitudinem dierum, in sæculum, et in sæculum sæculi\"; the chant omits that ending, closing after \"tribuisti ei.\" The word \"Domine\" that now opens the chant does not appear in either psalm verse.",
     "source": "Ps. 21:4-5 (Vulgate numbering Ps. 20:4-5) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb49": {
@@ -1316,19 +1316,19 @@ window.COMMENTARY = {
     "source": "Ps. 48:10-11, 9 (Vulgate numbering Ps. 47:10-11, 9) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb5001": {
-    "text": "Sicut in holocaustis arietum comes from Daniel's prayer that sacrifice be made before God to please him. Its final words trust that those who place their confidence in the Lord will not be put to confusion.",
+    "text": "Sicut in holocaustis arietum comes from the prayer of Azarias in the fiery furnace, asking that his sacrifice be made before God to please him. Sung at the Offertory, it matches what the priest is doing, and his own prayer over the gifts, \"In spiritu humilitatis,\" borrows from the same passage: so may our sacrifice be made in thy sight this day, that it may please thee.",
     "source": "Dan. 3:40 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent07-0.txt [Officium heading]; Divinum Officium, Pent07-0 (Missale Romanum formulary)"
   },
   "gb501": {
-    "text": "The phrase Deus in adiutorium meum, \"O God, come to my assistance,\" has a second liturgical life far beyond any single Sunday: for centuries this same verse has opened every hour of the Divine Office, prayed or sung at the very start of Lauds, Vespers, and every hour between them. Historical accounts associate the custom's introduction into monastic prayer with St. Benedict and its extension to the whole Roman Office with St. Gregory the Great.",
+    "text": "The opening words of this Introit have a second liturgical life far beyond any single Sunday: for centuries this same verse, \"O God, come to my assistance,\" has opened every hour of the Divine Office. Tradition credits St. Benedict with introducing the custom into monastic prayer, and St. Gregory the Great with extending it to the whole Roman Office.",
     "source": "New Advent Catholic Encyclopedia, \"Deus in Adjutorium Meum Intende.\""
   },
   "gb510": {
-    "text": "Cecilia's patronage of music rests on a single line in her Acts of Passion, compiled in the fifth or sixth century: as musicians played at her wedding, she was said to have sung to God in her heart rather than to the bridegroom. Her familiar image at the organ appears to be a later mistranslation, not anything in that original text. The formal musical cult took centuries to catch up: the first festival in her honor was documented at Évreux in 1570, and her November 22 feast has since drawn new music from Purcell's Hail! Bright Cecilia (1692) to Britten's Hymn to St Cecilia, Britten himself having been born on her feast day.",
+    "text": "Cecilia's patronage of music rests on a single line in her Acts of Passion, compiled in the fifth or sixth century. As musicians played at her wedding, she was said to have sung to God in her heart rather than to the bridegroom. Her familiar image at the organ developed from that line many centuries later. The first festival in her honor was documented at Évreux in 1570, and her November 22 feast has since drawn new music from Purcell's Hail! Bright Cecilia (1692) to Britten's Hymn to St Cecilia.",
     "source": "Wikipedia, \"Cecilia of Rome\"; Wikipedia, \"St Cecilia's Day.\""
   },
   "gb511": {
-    "text": "Psalm 37 gives the just person a mouth that meditates wisdom and a tongue that speaks judgment. The Common of a Confessor Gradual adds that God's law is in the heart, so the singer's steps are not overthrown.",
+    "text": "The respond of Os justi takes Psalm 37:30, giving the just person a mouth that meditates wisdom and a tongue that speaks judgment. The verse continues with verse 31: the law of his God is in his heart, and his steps shall not be supplanted. Wise speech, a heart formed by God's law and a steady walk are the marks of a confessor, a saint who bore witness to Christ through a whole life rather than through martyrdom.",
     "source": "Ps. 37:30-31 (Vulgate numbering Ps. 36:30-31) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry); Divinum Officium, Commune/C4a (Missale Romanum formulary)"
   },
   "gb512": {
@@ -1352,7 +1352,7 @@ window.COMMENTARY = {
     "source": "Is. 66:10 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
   },
   "gb529": {
-    "text": "The Paris choir Schola Sainte-Cécile pairs this Introit's plainchant with a polyphonic reprise adapted from Maxime Kovalevsky (1903-1988), a Russian-born choirmaster in Paris, harmonized by Henri de Villiers.",
+    "text": "The Paris choir Schola Sainte-Cécile pairs this Introit's plainchant with a polyphonic reprise. Henri de Villiers harmonized it from music by Maxime Kovalevsky (1903-1988), a Russian-born choirmaster in Paris.",
     "source": "Liturgia (Schola Sainte-Cécile), \"Programme du dimanche de la Sexagésime.\""
   },
   "gb531": {
@@ -1360,11 +1360,11 @@ window.COMMENTARY = {
     "source": "Ps. 16:10 (Vulgate numbering Ps. 15:10) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb533": {
-    "text": "The Neapolitan composer Leonardo Leo set the full sequence of Ash Wednesday's Mass propers — Introit, Gradual, and Tract — in a polyphonic Misereris omnium written for the Royal Chapel in Naples in 1744, the year of his death.",
+    "text": "The Neapolitan composer Leonardo Leo set the full sequence of Ash Wednesday's Mass propers, Introit, Gradual, and Tract, in a polyphonic Misereris omnium written for the Royal Chapel in Naples in 1744.",
     "source": "Cantata Editions, \"Leo: Misereris omnium Dominum.\""
   },
   "gb536": {
-    "text": "Like this app's own Laetare and Gaudete entries, this Sunday takes its traditional name, \"Jubilate Sunday,\" straight from the opening word of its Introit — one of a whole family of Sundays across the Church year named this way.",
+    "text": "This Sunday takes its name from the first word of the Introit, Jubilate. The Easter joy, or jubilation, does not end on Easter Day but continues until the end of time, and the lengthy Eastertide echoes that.",
     "source": "Catholic Encyclopedia, \"Jubilate Sunday\" (newadvent.org)."
   },
   "gb538": {
@@ -1372,11 +1372,11 @@ window.COMMENTARY = {
     "source": "Ps. 148:2 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb547": {
-    "text": "Bonum est confidere sets trust in the Lord against confidence in man and princes. Psalm 118's neighboring verses name the Lord as helper, turning the Gradual's repeated contrast into a prayer that refuses fear of human power.",
-    "source": "Ps. 118:8-9 (Vulgate numbering Ps. 117:8-9) (Douay-Rheims; Latin from the Clementine Vulgate)"
+    "text": "The verses of the Gradual, Psalm 118:8-9, say that it is better to trust in the Lord than in man, and better to hope in the Lord than in princes. The day's Gospel, from Matthew 6, puts the same choice in Christ's own words: \"No man can serve two masters.\"",
+    "source": "Ps. 118:8-9 (Vulgate numbering Ps. 117:8-9) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent14-0.txt [Officium heading]; Divinum Officium, Pent14-0 (Missale Romanum formulary)"
   },
   "gb552": {
-    "text": "Venite post me draws its words from Matthew 4:19-20, but it quietly adjusts them. The Vulgate's verse 20 reads \"relictis retibus secuti sunt eum,\" meaning they left their nets and followed him; the antiphon adds \"et navi\" (and ship) and replaces \"eum\" with \"Dominum,\" so that the disciples leave nets and ship and follow the Lord. The day's Gospel (Matt 4:18-22) goes on to the calling of James and John, who leave their nets and their father; the Communion antiphon stays with Andrew and Peter alone, folding the image of the abandoned ship into their response.",
+    "text": "Venite post me draws its words from Matthew 4:19-20, but it adjusts them. The Vulgate's verse 20 reads \"relictis retibus secuti sunt eum,\" meaning they left their nets and followed him. The antiphon adds \"et navi\" (and ship) and replaces \"eum\" with \"Dominum,\" so that the disciples leave nets and ship and follow the Lord. Sung as the faithful come to receive, the antiphon makes that same call to them.",
     "source": "Matt. 4:19-20 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-11-30 (Missale Romanum formulary)"
   },
   "gb5536": {
@@ -1400,11 +1400,11 @@ window.COMMENTARY = {
     "source": "Acts 7:55-56 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb564": {
-    "text": "Vytautas Miškinis, a contemporary Lithuanian composer born in 1954, set this text in 2008, commissioned by the vocal ensemble Calycanthus. One reviewer described the work as a \"lyrical minimalism,\" with repetitive rhythmic fragments and sustained lines against the pulse, broken by occasional homophonic outbursts. It was recorded by the Choir of Royal Holloway under Rupert Gough on their 2010 Miškinis album Time is Endless.",
+    "text": "Vytautas Miškinis, a contemporary Lithuanian composer born in 1954, set this text in 2008. One reviewer described the work as a \"lyrical minimalism,\" with repetitive rhythmic fragments and sustained lines against the pulse, broken by occasional homophonic outbursts. It was recorded by the Choir of Royal Holloway under Rupert Gough on their 2010 Miškinis album Time is Endless.",
     "source": "Hyperion Records, CDA67818 (Miškinis, \"Time is Endless\"), track note for \"Dum medium silentium.\""
   },
   "gb567": {
-    "text": "At the Visitation's offertory, Beata es Virgo Maria blesses Mary as the one who bore the Creator and gave birth to the one who made her. The antiphon holds together maternity and enduring virginity in a compact praise for Mary.",
+    "text": "For the Nativity of Mary, the offertory calls her blessed because she bore the Creator of all. The child she brings forth is also the one who made her. That paradox matches the Offertory itself, where bread and wine are brought to the altar and offered to God, who created them and owned them from the start.",
     "source": "Chant of the Day (this project's own chant entry)"
   },
   "gb570": {
@@ -1432,7 +1432,7 @@ window.COMMENTARY = {
     "source": "Ps. 72:8; Ps. 79:11 (Vulgate numbering Ps. 71:8; Ps. 79:11) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb585": {
-    "text": "Heinrich Isaac set this Introit in the same Choralis Constantinus that gave this app's own Judica me, from the 5th Sunday of Lent, its polyphonic setting. Because the feast of the Immaculate Conception, comparatively young and without its own ancient chant, has no melody of its own, its Introit \"Gaudens gaudebo\", this app's own Immaculate Conception entry, was assembled as a contrafact of this very antiphon, adapting Vocem jucunditatis's older words and melody to new text.",
+    "text": "Heinrich Isaac set this Introit in his Choralis Constantinus. The feast of the Immaculate Conception is comparatively young and had no ancient chant of its own, so its Introit, \"Gaudens gaudebo,\" was adapted from this one, with new words fitted to the older melody of Vocem jucunditatis.",
     "source": "CPDL ChoralWiki, \"Vocem jucunditatis (Heinrich Isaac)\"; Tonus Peregrinus blog, \"Gaudens gaudébo: Introit for the Immaculate Conception\" (same source already cited on immaculate-conception)."
   },
   "gb586": {
@@ -1444,7 +1444,7 @@ window.COMMENTARY = {
     "source": "John 20:27 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pasc1-0 (Missale Romanum formulary)"
   },
   "gb591": {
-    "text": "Justitiae Domini rectae draws from four consecutive verses of Psalm 19, but stitches them together selectively. After taking the opening of verse 9, the compiler skips the rest of that verse and the whole of verse 10, which reads in the Vulgate \"Timor Domini sanctus, permanens in saeculum saeculi; judicia Domini vera, justificata in semetipsa.\" The chant then picks up at the end of verse 11, the comparison with honey, and closes with the first half of verse 12, setting aside its second half: \"in custodiendis illis retributio multa,\" meaning \"in keeping them there is a great reward.\"",
+    "text": "Justitiae Domini draws from four consecutive verses of Psalm 19 but compresses them sharply. It opens with the first half of verse 9, skips the rest of that verse entirely, omits the whole of verse 10, then picks up only the closing phrase of verse 11, leaving behind its image of gold and precious stones. The result joins the beginning of verse 9 directly to the end of verse 11: the justices of the Lord rejoice the heart, and they are sweeter than honey and the honeycomb. Verse 12 then closes the antiphon in its first clause only, dropping the promise of great reward.",
     "source": "Ps. 19:9, 10, 11, 12 (Vulgate numbering Ps. 18:9, 10, 11, 12) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb592": {
@@ -1456,7 +1456,7 @@ window.COMMENTARY = {
     "source": "Rom. 6:9 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pasc4-0 (Missale Romanum formulary)"
   },
   "gb595": {
-    "text": "Psalm 102:2 is the verse this alleluia carries, though the psalm opens one verse earlier with a heading-like line the Douay-Rheims renders: \"The prayer of the poor man, when he was anxious, and poured out his supplication before the Lord.\" The alleluia steps past that introduction and begins the plea itself. There is also a small textual difference worth noticing: where the Clementine Vulgate reads \"clamor meus ad te veniat,\" the chant sings \"pervéniat,\" a compound form of the same verb carrying the same sense of arriving or reaching.",
+    "text": "Psalm 102:2 is the verse of this Alleluia. The Psalm opens with \"The prayer of the poor man, when he was anxious, and poured out his supplication before the Lord.\" The good news, or Gospel, that every Alleluia introduces is the answer to that anxious prayer. There is also a small textual difference. Where the Clementine Vulgate reads \"clamor meus ad te veniat,\" the chant sings \"pervéniat,\" a compound form of the verb with the same sense of arriving or reaching.",
     "source": "Ps. 102:2 (Vulgate numbering Ps. 101:2) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb596": {
@@ -1472,7 +1472,7 @@ window.COMMENTARY = {
     "source": "Mark 16:17-18 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb609": {
-    "text": "Benedicite Dominum omnes Angeli draws from two points of Psalm 103 in reverse order. The respond takes verse 20, a summons to the angels, and the verse then steps back to the psalm's very opening line, verse 1, where the soul turns the same blessing inward: \"Bless the Lord, O my soul, and let all that is within me bless his holy name.\" Verse 20 in its psalm context is one call in a chain that extends to all God's hosts and all his works (verses 21-22), but the chant lifts only the angel verse, pairing it with the psalm's personal opening to frame the feast.",
+    "text": "Benedicite Dominum omnes Angeli draws from two points of Psalm 103 in reverse order. The respond takes verse 20, a summons to the angels, and the verse then steps back to the psalm's very opening line, verse 1, where the soul turns the same blessing inward: \"Bless the Lord, O my soul, and let all that is within me bless his holy name.\" Verse 20 in its psalm context is one call in a chain that extends to all God's hosts and all his works (verses 21-22), but the chant focuses only on the angel verse to match the feast.",
     "source": "Ps. 103:20, 1 (Vulgate numbering Ps. 102:20, 1) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb613": {
@@ -1480,11 +1480,11 @@ window.COMMENTARY = {
     "source": "Ps. 86:9-10 (Vulgate numbering Ps. 85:9-10) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Nat2-0.txt [Officium heading]; Divinum Officium, Nat2-0 (Missale Romanum formulary)"
   },
   "gb614": {
-    "text": "Ecce quam bonum draws its respond from Psalm 133, but cuts the psalm short at a striking point. Verse 2 continues past the beard of Aaron to add \"which ran down to the skirt of his garment,\" and the psalm closes with a third verse: \"As the dew of Hermon, which descendeth upon mount Sion. For there the Lord hath commanded blessing, and life for evermore.\" The chant stops before the garment, before Hermon, and before the final promise of blessing, leaving the image of the anointing oil suspended mid-descent.",
+    "text": "Ecce quam bonum draws its text from Psalm 133 but ends partway through the second verse. The psalm continues with the oil running down to the skirt of Aaron's garment, then the dew of Hermon and the promise of \"life for evermore.\" The chant stops with the anointing oil suspended mid-descent, as if the upcoming Gospel will fulfill the Old Testament action.",
     "source": "Ps. 133:1-2 (Vulgate numbering Ps. 132:1-2) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb616": {
-    "text": "Si ambulavero draws its text from a single verse of Psalm 138, but it quietly rewrites the verbs. Psalm 138:7 in the Vulgate looks back in thanksgiving, with \"extendisti manum tuam\" and \"salvum me fecit dextera tua\" recording in the past tense what God has already done. The Offertory shifts both verbs to the future, \"extendes\" and \"salvum me faciet,\" turning the psalmist's retrospective confidence into a petition, something asked for at the moment of the offering of the gifts rather than gratefully remembered.",
+    "text": "Si ambulavero draws its text from a single verse of Psalm 138, but it quietly rewrites the verbs. Psalm 138:7 in the Vulgate looks back in thanksgiving, with \"extendisti manum tuam\" and \"salvum me fecit dextera tua\" recording in the past tense what God has already done. The Offertory shifts both verbs to the future, \"extendes\" and \"salvum me faciet,\" turning the psalmist's retrospective confidence into a petition asked for at the moment of the offering of the gifts.",
     "source": "Ps. 138:7 (Vulgate numbering Ps. 137:7) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb617": {
@@ -1492,7 +1492,7 @@ window.COMMENTARY = {
     "source": "Ps. 64:11 (Vulgate numbering Ps. 63:11) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb619": {
-    "text": "Cognovi Domine draws from two verses of Psalm 119 that stand forty-five verses apart: verse 75 and verse 120. The compiler joined them into a single continuous prayer, so the humble submission of the first half and the plea to be pierced with holy fear arrive together without interruption. There is also a small but deliberate change: where verse 120 of the psalm reads \"a judiciis enim tuis timui\" (afraid of your judgments), the antiphon sings \"a mandátis tuis tímui\" (afraid because of your commandments), shifting from judgments to commandments as the object of awe.",
+    "text": "Cognovi Domine draws from two verses of Psalm 119 that stand forty-five verses apart: verse 75 and verse 120. The compiler joined them into a single continuous prayer, so the humble submission of the first half and the plea to be pierced with holy fear arrive together without interruption. There is also a small but deliberate change: where verse 120 of the psalm reads \"a judiciis enim tuis timui\" (afraid of your judgments), the antiphon sings \"a mandátis tuis tímui\" (afraid because of your commandments), shifting from fear of God's judgment to the traditional virtue of fear of God.",
     "source": "Ps. 119:75, 120 (Vulgate numbering Ps. 118:75, 120) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb622": {
@@ -1508,7 +1508,7 @@ window.COMMENTARY = {
     "source": "Ps. 69:21 (Vulgate numbering Ps. 68:21) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent02-5.txt [Officium heading]; Divinum Officium, Pent02-5 (Missale Romanum formulary)"
   },
   "gb629": {
-    "text": "Set for unaccompanied SATB choir by the contemporary composer Robert Hugill (2004) as part of Tempus per Annum, his ongoing sequence of motets setting the Latin Introit for every Sunday and major feast of the church year.",
+    "text": "Dilexisti justitiam opens this Mass with Psalm 45:8: thou hast loved justice and hated iniquity, therefore God hath anointed thee with the oil of gladness. That oil looks ahead to the day's Gospel, the parable of the ten virgins, in which the wise virgins are the ones who kept oil for their lamps. Psalm 45, a wedding song for a king, runs through the whole Mass, and the Gradual, Alleluia and Offertory all draw on it as well.",
     "source": "CPDL ChoralWiki, \"Dilexisti justitiam (Robert Hugill).\""
   },
   "gb630": {
@@ -1520,8 +1520,8 @@ window.COMMENTARY = {
     "source": "Ps. 85:7-8 (Vulgate numbering Ps. 84:7-8) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb633": {
-    "text": "Surrexit Christus et illuxit is the first Alleluia for the sixth Sunday of Easter, proclaiming Christ risen and shining upon those redeemed by his blood. The verse brings his rising and the gift of redemption together before the Gospel is heard.",
-    "source": "Chant of the Day (this project's own chant entry)"
+    "text": "Surrexit Christus et illuxit announces that Christ has risen and given light to those redeemed by his blood. The verse holds the light of his rising together with the price of redemption.",
+    "source": "Laudemus.org, \"Surrexit Christus et illuxit\""
   },
   "gb635": {
     "text": "Verbo Domini draws its single verse from Psalm 33, which the Douay-Rheims describes as an exhortation to praise God and to trust in him. The verse, Psalm 33:6, is also woven into the traditional Introit for the Second Sunday after Easter, whose full Latin text runs: \"Misericórdia Dómini plena est terra, allelúia: verbo Dómini caeli firmáti sunt, allelúia, allelúia. Exsultáte, iusti, in Dómino: rectos decet collaudátio.\" That Introit draws together verses 5, 6, and 1 of the same psalm.",
@@ -1560,8 +1560,8 @@ window.COMMENTARY = {
     "source": "Ps. 100:1-2 (Vulgate numbering Ps. 99:1-2) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Quadp3-0 (Missale Romanum formulary); Divinum Officium, Quadp3-0.txt [Officium heading]"
   },
   "gb650": {
-    "text": "Matthew 26:42 records Christ's second prayer before his arrest. The Communion gives voice to his acceptance of the chalice within the Father's will, as his prayer returns to the Father.",
-    "source": "Matt. 26:42 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Quad6-0.txt [Officium heading]; Divinum Officium, Quad6-0 (Missale Romanum formulary)"
+    "text": "Matthew 26:42 gives this Communion the second prayer before Christ's arrest. On Palm Sunday, the chant holds acceptance of the cup within the Father's will.",
+    "source": "Matt. 26:42 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
   },
   "gb651": {
     "text": "Locus iste calls the consecrated place God's work and a priceless mystery, while the Dedication formulary looks toward the new Jerusalem in which God dwells with his people. Its Gospel turns to a house where salvation comes, echoing the Gradual's concern with a holy place.",
@@ -1584,12 +1584,12 @@ window.COMMENTARY = {
     "source": "Ps. 21:2-3 (Vulgate numbering Ps. 20:2-3) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb668": {
-    "text": "Lauda anima mea Dominum draws on a single verse of Psalm 146, but stops before that verse ends. The Douay-Rheims gives the full verse as: \"Praise the Lord, O my soul, in my life I will praise the Lord: I will sing to my God as long as I shall be. Put not your trust in princes,\" and the chant leaves that final clause unsung. The chant belongs to the Third Sunday after Easter, whose Epistle from 1 Peter 2 moves in the opposite direction, instructing the faithful to be subject \"sive regi, quasi præcellénti,\" to the king as one who excels.",
-    "source": "Ps. 146:2 (Vulgate numbering Ps. 145:2) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pasc3-0 (Missale Romanum formulary)"
+    "text": "Psalm 146, verse 2 continues beyond where this offertory stops. The same verse goes on to say: \"Put not your trust in princes: In the children of men, in whom there is no salvation.\" The chant takes only the opening act of praise and leaves the warning behind, so the full verse pairs a call to sing with a reason to sing, that God, unlike earthly rulers, does not fail.",
+    "source": "Ps. 146:2 (Vulgate numbering Ps. 145:2) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb67": {
-    "text": "Recordare mei asks the Lord to remember the singer in tribulation and place ordered speech in her mouth before the powerful. Esther's prayer asks for boldness before the lion and for the enemy's heart to be turned, so the Offertory becomes a plea for ordered speech under pressure.",
-    "source": "Esth. 14:12, 13 (Douay-Rheims; Latin from the Clementine Vulgate)"
+    "text": "Recordare mei Domine is Queen Esther's prayer before she goes in unbidden to the king: remember me, O Lord, and give me well-ordered speech, that my words may please the prince. At the Offertory, as the priest begins the prayers that offer the gifts, the same request asks that the Church's words and gifts be pleasing in the sight of God.",
+    "source": "Esth. 14:12, 13 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent22-0.txt [Officium heading]; Divinum Officium, Pent22-0 (Missale Romanum formulary)"
   },
   "gb670": {
     "text": "Salvos fac nos takes the final verse of Psalm 106, asking God to gather his people from among the nations for praise. Its cantor's verse names the Lord Father and Redeemer, whose name is from everlasting.",
@@ -1600,7 +1600,7 @@ window.COMMENTARY = {
     "source": "Matt. 13:45-46 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb674": {
-    "text": "Si diligis me compresses three verses of John 21 into a single sentence. In the full exchange, Jesus asks Peter three times whether he loves him and three times commands him to tend the flock; this Introit takes the opening address from verse 15, then joins the two distinct commands, \"pasce agnos meos\" and \"pasce oves meas,\" the second of which does not appear until verse 17, at the close of the whole exchange. The Mass built around it continues the theme: its Epistle from 1 Peter 5 opens with \"páscite qui in vobis est gregem Dei,\" and its Gospel is Matthew 16, the scene where Jesus promises Peter the keys of the kingdom.",
+    "text": "Si diligis me compresses three verses of John 21 into a single sentence. In the full exchange, Jesus asks Peter, the first Pope, three times whether he loves him and three times commands him to tend the flock. This Introit takes the opening address from verse 15, then joins the two distinct commands, \"pasce agnos meos\" and \"pasce oves meas.\" The Mass built around it continues the theme: its Epistle from 1 Peter 5 opens with \"páscite qui in vobis est gregem Dei,\" and its Gospel is Matthew 16, the scene where Jesus promises Peter the keys of the kingdom.",
     "source": "John 21:15-17 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C4b (Missale Romanum formulary)"
   },
   "gb675": {
@@ -1628,7 +1628,7 @@ window.COMMENTARY = {
     "source": "Ps. 74:20, 19, 23 (Vulgate numbering Ps. 73:20, 19, 23) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent13-0 (Missale Romanum formulary)"
   },
   "gb693": {
-    "text": "Unlike nearly every other Ordinary-Time Introit, this text is not drawn from the Psalter at all but paraphrases the Gospel account of Christ calling Simon Peter and Andrew from their nets beside the Sea of Galilee. Because Matthew and Mark narrate the episode in almost identical wording, the same chant serves both Year A (Matthew 4:18-19) and Year B (Mark 1:16-20) of the Third Sunday in Ordinary Time, one of the few cases where a single Introit spans two different lectionary Gospels unchanged.",
+    "text": "Unlike most Introits, this text is not drawn from the Psalter but paraphrases the Gospel account of Christ calling Simon Peter and Andrew from their nets beside the Sea of Galilee. Because Matthew and Mark narrate the episode in almost identical wording, the same chant serves both Year A (Matthew 4:18-19) and Year B (Mark 1:16-20) of the Third Sunday in Ordinary Time.",
     "source": "Cantus Database, “Dominus secus mare Galilaeae vidit.”"
   },
   "gb696": {
@@ -1664,7 +1664,7 @@ window.COMMENTARY = {
     "source": "Ps. 13:4-5 (Vulgate numbering Ps. 12:4-5) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb709": {
-    "text": "Magnus Dominus draws its verse from Psalm 48:2, attributed in its heading to the sons of Korah. The Clementine Vulgate reads \"laudabilis nimis\" at that point, where this chant has \"laudabilis valde\"; both Latin words carry the sense of \"exceedingly\" or \"greatly,\" but the chant text departs from the Vulgate wording.",
+    "text": "Magnus Dominus draws its verse from Psalm 48:2, \"Great is the Lord, and exceedingly to be praised, in the city of our God, in his holy mountain.\" The Clementine Vulgate reads \"laudabilis nimis\" where this chant has \"laudabilis valde,\" and both mean \"exceedingly.\" The difference comes from the chant's age. Most Mass chants took their words from Latin psalters older than the Vulgate edition and kept that wording.",
     "source": "Ps. 48:2 (Vulgate numbering Ps. 47:2) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb713": {
@@ -1672,15 +1672,15 @@ window.COMMENTARY = {
     "source": "Judith 13:23 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry); Divinum Officium, Sancti-12-08 (Missale Romanum formulary)"
   },
   "gb714": {
-    "text": "Dominus regnavit decorem induit draws on the opening verse of Psalm 97, which the Douay-Rheims heads as a prophecy of the glorious coming and reign of Christ and of his coming to judge the world. Only that first verse is taken; the psalm's subsequent verses, with their images of fire going before the Lord and burning his enemies, are left aside. The single verse is set as the Alleluia for the Mass at Dawn on the Nativity, placing a royal and judicial proclamation at the heart of the celebration of Christ's birth.",
+    "text": "Dominus regnavit decorem induit draws on the opening verse of Psalm 97. The first verse proclaims the Lord's reign and majesty, while the psalm's subsequent verses bring images of fire going before him and burning his enemies. The Alleluia takes only that opening verse, leaving those sterner images outside its frame.",
     "source": "Ps. 97:1 (Vulgate numbering Ps. 96:1) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb715": {
-    "text": "William Byrd set this Introit's text — the biblical wheat and honey of the wilderness feeding, read as a figure of the Eucharist — as a four-voice motet in his 1605 Gradualia I (no. 33), choosing the bright, cheerful mixolydian mode to match the text's radiant tone.",
+    "text": "Cibavit eos takes its opening from Psalm 81, where God feeds his people with the fat of wheat and with honey from the rock. The Church reads that food as a figure of the Eucharist. William Byrd set the text for four voices in his Gradualia of 1605 (no. 33), choosing the bright mixolydian mode to match its joy.",
     "source": "CPDL ChoralWiki, “Cibavit eos (William Byrd).”"
   },
   "gb72": {
-    "text": "This is the Introit of Christmas Day's principal Mass (the “Mass of the Day”). Thomas Tallis built an entire seven-voice Mass, the Missa Puer natus est nobis, around its melody as a cantus firmus — sung, by tradition, at the English royal court for Christmas 1554, before Queen Mary I and King Philip of Spain.",
+    "text": "This is the Introit of Christmas Day's principal Mass (the “Mass of the Day”). Thomas Tallis built an entire seven-voice Mass, the Missa Puer natus est nobis, around its melody as a cantus firmus. Scholars date it to Christmas 1554, when Philip of Spain was in England as the husband of Queen Mary I and his singers joined those of the English royal chapel.",
     "source": "Wikipedia, “Missa Puer natus est nobis.”"
   },
   "gb722": {
@@ -1688,7 +1688,7 @@ window.COMMENTARY = {
     "source": "Ps. 21:3-4 (Vulgate numbering Ps. 20:3-4) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
   },
   "gb724": {
-    "text": "Beatus vir qui suffert proclaims the blessedness of one who endures trial and receives the crown of life. In the Common of a Confessor Alleluia, the verse holds testing within the promise God makes to those who love him.",
+    "text": "Beatus vir qui suffert proclaims the blessedness of one who endures trial and receives the crown of life. While confessors did not suffer martyrdom, they still had crosses to bear on their way to eternal life.",
     "source": "James 1:12 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
   },
   "gb725": {
@@ -1708,7 +1708,7 @@ window.COMMENTARY = {
     "source": "Jer. 29:11, 12, 14 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb742": {
-    "text": "Saepe expugnaverunt me is a tract for the fifth Sunday of Lent, drawing all four opening verses of Psalm 129, one of the fifteen psalms that begin with the words the evidence identifies as \"A song of ascents.\" The selection stops precisely before verse 5, where the psalm turns toward a curse on Zion's enemies: the Douay-Rheims reads, \"Let them all be confounded and turned back that hate Sion.\" The tract ends instead on a declaration of divine justice, leaving the speaker's perseverance and God's action as the final word.",
+    "text": "Saepe expugnaverunt me draws all four opening verses of Psalm 129, one of the fifteen psalms headed \"A song of ascents.\" The selection stops precisely before verse 5, where the psalm turns toward a curse on Zion's enemies: the Douay-Rheims reads, \"Let them all be confounded and turned back that hate Sion.\" The tract ends instead on a declaration of divine justice, leaving the speaker's perseverance and God's action as the final word.",
     "source": "Ps. 129:1-4 (Vulgate numbering Ps. 128:1-4) (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"Psalm 129\" (rev. 1305333403)"
   },
   "gb745": {
@@ -1720,11 +1720,11 @@ window.COMMENTARY = {
     "source": "Dan. 7:14 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb747": {
-    "text": "Psalm 34 supplies two consecutive verses for this Offertory, though the second is cut short. Verse 9 reads in full, \"O taste, and see that the Lord is sweet: blessed is the man that hopeth in him,\" yet the chant stops after \"taste and see that the Lord is sweet,\" leaving the closing beatitude aside. The Gospel of the day, from Matthew 6, is the passage in which Jesus tells his disciples not to be anxious about food or clothing, trusting in the Father's care, and so the invitation to taste and see the Lord's sweetness rests within a sustained meditation on trust and divine provision.",
+    "text": "Immittet Angelus draws on two consecutive verses of Psalm 34. The second of those verses reads in full, \"Gustate et videte quoniam suavis est Dominus; beatus vir qui sperat in eo,\" yet the Offertory sets aside the closing clause, \"blessed is the man that hopeth in him,\" and rests instead on the sweetness of the Lord himself. The Mass of the day pairs this with the Gospel of Matthew 6:24-33, in which Christ tells his disciples not to be anxious about food or clothing but to seek God first.",
     "source": "Ps. 34:8-9 (Vulgate numbering Ps. 33:8-9) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent14-0 (Missale Romanum formulary)"
   },
   "gb751": {
-    "text": "This Introit is a reform-era transplant: it is also the proper chant for the Feast of the Transfiguration (Aug. 6), reused here because the Second Sunday of Lent's Gospel reading is the Transfiguration story itself (Matt. 17:1-9). The older, pre-1969 Missal instead assigned this Sunday a different Introit, \"Reminiscere miserationum\" (Ps. 25, or Ps. 24 in the Vulgate numbering), so the Transfiguration text is a distinctly modern-rite pairing.",
+    "text": "This Introit is a modern calendar transplant. It is also the proper chant for the Feast of the Transfiguration (Aug. 6) and is reused here because the Second Sunday of Lent's Gospel reading is the Transfiguration story itself (Matt. 17:1-9). The traditional calendar instead assigned this Sunday a different Introit, \"Reminiscere miserationum\" (Ps. 25, or Ps. 24 in the Vulgate numbering).",
     "source": "chantblog, \"The Introit for the Second Sunday in Lent: Tibi dixit cor meum.\""
   },
   "gb752": {
@@ -1747,12 +1747,16 @@ window.COMMENTARY = {
     "text": "Pascha nostrum names Christ as the Church's Passover sacrifice. In the Easter Alleluia, the proclamation calls the Church to leave old leaven behind and keep the feast in joy.",
     "source": "1 Cor. 5:7 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
   },
+  "gb762": {
+    "text": "Confitebuntur caeli draws a single verse from Psalm 89, set at a hinge between two movements in the psalm. The verses just before it speak of God's oath to establish David's seed and throne forever; the verses just after ask who in the clouds can be compared to the Lord, and call God great and terrible above all them that are about him. The chosen verse turns from that covenant faithfulness toward the assembly of saints who declare his wonders, and that turning gives it a natural fitness as the alleluia verse for a martyr's feast.",
+    "source": "Ps. 89:6 (Vulgate numbering Ps. 88:6) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
+  },
   "gb764": {
     "text": "Psalm 37 holds together the just person's fall and the Lord's supporting hand. Verse 26 then names mercy, lending, and a blessed seed, giving this Gradual for a martyr its biblical portrait of steadfastness.",
     "source": "Ps. 37:24, 26 (Vulgate numbering Ps. 36:24, 26) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry); Divinum Officium, Commune/C2a (Missale Romanum formulary)"
   },
   "gb765": {
-    "text": "Beatus vir qui timet draws on only the opening verse of Psalm 112, a psalm of ten verses. In the Clementine Vulgate, the psalm's own text begins with the word \"Alleluja\" before the verse starts, so the Alleluia of this chant echoes the psalm's very first word. In Hebrew, the psalm is acrostic by phrase: each 7 to 9 syllable phrase begins with a successive letter of the Hebrew alphabet in order.",
+    "text": "Beatus vir qui timet draws on the opening verse of Psalm 112. In the Clementine Vulgate the psalm begins with the word \"Alleluja,\" so the Alleluia of this chant echoes the psalm's very first word.",
     "source": "Ps. 112:1 (Vulgate numbering Ps. 111:1) (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"Psalm 112\" (rev. 1353829847)"
   },
   "gb766": {
@@ -1760,7 +1764,7 @@ window.COMMENTARY = {
     "source": "See the Wikipedia “Requiem” overview article for the lineage from Ockeghem onward."
   },
   "gb768": {
-    "text": "Afferentur post eam draws from two consecutive verses of Psalm 45, fusing them selectively. Psalm 45:15 supplies the opening image of virgins led to the King, and verse 16 supplies the words \"in gladness and rejoicing\"; the chant joins these two fragments while leaving aside verse 16's closing phrase, \"adducentur in templum regis,\" they shall be brought into the temple of the king. The Gospel appointed for this same Mass is the parable of the ten virgins from Matthew 25:1-13, so the offertory's image of virgins being led before the King arrives just as that parable has been proclaimed.",
+    "text": "Afferentur post eam draws from two consecutive verses of Psalm 45, fusing them selectively. Psalm 45:15 supplies the opening image of virgins led to the King, and verse 16 supplies the words \"in gladness and rejoicing\"; the chant joins these two fragments while leaving aside verse 16's closing phrase, \"adducentur in templum regis,\" they shall be brought into the temple of the king. The Gospel appointed for this same Mass is the parable of the ten virgins from Matthew 25:1-13, so the offertory's image of virgins being led before the King arrives just as the wise virgins have been led into the wedding feast.",
     "source": "Ps. 45:15-16 (Vulgate numbering Ps. 44:15-16) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C6 (Missale Romanum formulary)"
   },
   "gb77": {
@@ -1772,7 +1776,7 @@ window.COMMENTARY = {
     "source": "Ecclus. 45:14; Ps. 21:4 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb774": {
-    "text": "Caro mea vere est cibus joins John 6 verses 56 and 57: Christ's flesh is true food and his blood true drink, and those who receive them abide in him. The same passage places this feeding beside everlasting life and resurrection, holding it within hope of life that does not end.",
+    "text": "Caro mea vere est cibus names Christ's flesh as true food and his blood as true drink, then speaks of abiding in him. The following verse joins this food to the life Christ receives from the Father and gives to those who eat him.",
     "source": "John 6:56-57 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb776": {
@@ -1788,7 +1792,7 @@ window.COMMENTARY = {
     "source": "Ps. 89:21-22 (Vulgate numbering Ps. 88:21-22) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry); Divinum Officium, Commune/C2b (Missale Romanum formulary)"
   },
   "gb78": {
-    "text": "The older name for this Sunday, Judica Sunday, comes straight from the opening word of this Introit, Judica. The same naming pattern appears elsewhere in this app's calendar, in Laetare and Gaudete. That particular name was retired for this Sunday when the 1969 reform moved the name Passion Sunday to Palm Sunday instead. Heinrich Isaac set the text for four voices in his Choralis Constantinus, printed in Nuremberg in 1550.",
+    "text": "The older name for this Sunday, Judica Sunday, comes straight from the opening word of this Introit, Judica. That name was retired for this Sunday when the modern calendar moved the name Passion Sunday to Palm Sunday instead. Heinrich Isaac set the text for four voices in his Choralis Constantinus, printed in Nuremberg in 1550.",
     "source": "chantblog, \"The Introit for the Fifth Sunday in Lent: Judica Me ('Vindicate Me')\"; CPDL ChoralWiki, \"Judica me, Deus (Introit) (Heinrich Isaac).\""
   },
   "gb781": {
@@ -1812,11 +1816,11 @@ window.COMMENTARY = {
     "source": "Matt. 28:2, 5-6 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb79": {
-    "text": "This Advent text (Isaiah's prophecy of dew falling from the heavens) gave its name to the “Rorate Mass,” a votive Mass of Our Lady sung before dawn by candlelight during Advent, especially in German-speaking Europe — a tradition already old by the 11th century, when this chant became the fixed Introit for the Fourth Sunday of Advent. Palestrina, Jacob Handl, William Byrd (in his 1605 Gradualia), and Heinrich Schütz all set the text polyphonically.",
+    "text": "Rorate caeli, Isaiah's prophecy of dew falling from the heavens, gave its name to the “Rorate Mass,” a votive Mass of Our Lady sung before dawn by candlelight during Advent, especially in German-speaking Europe. The tradition was already old by the 11th century, when this chant became the fixed Introit for the Fourth Sunday of Advent. Palestrina, Jacob Handl, William Byrd (in his 1605 Gradualia), and Heinrich Schütz all set the text polyphonically.",
     "source": "Wikipedia, “Rorate caeli”; CPDL ChoralWiki entries for the Byrd and Palestrina settings."
   },
   "gb794": {
-    "text": "Psalm 13 ends with two acts of praise: \"I will sing to the Lord, who giveth me good things: yea, I will sing to the name of the Lord, the most high.\" The Communion takes only these closing words, leaving aside the trust and rejoicing that lead to them in the psalm. The day's Gospel answers with the parable of the great supper.",
+    "text": "Psalm 13 ends with two acts of praise: \"I will sing to the Lord, who giveth me good things: yea, I will sing to the name of the Lord, the most high.\" The Communion takes only those closing words, sung as the faithful come to receive. The day's Gospel is the parable of the great supper, and the antiphon gives thanks for the good things of the Lord's own table.",
     "source": "Ps. 13:6 (Vulgate numbering Ps. 12:6) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent02-0 (Missale Romanum formulary)"
   },
   "gb797": {
@@ -1828,7 +1832,7 @@ window.COMMENTARY = {
     "source": "John 6:57 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb799": {
-    "text": "Dilexisti justitiam draws on a single verse of Psalm 45, but leaves out the closing phrase of the full verse. The Clementine Vulgate ends that verse with \"præ consortibus tuis,\" meaning \"above thy fellows,\" which the chant quietly omits. What remains lets the image of anointing with \"oleo lætitiæ,\" the oil of gladness, stand on its own.",
+    "text": "Dilexisti justitiam draws on a single verse of Psalm 45 but stops before its closing words, \"præ consortibus tuis,\" above thy fellows. What remains lets the image of anointing with \"oleo lætitiæ,\" the oil of gladness, stand on its own, without any thought of which saint ranks highest in heaven.",
     "source": "Ps. 45:8 (Vulgate numbering Ps. 44:8) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C6 (Missale Romanum formulary)"
   },
   "gb800": {
@@ -1840,7 +1844,7 @@ window.COMMENTARY = {
     "source": "Ps. 7:2 (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"Psalm 7\" (rev. 1373246561)"
   },
   "gb803": {
-    "text": "Responsum accepit Simeon tells of the Spirit's promise that Simeon will behold Christ before death. The Presentation Communion follows that promise into the temple, where Simeon takes the child in his arms and blesses God.",
+    "text": "Luke 2:26 gives this Communion its focus: the Spirit's promise to Simeon before he sees Christ. At the Presentation, the verse stands just before Simeon takes the Child in his arms and blesses God.",
     "source": "Luke 2:26 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry); Divinum Officium, Sancti-02-02 (Missale Romanum formulary)"
   },
   "gb810": {
@@ -1852,8 +1856,8 @@ window.COMMENTARY = {
     "source": "Ps. 96:11, 13 (Vulgate numbering Ps. 95:11, 13) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb812": {
-    "text": "Super flumina Babylonis sits in exile beside the rivers and weeps while remembering Sion. Psalm 137 follows with the silence of instruments and the captors' demand for songs, so the Offertory lets remembered worship remain honest about captivity.",
-    "source": "Ps. 137:1 (Vulgate numbering Ps. 136:1) (Douay-Rheims; Latin from the Clementine Vulgate)"
+    "text": "Super flumina Babylonis keeps the opening verse of Psalm 137, where the people sit and weep beside Babylon's rivers while remembering Sion. The Offertory brings that memory of exile and sorrow into the offering.",
+    "source": "Ps. 137:1 (Vulgate numbering Ps. 136:1) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent20-0.txt [Officium heading]; Divinum Officium, Pent20-0 (Missale Romanum formulary)"
   },
   "gb813": {
     "text": "Jesus tells his disciples that in a little while they will not see him, and then in another little while they will see him because he goes to the Father. The Communion after Easter repeats his words with alleluias.",
@@ -1912,7 +1916,7 @@ window.COMMENTARY = {
     "source": "Ps. 77:15, 16 (Vulgate numbering Ps. 76:15, 16) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Quadp3-0 (Missale Romanum formulary); Divinum Officium, Quadp3-0.txt [Officium heading]"
   },
   "gb853": {
-    "text": "John 19:25, the verse this Alleluia alludes to, places four women at the cross: Mary, her sister, Mary of Cleophas, and Mary Magdalen. The chant draws a single figure out of that group. Where the Gospel verse begins \"Stabant autem juxta crucem Jesu mater ejus,\" standing by the cross of Jesus his mother, the chant reshapes the scene as \"Stabat sancta María, caeli Regína, et mundi Dómina... dolorósa,\" isolating Mary, clothing her with the titles Queen of heaven and Lady of the world, and naming her grief.",
+    "text": "Stabat sancta Maria alludes to John 19:25, where three women named Mary stand at the cross: the mother of Jesus, Mary of Cleophas, and Mary Magdalen. The chant singles out Jesus' mother and adds titles absent from the Gospel verse, \"caeli Regína et mundi Dómina\" (Queen of heaven and Lady of the world), before naming her sorrow. The word the Gospel uses for standing, \"stabant,\" reappears here in the singular as \"stabat\" to match.",
     "source": "Cf. John 19:25 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb855": {
@@ -1928,7 +1932,7 @@ window.COMMENTARY = {
     "source": "Ps. 66:8-9, 20 (Vulgate numbering Ps. 65:8-9, 20) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pasc5-0 (Missale Romanum formulary)"
   },
   "gb861": {
-    "text": "The Introit for Pentecost, proclaiming the Spirit filling the whole world, has its own polyphonic history: William Byrd published a five-voice Spiritus Domini in his 1607 Gradualia II, and Heinrich Isaac included it in the Pentecost Mass of his Choralis Constantinus.",
+    "text": "Spíritus Dómini, proclaiming the Spirit filling the whole world, has drawn composers across the centuries. William Byrd published a five-voice setting in his 1607 Gradualia II, and Heinrich Isaac included it in the Pentecost Mass of his Choralis Constantinus.",
     "source": "CPDL ChoralWiki, “Spiritus Domini (William Byrd)”; Choralis Constantinus contents, Center for the History of Music Theory and Literature, Indiana University."
   },
   "gb863": {
@@ -1936,7 +1940,7 @@ window.COMMENTARY = {
     "source": "Heb. 1:1-2 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
   },
   "gb864": {
-    "text": "Psalm 105 (104 in the Vulgate numbering) is a historical psalm that retells God's covenant faithfulness from Abraham through the Exodus and the conquest of Canaan. Its opening verses reappear almost word for word in 1 Chronicles 16, where David hands this very text to Asaph to be sung before the Ark on the day it was carried into Jerusalem, making it one of the rare psalms the Old Testament itself shows being composed for a specific act of worship.",
+    "text": "Psalm 105 (104 in the Vulgate numbering) is a historical psalm that retells God's covenant faithfulness from Abraham through the Exodus and the conquest of Canaan. Its opening verses reappear almost word for word in 1 Chronicles 16, where David hands this very text to Asaph to be sung before the Ark on the day it was carried into Jerusalem, making it one of the rare psalms the Old Testament itself shows being composed.",
     "source": "USCCB, Psalm 105; 1 Chronicles, chapter 16."
   },
   "gb865": {
@@ -1948,7 +1952,7 @@ window.COMMENTARY = {
     "source": "Matt. 6:33 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb870": {
-    "text": "Laetamini in Domino draws a single verse from Psalm 32, verse 11, lifting the closing call to rejoice and leaving behind the psalm's preceding warnings about obstinacy and the scourges of sinners. The double alleluia is the chant's own addition for Paschal Time, absent from the psalm text. The opening words also attracted a Renaissance polyphonic setting: Ghiselin Danckerts (c. 1510, died 1567), a Dutch composer who served as a singer at the Papal Chapel in Rome from 1538 to 1565, wrote an eight-voice motet on Laetamini in domino, which survives in manuscript.",
+    "text": "Laetamini in Domino draws a single verse from Psalm 32, verse 11, lifting the closing call to rejoice and leaving behind the psalm's preceding warnings about obstinacy and the scourges of sinners. The double alleluia is the chant's own addition for Paschal Time. The opening words also attracted a Renaissance polyphonic setting: Ghiselin Danckerts (c. 1510, died 1567), a Dutch composer who served as a singer at the Papal Chapel in Rome from 1538 to 1565, wrote an eight-voice motet on Laetamini in domino, which survives in manuscript.",
     "source": "Ps. 32:11 (Vulgate numbering Ps. 31:11) (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"Ghiselin Danckerts\" (rev. 1264312428)"
   },
   "gb873": {
@@ -1964,15 +1968,15 @@ window.COMMENTARY = {
     "source": "Ps. 59:2 (Vulgate numbering Ps. 58:2) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb885": {
-    "text": "Visionem quam vidistis preserves Christ's command that the disciples keep the vision silent until the Son of Man rises. The communion for the second Sunday of Lent holds revelation and silence together within the promise of resurrection.",
-    "source": "Matt. 17:9 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
+    "text": "Matthew 17:9 places Christ's command as he and the disciples come down from the mountain. The Communion keeps the vision silent until the Son of Man rises from the dead, a restraint followed by the disciples' question about Elias.",
+    "source": "Matt. 17:9 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry); Divinum Officium, Sancti-08-06 (Missale Romanum formulary)"
   },
   "gb886": {
     "text": "Psalm 31:3 in the Vulgate asks to be made a house of refuge, using the word \"domum\"; this Gradual quietly substitutes \"locum,\" a place of refuge. The versicle then reaches back one verse to verse 2, whose opening words \"In te, Domine, speravi; non confundar in aeternum\" the chant rearranges as \"Deus, in te sperávi: Dómine, non confúndar in aetérnum,\" joining the two verses into a single movement of trust and petition.",
     "source": "Ps. 31:3 (Vulgate numbering Ps. 30:3) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb888": {
-    "text": "Gloriosus Deus draws from Exodus 15:11, part of Moses's canticle after the crossing of the Red Sea, but adapts the Vulgate text: where the original reads \"magnificus in sanctitate,\" the chant substitutes \"in sanctis suis,\" locating God's glory in his saints rather than in holiness itself, a shift that fits the martyr's feast directly. The verse takes Exodus 15:6 and likewise departs from the Vulgate, replacing \"magnificata est in fortitudine\" with \"glorificata est in virtute\" and \"percussit inimicum\" with \"confregit inimicos.\" The Gospel of this Mass is from Luke 21, in which Jesus tells his disciples they will be handed over, persecuted, and put to death for his name.",
+    "text": "Gloriosus Deus draws from Exodus 15:11, part of Moses's canticle after the crossing of the Red Sea, but adapts the Vulgate text. Where the original reads \"magnificus in sanctitate,\" the chant substitutes \"in sanctis suis,\" locating God's glory in his saints rather than in holiness itself, a shift that fits the martyr's feast. The verse takes Exodus 15:6 and changes it too. \"Magnificata est in fortitudine,\" magnified in strength, becomes \"glorificata est in virtute,\" glorified in power, which repeats the glory of the chant's opening word. \"Percussit inimicum,\" struck the enemy, becomes \"confregit inimicos,\" shattered the enemies, so Pharaoh's single army becomes the many persecutors a martyr faces.",
     "source": "Ex. 15:11, 6 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C3 (Missale Romanum formulary)"
   },
   "gb889": {
@@ -1980,7 +1984,7 @@ window.COMMENTARY = {
     "source": "Ps. 91:1-7, 11-16 (Vulgate numbering Ps. 90:1-7, 11-16) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
   },
   "gb89": {
-    "text": "Qui vult venire draws its words from Matthew 16:24, where Jesus has just rebuked Peter for refusing to accept the passion and then turns to address all his disciples. The chant quietly reshapes the verse's opening: where the Vulgate reads \"Si quis vult post me venire,\" the chant turns the conditional into a relative clause, \"Qui vult venire post me.\" The Gospel assigned to this Mass, Matthew 10:34-42, already contains a closely related line, \"Et qui non accipit crucem suam, et sequitur me, non est me dignus,\" so the Communion antiphon brings the congregation back to the same demand the Gospel placed before them earlier in the liturgy.",
+    "text": "Qui vult venire draws its words from Matthew 16:24, where Jesus has just rebuked Peter for refusing to accept the passion and then turns to address all his disciples. Where the Vulgate reads \"Si quis vult post me venire,\" if any man will come after me, the chant has \"Qui vult venire post me,\" he who will come after me. The Gospel of this Mass, Matthew 10:34-42, contains a closely related line, \"Et qui non accipit crucem suam, et sequitur me, non est me dignus.\" The Communion returns to that command, the same one today's martyr followed.",
     "source": "Matt. 16:24 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C2 (Missale Romanum formulary)"
   },
   "gb890": {
@@ -1992,7 +1996,7 @@ window.COMMENTARY = {
     "source": "John 4:14 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
   },
   "gb896": {
-    "text": "Justi epulentur draws its single verse from the middle of Psalm 68, where it sits between two very different neighbours. The verses immediately before it call for God's enemies to scatter and the wicked to perish as wax melteth before the fire, and the verse immediately after turns to praise, urging the assembly to sing a psalm to God's name. The chant lifts out verse 4 alone, the one verse in that sequence devoted entirely to the rejoicing of the just.",
+    "text": "Justi epulentur draws its single verse from the middle of Psalm 68, where it sits between two very different neighbours. The verses immediately before it call for God's enemies to scatter and the wicked to perish as wax melteth before the fire, and the verse immediately after turns to praise, urging the assembly to sing a psalm to God's name. Verse 4 is devoted entirely to the rejoicing of the just, like the martyrs of today's Mass.",
     "source": "Ps. 68:4 (Vulgate numbering Ps. 67:4) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb899": {
@@ -2016,11 +2020,11 @@ window.COMMENTARY = {
     "source": "Luke 24:35 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb914": {
-    "text": "John 21:24 falls near the very close of the Gospel, with only one verse remaining after it. The chant quotes it closely but omits the phrase \"et scripsit hæc\", so where the scripture reads \"who giveth testimony of these things and hath written these things\", the verse as sung reads only \"who bears witness of these things\". The authorship claim, which the full verse carries as its center of gravity, falls silent. What remains is the testimony itself, and the quiet affirmation that it is true.",
+    "text": "John 21:24 identifies the beloved disciple as both witness and writer, the Vulgate reading \"qui testimonium perhibet de his, et scripsit hæc,\" who bears testimony of these things and wrote these things. The alleluia verse drops \"et scripsit hæc,\" keeping only the testimony.",
     "source": "John 21:24 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb916": {
-    "text": "Orlande de Lassus set this text for six voices in Cantica sacra sex et octo vocibus (Munich, 1585), later reprinted in his posthumous collected edition Magnum opus musicum (1604) — one of the towering figures of the late Renaissance turning to a text most listeners today know only as this Sunday's chant.",
+    "text": "Orlande de Lassus set this text for six voices in Cantica sacra sex et octo vocibus (Munich, 1585), later reprinted in his posthumous collected edition Magnum opus musicum (1604).",
     "source": "CPDL ChoralWiki, \"Oculi mei semper ad Dominum (Orlando di Lasso)\"; IMSLP, \"Oculi mei semper ad Dominum, LV 837 (Lassus, Orlande de).\""
   },
   "gb917": {
@@ -2056,15 +2060,15 @@ window.COMMENTARY = {
     "source": "Ps. 107:20-21 (Vulgate numbering Ps. 106:20-21) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb933": {
-    "text": "Qui timent Dominum draws its verse from Psalm 115, where the psalm reports that those who fear the Lord have hoped in him and found him their helper and protector. The chant turns that report into a wish, asking that they hope in him, and sets it as the Alleluia for Ordinary Time.",
+    "text": "Qui timent Dominum comes last in a sequence of three verses in Psalm 115 that call in turn on the house of Israel, the house of Aaron, and everyone who fears the Lord to hope in him. The Alleluia takes only the third, the one open to every people, and sings it before the Gospel that is offered to all nations.",
     "source": "Ps. 115:11 (Vulgate numbering Ps. 113:19) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb937": {
-    "text": "Jubilate Deo universa terra draws from Psalm 66, but not from three consecutive verses. Verses 1 and 2 open with a universal call to praise, and the chant then leaps to verse 16, where the psalmist turns personal: \"Come and hear, all ye that fear God, and I will tell you what great things he hath done for my soul.\" The intervening verses, including vows of sacrifice, are set aside entirely, so the offertory moves directly from the outward summons to the inward testimony.",
+    "text": "Jubilate Deo universa terra draws from Psalm 66, but skips from verse 2 to verse 16, passing over thirteen verses that include the psalmist's vows, sacrifices, and reflection on God's might. The antiphon also repeats the opening cry, \"Jubilate Deo universa terra,\" a second time before moving to verse 2, where it then drops the psalm's own closing phrase, \"date gloriam laudi ejus\" (give glory to his praise), moving instead straight to the personal invitation of verse 16: come and hear what great things the Lord has done for my soul.",
     "source": "Ps. 66:1-2, 16 (Vulgate numbering Ps. 65:1-2, 16) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb938": {
-    "text": "Me exspectaverunt draws its two verses directly from Psalm 119, verses 95 and 96, quoted complete and in sequence without omission or rearrangement. The Gospel of the day, from Matthew 13, closes with Jesus asking his disciples \"Intellexistis haec omnia?\", have you understood all these things. The introit's answer, spoken in the voice of the virgin, has already been given: \"testimonia tua, Domine, intellexi,\" meaning that the Lord's testimonies have been understood, an answer offered in prayer before the Gospel question is even asked.",
+    "text": "Me exspectaverunt draws its two verses directly from Psalm 119, quoting verses 95 and 96. The Gospel of the day, from Matthew 13, closes with Jesus asking his disciples \"Intellexistis haec omnia?\", have you understood all these things. The introit's answer, spoken in the voice of the virgin, has already been given: \"testimonia tua, Domine, intellexi.\"",
     "source": "Ps. 119:95-96 (Vulgate numbering Ps. 118:95-96) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C6a (Missale Romanum formulary)"
   },
   "gb941": {
@@ -2096,7 +2100,7 @@ window.COMMENTARY = {
     "source": "Matt. 12:50 (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb960": {
-    "text": "Assumpta est Maria proclaims Mary in heaven for the Assumption's Alleluia. The short verse turns immediately to the rejoicing of the angels, so the feast is sung as shared heavenly joy.",
+    "text": "At the Assumption, the Alleluia announces Mary's taking up into heaven and hears the angelic host rejoice. The feast's proclamation is therefore answered by a heavenly chorus.",
     "source": "Chant of the Day (this project's own chant entry)"
   },
   "gb962": {
@@ -2128,15 +2132,15 @@ window.COMMENTARY = {
     "source": "Chant of the Day (this project's own chant entry)"
   },
   "gb984": {
-    "text": "St. Andrew's Alleluia speaks in one short sentence: the Lord loved Andrew with a sweet fragrance. The brief acclamation gives the apostle's feast a language of divine delight rather than biography.",
+    "text": "St. Andrew's Alleluia speaks in one short sentence: the Lord loved Andrew with a sweet fragrance. The Gospel that follows shows that love at its beginning, when Jesus calls Andrew and his brother Peter from their nets by the Sea of Galilee.",
     "source": "Chant of the Day (this project's own chant entry)"
   },
   "gb985": {
-    "text": "Benedicite Dominum draws on a single verse from Psalm 103, one of three consecutive verses in which the psalm calls on the angels, then all the heavenly hosts, then all creation to bless the Lord. The next verse widens the call to the heavenly hosts who do his will, and the one after that to every work of God in every place. The Introit takes only the first of these three, addressing the angels alone, on the feast that bears their names.",
-    "source": "Ps. 103:20 (Vulgate numbering Ps. 102:20) (Douay-Rheims; Latin from the Clementine Vulgate)"
+    "text": "The Mass for Michaelmas reuses this same Psalm 103:20 (102 in the Vulgate numbering) text twice over: once as the Introit, and again as the day's Gradual. A polyphonic setting of that Gradual text survives from the Brazilian composer José Maurício Nunes Garcia (1767-1830), who served as chapel master of the royal chapel in Rio de Janeiro after the Portuguese court moved there in 1808.",
+    "source": "chantblog, \"The Feast of St. Michael and All Angels (September 29): Benedicite Dominum\"; Wikipedia, \"José Maurício Nunes Garcia.\""
   },
   "gb986": {
-    "text": "De profundis clamavi draws its words from the opening two verses of Psalm 130, one of the six penitential psalms, but reshapes them. The psalm's second verse reads in full, \"Lord, hear my voice. Let thy ears be attentive to the voice of my supplication\"; this Offertory keeps only the first half, and changes \"vocem meam\" to \"orationem meam,\" so \"hear my voice\" becomes \"hear my prayer.\" The antiphon then closes by repeating the opening cry, \"de profundis clamavi ad te, Domine,\" giving the whole a circular, insistent shape that the psalm itself does not have.",
+    "text": "De profundis clamavi draws its words from the opening two verses of Psalm 130, one of the six penitential psalms, but reshapes them. The psalm's second verse reads in full, \"Lord, hear my voice. Let thy ears be attentive to the voice of my supplication.\" This Offertory keeps only the first half and changes \"vocem meam\" to \"orationem meam,\" so \"hear my voice\" becomes \"hear my prayer.\" The change suits the Offertory, when the gifts are placed on the altar and, at a High Mass, incensed with the words of Psalm 141, \"let my prayer be directed as incense in thy sight.\"",
     "source": "Ps. 130:1-2 (Vulgate numbering Ps. 129:1-2) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb989": {
@@ -2148,7 +2152,7 @@ window.COMMENTARY = {
     "source": "Ps. 104:30 (Vulgate numbering Ps. 103:30) (Douay-Rheims; Latin from the Clementine Vulgate)"
   },
   "gb990": {
-    "text": "This last Sunday of Eastertide, between Ascension Thursday and Pentecost, drew its older name, Exaudi Sunday, from the opening word of this Introit. The body of the text takes in verses from Psalm 27 (Psalm 26 in the Vulgate numbering), the same verses, \"tibi dixit cor meum, quaesivi vultum tuum,\" that form the entire text of this app's 2nd-Sunday-of-Lent Introit, here extended and brought to a close with the season's double Alleluia.",
+    "text": "This last Sunday of Eastertide, between Ascension Thursday and Pentecost, drew its older name, Exaudi Sunday, from the opening word of this Introit. The body of the text takes in verses from Psalm 27 (Psalm 26 in the Vulgate numbering), \"tibi dixit cor meum, quaesivi vultum tuum.\" Those same verses form the entire text of the Introit for the Second Sunday of Lent. Here they are extended with the season's double Alleluia.",
     "source": "chantblog, \"The Introit for the Seventh Sunday of Easter: Exaudi, Domine.\""
   },
   "gb993": {
