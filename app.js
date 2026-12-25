@@ -464,16 +464,16 @@ function showChant(entry, random) {
   backBtn.hidden = backStack.length === 0;
 }
 
-// `replace` swaps the current history entry (used when replacing a random
-// pick that failed to render) rather than pushing a new one.
+// `replace` swaps the current history entry (used on arrival, and when replacing
+// a random pick that failed to render) rather than pushing a new one.
 function pickRandom(replace) {
   const pool = CHANTS.filter(function (c) { return !badIds.has(c.id) && c.id !== currentId; });
   if (pool.length === 0) return;
   const entry = pool[Math.floor(Math.random() * pool.length)];
   backStack.length = 0;
   showChant(entry, true);
-  if (replace === true) history.replaceState({ id: entry.id }, "", location.pathname);
-  else history.pushState({ id: entry.id }, "", location.pathname);
+  if (replace === true) history.replaceState({ id: entry.id }, "", "?chant=" + entry.id);
+  else history.pushState({ id: entry.id }, "", "?chant=" + entry.id);
 }
 
 // Chip clicks + deep-link resolution funnel here. `push` is false when
@@ -626,6 +626,6 @@ if (CHANTS.length === 0) {
     showChant(initial);
     history.replaceState({ id: initial.id }, "", "?chant=" + initial.id);
   } else {
-    pickRandom();
+    pickRandom(true);
   }
 }

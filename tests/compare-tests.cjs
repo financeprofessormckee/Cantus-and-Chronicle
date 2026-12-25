@@ -188,3 +188,15 @@ test('every Introit resolves without error across the lectionary cycle', () => {
     for (const cell of rows.flat()) assert.ok(cell && !cell.includes('undefined'), date.toISOString());
   }
 });
+
+test('a random chant gets the same shareable address as a chosen one', () => {
+  const app = openApp('?chant=gb128');
+  const before = app.log.history.length;
+  for (let i = 0; i < 5; i++) app.elements['random-btn'].dispatch('click');
+  const added = app.log.history.slice(before);
+  assert.equal(added.length, 5);
+  for (const url of added) assert.match(url, /^\?chant=gb\d+$/);
+  // Opening the address shows that chant, as a reload would.
+  const title = app.elements['chant-title']?.textContent;
+  if (title) assert.equal(openApp(added.at(-1)).elements['chant-title'].textContent, title);
+});
