@@ -22,7 +22,8 @@
  *     solemnities (Assumption, All Saints, All Souls, Immaculate Conception) that
  *     the modern calendar already authors with identical Graduale chant text — see
  *     the FIXED map below. The rest of the 1962 *sanctoral* (saints' days), octaves,
- *     and commemorations are out of scope — intentional gaps, not bugs.
+ *     and commemorations are out of scope — intentional gaps, not bugs. The one
+ *     commemoration shown is St. Sylvester's, December 31, in the `commemoration` field.
  *   - Occurrence follows the 1960 rubrics where a feast meets a Sunday or is impeded:
  *     see outranksSunday and transfersFor below.
  *   - Epiphany fixed to Jan 6; Ascension on Thursday; Corpus Christi on its Thursday;
@@ -78,8 +79,10 @@
   // Conception alone also displaces a class I Sunday, the one of Advent it meets.
   var SANCTORAL_1962 = {
     "1-20": { key: "fabian-sebastian", title: "Sts. Fabian and Sebastian, Martyrs", rank: "Duplex", color: "red", link: "https://en.wikipedia.org/wiki/Saint_Sebastian" },
+    "2-1": { key: "ignatius-antioch", title: "St. Ignatius, Bishop and Martyr", rank: "Duplex", color: "red", link: "https://en.wikipedia.org/wiki/Ignatius_of_Antioch" },
     "2-2": { key: "candlemas", outranksSunday: true, title: "The Purification of the Blessed Virgin Mary (Candlemas)", rank: "Feast", color: "white", link: "https://en.wikipedia.org/wiki/Presentation_of_Jesus_at_the_Temple" },
     "2-12": { key: "seven-founders", title: "Ss. Seven Founders of the Servite Order, Confessors", rank: "Duplex", color: "white", link: "https://en.wikipedia.org/wiki/Seven_Holy_Founders_of_the_Servite_Order" },
+    "2-22": { key: "chair-peter", title: "The Chair of St. Peter, Apostle", rank: "Duplex II classis", color: "white", link: "https://en.wikipedia.org/wiki/Chair_of_Saint_Peter" },
     "2-24": { key: "common-apostles", orationsKey: "matthias", title: "St. Matthias, Apostle", rank: "Duplex II classis", color: "red", link: "https://en.wikipedia.org/wiki/Matthias" },
     "3-19": { key: "joseph", title: "St. Joseph, Spouse of the Blessed Virgin Mary", rank: "Duplex I classis", color: "white", link: "https://en.wikipedia.org/wiki/Saint_Joseph" },
     "3-25": { key: "annunciation", title: "The Annunciation of the Blessed Virgin Mary", rank: "Duplex I classis", color: "white", link: "https://en.wikipedia.org/wiki/Annunciation" },
@@ -113,6 +116,7 @@
     "11-18": { key: "dedication-lateran", title: "The Dedication of the Basilicas of Sts. Peter and Paul, Apostles",
       rank: "Duplex majus", color: "white", link: "https://en.wikipedia.org/wiki/St._Peter%27s_Basilica" },
     "11-30": { key: "andrew", title: "St. Andrew, Apostle", rank: "Duplex II classis", color: "red", link: "https://en.wikipedia.org/wiki/Andrew_the_Apostle" },
+    "12-6": { key: "nicholas", title: "St. Nicholas, Bishop and Confessor", rank: "Duplex", color: "white", link: "https://en.wikipedia.org/wiki/Saint_Nicholas" },
     "12-8": { key: "immaculate-conception", outranksSunday: true, title: "The Immaculate Conception of the Blessed Virgin Mary",
       rank: "Solemnity", link: "https://en.wikipedia.org/wiki/Immaculate_Conception" },
     "12-21": { key: "thomas-apostle", title: "St. Thomas, Apostle", rank: "Duplex II classis", color: "red", link: "https://en.wikipedia.org/wiki/Thomas_the_Apostle" },
@@ -176,83 +180,83 @@
   // the 1960 reform dropped him (Acta Apostolicae Sedis 52, 1960, p. 707 no. 8f).
   var LESSER_1962 = {
     "1-14": { key: "common-confessor-doctor", orationsKey: "hilary", title: "St. Hilary, Bishop, Confessor and Doctor of the Church", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Hilary_of_Poitiers" },
-    "1-16": { key: "common-martyr-bishop", orationsKey: "marcellus", title: "St. Marcellus, Pope and Martyr", rank: "Semiduplex", color: "red", link: "https://en.wikipedia.org/wiki/Pope_Marcellus_I" },
-    "1-22": { key: "common-several-martyrs", orationsKey: "vincent-anastasius", title: "Sts. Vincent and Anastasius, Martyrs", rank: "Semiduplex", color: "red", link: "https://en.wikipedia.org/wiki/Vincent_of_Saragossa" },
-    "1-24": { key: "common-martyr-2", orationsKey: "timothy", title: "St. Timothy, Bishop and Martyr", rank: "Duplex", color: "red", link: "https://en.wikipedia.org/wiki/Saint_Timothy" },
-    "1-26": { key: "common-martyr-2", orationsKey: "polycarp", title: "St. Polycarp, Bishop and Martyr", rank: "Duplex", color: "red", link: "https://en.wikipedia.org/wiki/Polycarp" },
-    "1-28": { key: "common-confessor", orationsKey: "peter-nolasco", title: "St. Peter Nolasco, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Peter_Nolasco" },
+    "1-16": { key: "common-pope", orationsKey: "marcellus", title: "St. Marcellus, Pope and Martyr", rank: "Semiduplex", color: "red", link: "https://en.wikipedia.org/wiki/Pope_Marcellus_I" },
+    "1-22": { key: "common-several-martyrs-2", orationsKey: "vincent-anastasius", title: "Sts. Vincent and Anastasius, Martyrs", rank: "Semiduplex", color: "red", link: "https://en.wikipedia.org/wiki/Vincent_of_Saragossa" },
+    "1-24": { key: "common-martyr-bishop-2", orationsKey: "timothy", title: "St. Timothy, Bishop and Martyr", rank: "Duplex", color: "red", link: "https://en.wikipedia.org/wiki/Saint_Timothy" },
+    "1-26": { key: "common-martyr-bishop", orationsKey: "polycarp", title: "St. Polycarp, Bishop and Martyr", rank: "Duplex", color: "red", link: "https://en.wikipedia.org/wiki/Polycarp" },
+    "1-28": { key: "common-confessor-2", orationsKey: "peter-nolasco", title: "St. Peter Nolasco, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Peter_Nolasco" },
     "1-29": { key: "common-confessor-doctor", orationsKey: "francis-de-sales", title: "St. Francis de Sales, Bishop, Confessor and Doctor of the Church", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Francis_de_Sales" },
     "1-30": { key: "common-virgin-martyr", orationsKey: "martina", title: "St. Martina, Virgin and Martyr", rank: "Semiduplex", color: "red", link: "https://en.wikipedia.org/wiki/Martina_of_Rome" },
-    "2-3": { key: "common-martyr-2", orationsKey: "blaise", title: "St. Blaise, Bishop and Martyr", rank: "Duplex", color: "red", link: "https://en.wikipedia.org/wiki/Saint_Blaise" },
+    "2-3": { key: "common-martyr-bishop", orationsKey: "blaise", title: "St. Blaise, Bishop and Martyr", rank: "Duplex", color: "red", link: "https://en.wikipedia.org/wiki/Saint_Blaise" },
     "2-4": { key: "common-confessor-bishop", orationsKey: "andrew-corsini", title: "St. Andrew Corsini, Bishop and Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Andrew_Corsini" },
-    "2-5": { key: "common-virgin-martyr", orationsKey: "agatha", title: "St. Agatha, Virgin and Martyr", rank: "Duplex", color: "red", link: "https://en.wikipedia.org/wiki/Agatha_of_Sicily" },
+    "2-5": { key: "agatha", title: "St. Agatha, Virgin and Martyr", rank: "Duplex", color: "red", link: "https://en.wikipedia.org/wiki/Agatha_of_Sicily" },
     "2-8": { key: "common-confessor", orationsKey: "john-of-matha", title: "St. John of Matha, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/John_of_Matha" },
     "2-9": { key: "common-confessor-doctor", orationsKey: "cyril-alexandria", title: "St. Cyril of Alexandria, Bishop, Confessor and Doctor of the Church", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Cyril_of_Alexandria" },
-    "2-10": { key: "common-virgin", orationsKey: "scholastica", title: "St. Scholastica, Virgin", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Scholastica" },
-    "2-14": { key: "common-martyr-3", orationsKey: "valentine", title: "St. Valentine, Priest and Martyr", rank: "Simplex", color: "red", link: "https://en.wikipedia.org/wiki/Saint_Valentine" },
-    "2-18": { key: "common-martyr-2", orationsKey: "simeon", title: "St. Simeon, Bishop and Martyr", rank: "Simplex", color: "red", link: "https://en.wikipedia.org/wiki/Simeon_of_Jerusalem" },
+    "2-10": { key: "common-virgin-not-martyr", orationsKey: "scholastica", title: "St. Scholastica, Virgin", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Scholastica" },
+    "2-14": { key: "common-martyr-2", orationsKey: "valentine", title: "St. Valentine, Priest and Martyr", rank: "Simplex", color: "red", link: "https://en.wikipedia.org/wiki/Saint_Valentine" },
+    "2-18": { key: "common-martyr-bishop-2", orationsKey: "simeon", title: "St. Simeon, Bishop and Martyr", rank: "Simplex", color: "red", link: "https://en.wikipedia.org/wiki/Simeon_of_Jerusalem" },
     "3-4": { key: "common-confessor", orationsKey: "casimir", title: "St. Casimir, Confessor", rank: "Semiduplex", link: "https://en.wikipedia.org/wiki/Saint_Casimir" },
     "3-7": { key: "common-confessor-doctor", orationsKey: "thomas-aquinas", title: "St. Thomas Aquinas, Confessor and Doctor of the Church", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Thomas_Aquinas" },
     "3-8": { key: "common-confessor", orationsKey: "john-of-god", title: "St. John of God, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/John_of_God_(saint)" },
-    "3-12": { key: "common-confessor-doctor", orationsKey: "gregory-great", title: "St. Gregory the Great, Pope, Confessor and Doctor of the Church", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Pope_Gregory_I" },
+    "3-12": { key: "common-pope", orationsKey: "gregory-great", title: "St. Gregory the Great, Pope, Confessor and Doctor of the Church", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Pope_Gregory_I" },
     "3-17": { key: "common-confessor-bishop", orationsKey: "patrick", title: "St. Patrick, Bishop and Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Saint_Patrick" },
     "3-18": { key: "common-confessor-doctor", orationsKey: "cyril-jerusalem", title: "St. Cyril of Jerusalem, Bishop, Confessor and Doctor of the Church", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Cyril_of_Jerusalem" },
-    "4-2": { key: "common-confessor", orationsKey: "francis-of-paola", title: "St. Francis of Paola, Confessor", rank: "Simplex", link: "https://en.wikipedia.org/wiki/Francis_of_Paola" },
+    "4-2": { key: "common-confessor-2", orationsKey: "francis-of-paola", title: "St. Francis of Paola, Confessor", rank: "Simplex", link: "https://en.wikipedia.org/wiki/Francis_of_Paola" },
     "4-4": { key: "common-confessor-doctor", orationsKey: "isidore", title: "St. Isidore, Bishop, Confessor and Doctor of the Church", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Isidore_of_Seville" },
     "4-5": { key: "common-confessor", orationsKey: "vincent-ferrer", title: "St. Vincent Ferrer, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Vincent_Ferrer" },
-    "4-17": { key: "common-martyr-bishop", orationsKey: "anicetus", title: "St. Anicetus, Pope and Martyr", rank: "Simplex", color: "red", link: "https://en.wikipedia.org/wiki/Pope_Anicetus" },
+    "4-17": { key: "common-pope", orationsKey: "anicetus", title: "St. Anicetus, Pope and Martyr", rank: "Simplex", color: "red", link: "https://en.wikipedia.org/wiki/Pope_Anicetus" },
     "4-21": { key: "common-confessor-doctor", orationsKey: "anselm", title: "St. Anselm, Bishop, Confessor and Doctor of the Church", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Anselm_of_Canterbury" },
     "4-27": { key: "common-confessor-doctor", orationsKey: "peter-canisius", title: "St. Peter Canisius, Confessor and Doctor of the Church", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Peter_Canisius" },
-    "4-30": { key: "common-virgin", orationsKey: "catherine-siena", title: "St. Catherine of Siena, Virgin", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Catherine_of_Siena" },
+    "4-30": { key: "common-virgin-not-martyr", orationsKey: "catherine-siena", title: "St. Catherine of Siena, Virgin", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Catherine_of_Siena" },
     "5-7": { key: "common-martyr-2", orationsKey: "stanislaus", title: "St. Stanislaus, Bishop and Martyr", rank: "Duplex", color: "red", link: "https://en.wikipedia.org/wiki/Stanislaus_of_Szczepan%C3%B3w" },
     "5-9": { key: "common-confessor-doctor", orationsKey: "gregory-nazianzen", title: "St. Gregory Nazianzen, Bishop, Confessor and Doctor of the Church", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Gregory_of_Nazianzus" },
     "5-10": { key: "common-confessor-bishop", orationsKey: "antoninus", title: "St. Antoninus, Bishop and Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Antoninus_of_Florence" },
     "5-16": { key: "common-confessor-bishop", orationsKey: "ubaldus", title: "St. Ubaldus, Bishop and Confessor", rank: "Semiduplex", link: "https://en.wikipedia.org/wiki/Ubald" },
     "5-17": { key: "common-confessor", orationsKey: "paschal-baylon", title: "St. Paschal Baylon, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Paschal_Bayl%C3%B3n" },
     "5-23": { key: "common-confessor", orationsKey: "john-baptist-de-rossi", title: "St. John Baptist de Rossi, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/John_Baptist_de_Rossi" },
-    "5-29": { key: "common-virgin", orationsKey: "mary-magdalene-de-pazzi", title: "St. Mary Magdalene de Pazzi, Virgin", rank: "Semiduplex", link: "https://en.wikipedia.org/wiki/Mary_Magdalene_de%27_Pazzi" },
-    "5-30": { key: "common-martyr-bishop", orationsKey: "felix-i", title: "St. Felix I, Pope and Martyr", rank: "Simplex", color: "red", link: "https://en.wikipedia.org/wiki/Pope_Felix_I" },
-    "6-1": { key: "common-virgin", orationsKey: "angela-merici", title: "St. Angela Merici, Virgin", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Angela_Merici" },
+    "5-29": { key: "common-virgin-not-martyr", orationsKey: "mary-magdalene-de-pazzi", title: "St. Mary Magdalene de Pazzi, Virgin", rank: "Semiduplex", link: "https://en.wikipedia.org/wiki/Mary_Magdalene_de%27_Pazzi" },
+    "5-30": { key: "common-pope", orationsKey: "felix-i", title: "St. Felix I, Pope and Martyr", rank: "Simplex", color: "red", link: "https://en.wikipedia.org/wiki/Pope_Felix_I" },
+    "6-1": { key: "common-virgin-not-martyr", orationsKey: "angela-merici", title: "St. Angela Merici, Virgin", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Angela_Merici" },
     "6-6": { key: "common-confessor-bishop", orationsKey: "norbert", title: "St. Norbert, Bishop and Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Norbert_of_Xanten" },
     "6-13": { key: "common-confessor-doctor", orationsKey: "anthony-padua", title: "St. Anthony of Padua, Confessor and Doctor of the Church", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Anthony_of_Padua" },
     "6-18": { key: "common-confessor-doctor", orationsKey: "ephraem", title: "St. Ephraem, Confessor and Doctor of the Church", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Ephrem_the_Syrian" },
-    "6-19": { key: "common-virgin", orationsKey: "juliana-falconieri", title: "St. Juliana Falconieri, Virgin", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Juliana_Falconieri" },
-    "6-20": { key: "common-martyr-bishop", orationsKey: "silverius", title: "St. Silverius, Pope and Martyr", rank: "Simplex", color: "red", link: "https://en.wikipedia.org/wiki/Pope_Silverius" },
-    "7-11": { key: "common-martyr-bishop", orationsKey: "pius-i", title: "St. Pius I, Pope and Martyr", rank: "Simplex", color: "red", link: "https://en.wikipedia.org/wiki/Pope_Pius_I" },
-    "7-19": { key: "common-confessor", orationsKey: "vincent-de-paul", title: "St. Vincent de Paul, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Vincent_de_Paul" },
-    "7-29": { key: "common-virgin", orationsKey: "martha", title: "St. Martha, Virgin", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Martha" },
+    "6-19": { key: "common-virgin-not-martyr", orationsKey: "juliana-falconieri", title: "St. Juliana Falconieri, Virgin", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Juliana_Falconieri" },
+    "6-20": { key: "common-pope", orationsKey: "silverius", title: "St. Silverius, Pope and Martyr", rank: "Simplex", color: "red", link: "https://en.wikipedia.org/wiki/Pope_Silverius" },
+    "7-11": { key: "common-pope", orationsKey: "pius-i", title: "St. Pius I, Pope and Martyr", rank: "Simplex", color: "red", link: "https://en.wikipedia.org/wiki/Pope_Pius_I" },
+    "7-19": { key: "common-confessor-2", orationsKey: "vincent-de-paul", title: "St. Vincent de Paul, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Vincent_de_Paul" },
+    "7-29": { key: "common-virgin-not-martyr", orationsKey: "martha", title: "St. Martha, Virgin", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Martha" },
     "8-9": { key: "common-confessor", orationsKey: "john-mary-vianney", title: "St. John Mary Vianney, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Jean_Vianney" },
-    "8-12": { key: "common-virgin", orationsKey: "clare", title: "St. Clare, Virgin", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Clare_of_Assisi" },
+    "8-12": { key: "common-virgin-not-martyr", orationsKey: "clare", title: "St. Clare, Virgin", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Clare_of_Assisi" },
     "8-17": { key: "common-confessor", orationsKey: "hyacinth", title: "St. Hyacinth, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Hyacinth_of_Poland" },
     "8-19": { key: "common-confessor", orationsKey: "john-eudes", title: "St. John Eudes, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/John_Eudes" },
-    "8-23": { key: "common-confessor", orationsKey: "philip-benizi", title: "St. Philip Benizi, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Philip_Benizi_de_Damiani" },
-    "8-26": { key: "common-martyr-bishop", orationsKey: "zephyrinus", title: "St. Zephyrinus, Pope and Martyr", rank: "Simplex", color: "red", link: "https://en.wikipedia.org/wiki/Pope_Zephyrinus" },
-    "8-30": { key: "common-virgin", orationsKey: "rose-of-lima", title: "St. Rose of Lima, Virgin", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Rose_of_Lima" },
+    "8-23": { key: "common-confessor-2", orationsKey: "philip-benizi", title: "St. Philip Benizi, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Philip_Benizi_de_Damiani" },
+    "8-26": { key: "common-pope", orationsKey: "zephyrinus", title: "St. Zephyrinus, Pope and Martyr", rank: "Simplex", color: "red", link: "https://en.wikipedia.org/wiki/Pope_Zephyrinus" },
+    "8-30": { key: "common-virgin-not-martyr", orationsKey: "rose-of-lima", title: "St. Rose of Lima, Virgin", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Rose_of_Lima" },
     "8-31": { key: "common-confessor", orationsKey: "raymond-nonnatus", title: "St. Raymond Nonnatus, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Raymond_Nonnatus" },
-    "9-10": { key: "common-confessor", orationsKey: "nicholas-tolentino", title: "St. Nicholas of Tolentino, Confessor", rank: "Semiduplex", link: "https://en.wikipedia.org/wiki/Nicholas_of_Tolentino" },
-    "9-11": { key: "common-several-martyrs", orationsKey: "protus-hyacinth", title: "Sts. Protus and Hyacinth, Martyrs", rank: "Simplex", color: "red", link: "https://en.wikipedia.org/wiki/Protus_and_Hyacinth" },
-    "9-19": { key: "common-several-martyrs", orationsKey: "januarius", title: "St. Januarius, Bishop, and Companions, Martyrs", rank: "Semiduplex", color: "red", link: "https://en.wikipedia.org/wiki/Januarius" },
+    "9-10": { key: "common-confessor-2", orationsKey: "nicholas-tolentino", title: "St. Nicholas of Tolentino, Confessor", rank: "Semiduplex", link: "https://en.wikipedia.org/wiki/Nicholas_of_Tolentino" },
+    "9-11": { key: "common-several-martyrs-3", orationsKey: "protus-hyacinth", title: "Sts. Protus and Hyacinth, Martyrs", rank: "Simplex", color: "red", link: "https://en.wikipedia.org/wiki/Protus_and_Hyacinth" },
+    "9-19": { key: "common-several-martyrs-3", orationsKey: "januarius", title: "St. Januarius, Bishop, and Companions, Martyrs", rank: "Semiduplex", color: "red", link: "https://en.wikipedia.org/wiki/Januarius" },
     "10-6": { key: "common-confessor", orationsKey: "bruno", title: "St. Bruno, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Bruno_of_Cologne" },
     "10-13": { key: "common-confessor", orationsKey: "edward-confessor", title: "St. Edward the Confessor, King", rank: "Semiduplex", link: "https://en.wikipedia.org/wiki/Edward_the_Confessor" },
-    "10-14": { key: "common-martyr-bishop", orationsKey: "callistus-i", title: "St. Callistus I, Pope and Martyr", rank: "Simplex", color: "red", link: "https://en.wikipedia.org/wiki/Pope_Callixtus_I" },
-    "10-15": { key: "common-virgin", orationsKey: "teresa-avila", title: "St. Teresa of Ávila, Virgin", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Teresa_of_%C3%81vila" },
-    "10-19": { key: "common-confessor", orationsKey: "peter-alcantara", title: "St. Peter of Alcantara, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Peter_of_Alc%C3%A1ntara" },
-    "10-26": { key: "common-martyr-bishop", orationsKey: "evaristus", title: "St. Evaristus, Pope and Martyr", rank: "Simplex", color: "red", link: "https://en.wikipedia.org/wiki/Pope_Evaristus" },
+    "10-14": { key: "common-pope", orationsKey: "callistus-i", title: "St. Callistus I, Pope and Martyr", rank: "Simplex", color: "red", link: "https://en.wikipedia.org/wiki/Pope_Callixtus_I" },
+    "10-15": { key: "common-virgin-not-martyr", orationsKey: "teresa-avila", title: "St. Teresa of Ávila, Virgin", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Teresa_of_%C3%81vila" },
+    "10-19": { key: "common-confessor-2", orationsKey: "peter-alcantara", title: "St. Peter of Alcantara, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Peter_of_Alc%C3%A1ntara" },
+    "10-26": { key: "common-pope", orationsKey: "evaristus", title: "St. Evaristus, Pope and Martyr", rank: "Simplex", color: "red", link: "https://en.wikipedia.org/wiki/Pope_Evaristus" },
     "11-10": { key: "common-confessor", orationsKey: "andrew-avellino", title: "St. Andrew Avellino, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Andrew_Avellino" },
-    "11-11": { key: "common-confessor-bishop", orationsKey: "martin-of-tours", title: "St. Martin of Tours, Bishop and Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Martin_of_Tours" },
-    "11-12": { key: "common-martyr-bishop", orationsKey: "martin-i", title: "St. Martin I, Pope and Martyr", rank: "Semiduplex", color: "red", link: "https://en.wikipedia.org/wiki/Pope_Martin_I" },
-    "11-13": { key: "common-confessor", orationsKey: "didacus", title: "St. Didacus, Confessor", rank: "Semiduplex", link: "https://en.wikipedia.org/wiki/Didacus_of_Alcal%C3%A1" },
-    "11-16": { key: "common-virgin", orationsKey: "gertrude", title: "St. Gertrude, Virgin", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Gertrude_the_Great" },
+    "11-11": { key: "martin-of-tours", commonKey: "common-confessor-bishop", orationsKey: "martin-of-tours", title: "St. Martin of Tours, Bishop and Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Martin_of_Tours" },
+    "11-12": { key: "common-pope", orationsKey: "martin-i", title: "St. Martin I, Pope and Martyr", rank: "Semiduplex", color: "red", link: "https://en.wikipedia.org/wiki/Pope_Martin_I" },
+    "11-13": { key: "common-confessor-2", orationsKey: "didacus", title: "St. Didacus, Confessor", rank: "Semiduplex", link: "https://en.wikipedia.org/wiki/Didacus_of_Alcal%C3%A1" },
+    "11-16": { key: "common-virgin-not-martyr", orationsKey: "gertrude", title: "St. Gertrude, Virgin", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Gertrude_the_Great" },
     "11-17": { key: "common-confessor-bishop", orationsKey: "gregory-thaumaturgus", title: "St. Gregory Thaumaturgus, Bishop and Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Gregory_Thaumaturgus" },
-    "11-20": { key: "common-confessor", orationsKey: "felix-of-valois", title: "St. Felix of Valois, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Felix_of_Valois" },
-    "11-22": { key: "common-virgin-martyr", orationsKey: "cecilia", title: "St. Cecilia, Virgin and Martyr", rank: "Duplex", color: "red", link: "https://en.wikipedia.org/wiki/Cecilia_of_Rome" },
-    "11-23": { key: "common-martyr-bishop", orationsKey: "clement-i", title: "St. Clement I, Pope and Martyr", rank: "Duplex", color: "red", link: "https://en.wikipedia.org/wiki/Clement_of_Rome" },
+    "11-20": { key: "common-confessor-2", orationsKey: "felix-of-valois", title: "St. Felix of Valois, Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Felix_of_Valois" },
+    "11-22": { key: "cecilia", commonKey: "common-virgin-martyr", orationsKey: "cecilia", title: "St. Cecilia, Virgin and Martyr", rank: "Duplex", color: "red", link: "https://en.wikipedia.org/wiki/Cecilia_of_Rome" },
+    "11-23": { key: "clement-i", commonKey: "common-pope", orationsKey: "clement-i", title: "St. Clement I, Pope and Martyr", rank: "Duplex", color: "red", link: "https://en.wikipedia.org/wiki/Clement_of_Rome" },
     "11-24": { key: "common-confessor-doctor", orationsKey: "john-of-the-cross", title: "St. John of the Cross, Confessor and Doctor of the Church", rank: "Duplex", link: "https://en.wikipedia.org/wiki/John_of_the_Cross" },
     "11-25": { key: "common-virgin-martyr", orationsKey: "catherine-alexandria", title: "St. Catherine of Alexandria, Virgin and Martyr", rank: "Duplex", color: "red", link: "https://en.wikipedia.org/wiki/Catherine_of_Alexandria" },
     "12-7": { key: "common-confessor-doctor", orationsKey: "ambrose", title: "St. Ambrose, Bishop, Confessor and Doctor of the Church", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Ambrose" },
     "12-11": { key: "common-pope", orationsKey: "damasus", title: "St. Damasus I, Pope and Confessor", rank: "Duplex", link: "https://en.wikipedia.org/wiki/Pope_Damasus_I" },
-    "12-13": { key: "lucy", commonKey: "common-virgin", orationsKey: "lucy", title: "St. Lucy, Virgin and Martyr", rank: "Semiduplex", color: "red", link: "https://en.wikipedia.org/wiki/Lucy_of_Syracuse" },
-    "12-16": { key: "common-martyr-2", orationsKey: "eusebius", title: "St. Eusebius, Bishop and Martyr", rank: "Semiduplex", color: "red", link: "https://en.wikipedia.org/wiki/Eusebius_of_Vercelli" },
+    "12-13": { key: "lucy", commonKey: "common-virgin-not-martyr", orationsKey: "lucy", title: "St. Lucy, Virgin and Martyr", rank: "Semiduplex", color: "red", link: "https://en.wikipedia.org/wiki/Lucy_of_Syracuse" },
+    "12-16": { key: "common-martyr-bishop", orationsKey: "eusebius", title: "St. Eusebius, Bishop and Martyr", rank: "Semiduplex", color: "red", link: "https://en.wikipedia.org/wiki/Eusebius_of_Vercelli" },
   };
   function lesserFeast(date) {
     if (firstClassTemporal(date, transfersFor(date.getUTCFullYear()).anchors)) return null;
@@ -387,7 +391,8 @@
         }
       }
       return out({ title: ferial(aw, "of Advent", date, isSun), season: "advent", seasonLabel: "Advent",
-        color: acolor, dayKey: isSun ? akey : null, sundayKey: akey, seasonKey: "season-advent" });
+        color: acolor, dayKey: isSun ? akey : null, sundayKey: akey,
+        sundayTitle: ordinal(aw) + " Sunday of Advent", seasonKey: "season-advent" });
     }
 
     // ---- Christmastide (Dec 25 .. Jan 6); Jan 1 & Jan 6 handled above ----
@@ -402,10 +407,10 @@
           seasonLabel: "Christmastide", color: "white", rank: "Feast",
           dayKey: "holy-name", seasonKey: "season-christmas" });
       }
-      // Fixed feasts within Christmastide (Stephen/John/Innocents Dec 26-28,
-      // Sylvester Dec 31, etc.) displace a Christmas-Time weekday, but a Sunday
-      // (Holy Family or the Sunday within the Octave, already handled above)
-      // outranks them (mirrors calendar.js:297).
+      // Fixed feasts within Christmastide (Stephen/John/Innocents Dec 26-28)
+      // displace a Christmas-Time weekday, but a Sunday (the Holy Name or the Sunday
+      // within the Octave, already handled above) outranks them (mirrors calendar.js).
+      // Sylvester (Dec 31) displaces nothing: the 1960 calendar only commemorates him.
       if (!isSun) {
         var cf = fixedFeast(date); if (cf) {
           return out({ title: cf.title, season: "christmas", seasonLabel: "Christmastide",
@@ -418,8 +423,14 @@
             seasonKey: "season-christmas", link: cl.link });
         }
       }
+      // December 31 keeps the Mass of the Christmas octave and commemorates St. Sylvester.
+      // When it is a Sunday, handled above, he is not commemorated (GCatholic's 1962
+      // calendars, December 31 of 2024 and 2028: gcatholic.org/calendar/2028/Extraordinary-en).
+      var sylvester = date.getUTCMonth() === 11 && date.getUTCDate() === 31;
       return out({ title: "Christmastide", season: "christmas", seasonLabel: "Christmastide",
-        color: "white", sundayKey: "puer-natus", seasonKey: "season-christmas" });
+        color: "white", sundayKey: "puer-natus", sundayTitle: "The Nativity of the Lord",
+        commemoration: sylvester ? "Commemoration of St. Sylvester I, Pope and Confessor" : undefined,
+        seasonKey: "season-christmas" });
     }
 
     // ---- Time after Epiphany (Jan 7 .. Septuagesima eve) ----
@@ -461,7 +472,8 @@
       return out({ title: en === 0 ? WEEKDAY[dow(date)] + " after Epiphany"
           : ferial(en, "Sunday after Epiphany", date, isSun, true), season: "ordinary",
         seasonLabel: "Time after Epiphany", color: inEpiphanytide ? "white" : "green",
-        dayKey: isSun ? ekey : null, sundayKey: ekey, seasonKey: "season-ordinary" });
+        dayKey: isSun ? ekey : null, sundayKey: ekey, seasonKey: "season-ordinary",
+        sundayTitle: en === 0 ? "The Epiphany of the Lord" : ordinal(en) + " Sunday after Epiphany" });
     }
 
     // ---- Septuagesima (pre-Lent, violet, 3 Sundays) ----
@@ -485,7 +497,7 @@
       }
       return out({ title: isSun ? sname + " Sunday" : WEEKDAY[dow(date)] + " after " + sname,
         season: "lent", seasonLabel: "Septuagesima", color: "violet",
-        dayKey: isSun ? skey : null, sundayKey: skey, seasonKey: "season-lent" });
+        dayKey: isSun ? skey : null, sundayKey: skey, sundayTitle: sname + " Sunday", seasonKey: "season-lent" });
     }
 
     // ---- Lent & Passiontide (Ash Wednesday .. Holy Saturday) ----
@@ -523,8 +535,16 @@
           link: "https://en.wikipedia.org/wiki/Holy_Saturday" });
       }
       if (date < A.lentOne) { // Thu–Sat after Ash Wednesday
+        // A class II feast (the Chair of Peter, St. Matthias) outranks these ferias.
+        var aaf = fixedFeast(date);
+        if (aaf && /II classis/.test(aaf.rank)) {
+          return out({ title: aaf.title, season: "lent", seasonLabel: "Lent",
+            color: aaf.color || "white", rank: aaf.rank, dayKey: aaf.key, orationsKey: aaf.orationsKey, commonKey: aaf.commonKey,
+            seasonKey: "season-lent", link: aaf.link });
+        }
         return out({ title: WEEKDAY[dow(date)] + " after Ash Wednesday", season: "lent",
-          seasonLabel: "Lent", color: "violet", sundayKey: "misereris", seasonKey: "season-lent" });
+          seasonLabel: "Lent", color: "violet", sundayKey: "misereris",
+          sundayTitle: "Ash Wednesday", seasonKey: "season-lent" });
       }
       // Fixed solemnities (Joseph Mar 19, Annunciation Mar 25) displace a Lenten
       // weekday, but a Sunday of Lent outranks them (mirrors calendar.js:318).
@@ -548,12 +568,13 @@
       else if (lw === 5) { lkey = "passion"; ltitle = "Passion Sunday (First Sunday of the Passion)"; llabel = "Passiontide"; }
       else if (lw === 4) { lkey = "laetare"; ltitle = "Laetare Sunday (Fourth Sunday of Lent)"; if (isSun) lcolor = "rose"; }
       else { lkey = "lent-" + lw; ltitle = ordinal(lw) + " Sunday of Lent"; }
+      var lsunday = ltitle;
       if (!isSun) {
         ltitle = WEEKDAY[dow(date)] + " of the " + ordinal(lw) + " Week of Lent";
         if (lw >= 5) llabel = "Passiontide";
       }
       return out({ title: ltitle, season: "lent", seasonLabel: llabel, color: lcolor,
-        dayKey: isSun ? lkey : null, sundayKey: lkey, seasonKey: "season-lent",
+        dayKey: isSun ? lkey : null, sundayKey: lkey, sundayTitle: lsunday, seasonKey: "season-lent",
         link: isPalm ? "https://en.wikipedia.org/wiki/Palm_Sunday" : undefined });
     }
 
@@ -594,7 +615,8 @@
       }
       if (sameDay(date, addDays(A.pentecost, -1))) {
         return out({ title: "The Vigil of Pentecost", season: "easter", seasonLabel: "Eastertide",
-          color: "red", sundayKey: "sunday-after-ascension", seasonKey: "season-easter" });
+          color: "red", sundayKey: "sunday-after-ascension",
+          sundayTitle: "Sunday after the Ascension", seasonKey: "season-easter" });
       }
       // Eastertide Sundays/ferias by week index from Easter.
       var ew = weeksBetween(A.easterSun, sundayOnOrBefore(date));
@@ -614,7 +636,9 @@
           : WEEKDAY[dow(date)] + (ew === 0 ? " in the Octave of Easter" : " after " + EASTER_TITLE[ew]);
       }
       return out({ title: etitle, season: "easter", seasonLabel: "Eastertide", color: "white",
-        dayKey: isSun ? ekey2 : null, sundayKey: ekey2, seasonKey: "season-easter" });
+        dayKey: isSun ? ekey2 : null, sundayKey: ekey2, seasonKey: "season-easter",
+        sundayTitle: date > A.ascension ? "The Ascension of the Lord"
+          : ew === 0 ? "Easter Sunday of the Resurrection" : EASTER_TITLE[ew] });
     }
 
     // ---- Time after Pentecost (after Pentecost .. Advent I eve) ----
@@ -643,7 +667,8 @@
     // The Octave of Pentecost: class I weekdays that keep Pentecost's red and chants.
     if (date < A.trinity) {
       return out({ title: WEEKDAY[dow(date)] + " in the Octave of Pentecost", season: "easter",
-        seasonLabel: "Eastertide", color: "red", sundayKey: "spiritus-domini", seasonKey: "season-easter" });
+        seasonLabel: "Eastertide", color: "red", sundayKey: "spiritus-domini",
+        sundayTitle: "Pentecost Sunday", seasonKey: "season-easter" });
     }
     // Every fixed feast displaces a weekday here, but only an outranksSunday feast
     // displaces the green Sunday after Pentecost it falls on.
@@ -684,11 +709,12 @@
       key = ei <= 2 ? "epiph-2" : "epiph-3";
       title = "Resumed " + ordinal(ei) + " Sunday after Epiphany";
     }
+    var sundayTitle = title;
     if (!isSun) {
       title = WEEKDAY[dow(date)] + " after the " + (w === 1 ? "First Sunday" : ordinal(w) + " Sunday") + " after Pentecost";
     }
     return out({ title: title, season: "ordinary", seasonLabel: label, color: "green",
-      dayKey: isSun ? key : null, sundayKey: key, seasonKey: "season-ordinary" });
+      dayKey: isSun ? key : null, sundayKey: key, sundayTitle: sundayTitle, seasonKey: "season-ordinary" });
 
     // ---- helpers ----
     function ferial(weekNo, seasonWord, d, isSunday, sundayWord) {

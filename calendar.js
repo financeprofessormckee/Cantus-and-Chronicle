@@ -18,7 +18,10 @@
  *     isSunday,
  *     dayKey,      // proper-of-the-day key (named feasts + Sundays), or null
  *     sundayKey,   // key of the Sunday governing this week (for ferial fallback)
- *     seasonKey    // season-level fallback key
+ *     sundayTitle, // the name of the Sunday or feast that sundayKey stands for
+ *     seasonKey,   // season-level fallback key
+ *     fixedDate,   // true for a fixed-date feast; other days never borrow its chants
+ *     commemoration // a saint named on a day that keeps another Mass (Dec 31), or absent
  *   }
  *
  * The KEYS it emits (e.g. "rorate", "laetare", "ot-11") are the same keys used
@@ -156,6 +159,7 @@
   // `ofTheLord` marks the Feasts of the Lord, which take an Ordinary-Time Sunday.
   var SANCTORAL = {
     "2-2":  { key: "candlemas", ofTheLord: true, title: "The Presentation of the Lord", rank: "Feast", link: "https://en.wikipedia.org/wiki/Presentation_of_Jesus_at_the_Temple" },
+    "2-22": { key: "chair-peter", title: "The Chair of St. Peter, Apostle", rank: "Feast", link: "https://en.wikipedia.org/wiki/Chair_of_Saint_Peter" },
     "3-19": { key: "joseph", title: "Saint Joseph, Spouse of the Blessed Virgin Mary", rank: "Solemnity", link: "https://en.wikipedia.org/wiki/Saint_Joseph" },
     "3-25": { key: "annunciation", title: "The Annunciation of the Lord", rank: "Solemnity", link: "https://en.wikipedia.org/wiki/Annunciation" },
     "5-14": { key: "common-apostles", title: "St. Matthias, Apostle", rank: "Feast", color: "red", link: "https://en.wikipedia.org/wiki/Matthias" },
@@ -210,10 +214,10 @@
     "1-21": { key: "common-virgin-martyr", title: "St. Agnes, Virgin and Martyr", rank: "Memorial", color: "red", link: "https://en.wikipedia.org/wiki/Agnes_of_Rome" },
     "1-22": { key: "common-several-martyrs", title: "Sts. Vincent and Anastasius, Martyrs", rank: "Optional Memorial", color: "red", link: "https://en.wikipedia.org/wiki/Vincent_of_Saragossa" },
     "1-27": { key: "common-virgin", title: "St. Angela Merici, Virgin", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Angela_Merici" },
-    "1-28": { key: "thomas-aquinas", title: "St. Thomas Aquinas, Priest and Doctor of the Church", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Thomas_Aquinas" },
+    "1-28": { key: "thomas-aquinas", commonKey: "common-confessor-doctor", title: "St. Thomas Aquinas, Priest and Doctor of the Church", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Thomas_Aquinas" },
     "1-29": { key: "common-confessor-doctor", title: "St. Francis de Sales, Bishop and Doctor of the Church", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Francis_de_Sales" },
-    "2-5":  { key: "common-virgin-martyr", title: "St. Agatha, Virgin and Martyr", rank: "Memorial", color: "red", link: "https://en.wikipedia.org/wiki/Agatha_of_Sicily" },
-    "2-10": { key: "common-virgin", title: "St. Scholastica, Virgin", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Scholastica" },
+    "2-5":  { key: "agatha", title: "St. Agatha, Virgin and Martyr", rank: "Memorial", color: "red", link: "https://en.wikipedia.org/wiki/Agatha_of_Sicily" },
+    "2-10": { key: "common-virgin-not-martyr", title: "St. Scholastica, Virgin", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Scholastica" },
     "2-14": { key: "common-confessor-bishop", title: "Sts. Cyril and Methodius, Bishops", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Cyril_and_Methodius" },
     "3-4":  { key: "common-confessor", title: "St. Casimir", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Saint_Casimir" },
     "3-8":  { key: "common-confessor", title: "St. John of God, Religious", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/John_of_God_(saint)" },
@@ -235,16 +239,18 @@
     "8-11": { key: "common-virgin", title: "St. Clare, Virgin", rank: "Memorial", link: "https://en.wikipedia.org/wiki/Clare_of_Assisi" },
     "8-19": { key: "common-confessor", title: "St. John Eudes, Priest", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/John_Eudes" },
     "8-23": { key: "common-virgin", title: "St. Rose of Lima, Virgin", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Rose_of_Lima" },
-    "9-3":  { key: "gregory-great", title: "St. Gregory the Great, Pope and Doctor of the Church", rank: "Memorial", link: "https://en.wikipedia.org/wiki/Pope_Gregory_I" },
+    "9-3":  { key: "gregory-great", commonKey: "common-confessor-doctor", title: "St. Gregory the Great, Pope and Doctor of the Church", rank: "Memorial", link: "https://en.wikipedia.org/wiki/Pope_Gregory_I" },
     "9-13": { key: "common-confessor-doctor", title: "St. John Chrysostom, Bishop and Doctor of the Church", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/John_Chrysostom" },
     "10-1": { key: "common-virgin", title: "St. Thérèse of the Child Jesus, Virgin and Doctor of the Church", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Th%C3%A9r%C3%A8se_of_Lisieux" },
     "10-4": { key: "common-confessor", title: "St. Francis of Assisi", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Francis_of_Assisi" },
     "10-6": { key: "common-confessor", title: "St. Bruno, Priest", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Bruno_of_Cologne" },
     "10-15": { key: "common-virgin", title: "St. Teresa of Jesus (Ávila), Virgin and Doctor of the Church", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Teresa_of_%C3%81vila" },
+    "10-17": { key: "ignatius-antioch", title: "St. Ignatius of Antioch, Bishop and Martyr", rank: "Memorial", color: "red", link: "https://en.wikipedia.org/wiki/Ignatius_of_Antioch" },
     "11-11": { key: "common-confessor-bishop", title: "St. Martin of Tours, Bishop", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Martin_of_Tours" },
     "11-16": { key: "common-virgin", title: "St. Gertrude, Virgin", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Gertrude_the_Great" },
     "11-22": { key: "cecilia", commonKey: "common-virgin-martyr", title: "St. Cecilia, Virgin and Martyr", rank: "Optional Memorial", color: "red", link: "https://en.wikipedia.org/wiki/Cecilia_of_Rome" },
     "11-25": { key: "common-virgin-martyr", title: "St. Catherine of Alexandria, Virgin and Martyr", rank: "Optional Memorial", color: "red", link: "https://en.wikipedia.org/wiki/Catherine_of_Alexandria" },
+    "12-6": { key: "nicholas", title: "St. Nicholas, Bishop", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Saint_Nicholas" },
     "12-7": { key: "common-confessor-doctor", title: "St. Ambrose, Bishop and Doctor of the Church", rank: "Optional Memorial", link: "https://en.wikipedia.org/wiki/Ambrose" },
     "12-13": { key: "common-virgin", title: "St. Lucy, Virgin and Martyr", rank: "Memorial", color: "red", link: "https://en.wikipedia.org/wiki/Lucy_of_Syracuse" },
     "12-14": { key: "common-confessor-doctor", title: "St. John of the Cross, Priest and Doctor of the Church", rank: "Memorial", link: "https://en.wikipedia.org/wiki/John_of_the_Cross" },
@@ -283,7 +289,7 @@
     function feast(rec, season) {
       return out({ key: rec.key, title: rec.title, season: season, color: rec.color || "white",
         rank: rec.rank, dayKey: rec.key, seasonKey: "season-" + season, options: rec.options,
-        link: rec.link, commonKey: rec.commonKey });
+        link: rec.link, commonKey: rec.commonKey, fixedDate: true });
     }
 
     // ---- Fixed marquee feasts (checked before the seasonal flow) ----
@@ -334,7 +340,7 @@
       }
       return out({ key: isSun ? sundayKey : "advent-feria", title: ferialTitle(aw, "of Advent", date),
         season: "advent", color: color, dayKey: isSun ? sundayKey : null,
-        sundayKey: sundayKey, seasonKey: "season-advent" });
+        sundayKey: sundayKey, sundayTitle: ORDINAL[aw] + " Sunday of Advent", seasonKey: "season-advent" });
     }
 
     // ---- Christmas season (Dec 25 .. Baptism of the Lord) ----
@@ -360,10 +366,16 @@
       // are plain Christmas weekdays that fall back to the Christmas Day Mass.
       if (date > A.epiphany && date < A.baptism) {
         return out({ key: "christmas-feria", title: WEEKDAY[dow(date)] + " after Epiphany",
-          season: "christmas", color: "white", sundayKey: "ecce-advenit", seasonKey: "season-christmas" });
+          season: "christmas", color: "white", sundayKey: "ecce-advenit",
+          sundayTitle: "The Epiphany of the Lord", seasonKey: "season-christmas" });
       }
+      // A memorial within the Christmas octave doesn't replace the Mass of the day
+      // (General Instruction of the Roman Missal, 355a), so St. Sylvester is only named.
+      var sylvester = date.getUTCMonth() === 11 && date.getUTCDate() === 31;
       return out({ key: "christmas-feria", title: "Christmas Time", season: "christmas",
-        color: "white", sundayKey: "puer-natus", seasonKey: "season-christmas" });
+        color: "white", sundayKey: "puer-natus", sundayTitle: "The Nativity of the Lord",
+        commemoration: sylvester ? "Commemoration of St. Sylvester I, Pope" : undefined,
+        seasonKey: "season-christmas" });
     }
 
     // ---- Lent (Ash Wednesday .. Holy Saturday) ----
@@ -406,7 +418,7 @@
       }
       if (date < addDays(A.ashWednesday, 4)) { // Ash Wed .. Sat before Lent I
         return out({ key: "lent-feria", title: "after Ash Wednesday", season: "lent",
-          color: "violet", seasonKey: "season-lent" });
+          color: "violet", sundayKey: "misereris", sundayTitle: "Ash Wednesday", seasonKey: "season-lent" });
       }
       var ls = sundayOnOrBefore(date);
       var lentWeek = 1 + daysBetween(addDays(A.ashWednesday, 4), ls) / 7; // Lent I = first Sun
@@ -419,7 +431,8 @@
       // (lent-3/laetare/lent-5 split their Offertory/Communion by lectionary year).
       return out({ key: isSun ? lentKey : "lent-feria", title: title, season: "lent",
         color: color2, dayKey: isSun ? lentKey : null,
-        sundayKey: lentKey, cycle: lectionaryYear(date), seasonKey: "season-lent",
+        sundayKey: lentKey, sundayTitle: isPalm ? title : ORDINAL[lentWeek] + " Sunday of Lent",
+        cycle: lectionaryYear(date), seasonKey: "season-lent",
         link: isPalm ? "https://en.wikipedia.org/wiki/Palm_Sunday" : undefined });
     }
 
@@ -464,6 +477,8 @@
       return out({ key: isSun ? easterKey : "easter-feria",
         title: ferialTitle(ew, "of Easter", date), season: "easter", color: "white",
         dayKey: isSun ? easterKey : null, sundayKey: easterKey,
+        sundayTitle: ew === 1 ? "Easter Sunday of the Resurrection of the Lord"
+          : ew === 7 ? "The Ascension of the Lord" : ORDINAL[ew] + " Sunday of Easter",
         cycle: lectionaryYear(date), seasonKey: "season-easter" });
     }
 
@@ -516,6 +531,7 @@
       season: "ordinary", color: "green",
       dayKey: isSun ? otKey : null,
       sundayKey: otKey,
+      sundayTitle: ORDINAL[n] + " Sunday in Ordinary Time",
       cycle: lectionaryYear(date),
       seasonKey: "season-ordinary"
     });

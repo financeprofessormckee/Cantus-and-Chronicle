@@ -69,6 +69,22 @@ window.CHANT_INDEX = {
     "source": "Graduale Romanum (GregoBase #1002)",
     "usages": [
       {
+        "calendar": "1962",
+        "feastKey": "common-several-martyrs-3",
+        "part": "communion",
+        "feastTitle": "Sts. Protus and Hyacinth, Martyrs",
+        "rank": "Simplex",
+        "dateMD": "9-11"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-several-martyrs-3",
+        "part": "communion",
+        "feastTitle": "St. Januarius, Bishop, and Companions, Martyrs",
+        "rank": "Semiduplex",
+        "dateMD": "9-19"
+      },
+      {
         "calendar": "modern",
         "feastKey": "ot-12-c",
         "part": "communion",
@@ -160,14 +176,6 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-confessor-bishop",
         "part": "communion",
-        "feastTitle": "St. Martin of Tours, Bishop and Confessor",
-        "rank": "Duplex",
-        "dateMD": "11-11"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor-bishop",
-        "part": "communion",
         "feastTitle": "St. Gregory Thaumaturgus, Bishop and Confessor",
         "rank": "Duplex",
         "dateMD": "11-17"
@@ -251,14 +259,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Cyril of Alexandria, Bishop, Confessor and Doctor of the Church",
         "rank": "Duplex",
         "dateMD": "2-9"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor-doctor",
-        "part": "communion",
-        "feastTitle": "St. Gregory the Great, Pope, Confessor and Doctor of the Church",
-        "rank": "Duplex",
-        "dateMD": "3-12"
       },
       {
         "calendar": "1962",
@@ -478,6 +478,22 @@ window.CHANT_INDEX = {
     "source": "Graduale Romanum (GregoBase #1009)",
     "usages": [
       {
+        "calendar": "1962",
+        "feastKey": "common-several-martyrs-3",
+        "part": "gradual",
+        "feastTitle": "Sts. Protus and Hyacinth, Martyrs",
+        "rank": "Simplex",
+        "dateMD": "9-11"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-several-martyrs-3",
+        "part": "gradual",
+        "feastTitle": "St. Januarius, Bishop, and Companions, Martyrs",
+        "rank": "Semiduplex",
+        "dateMD": "9-19"
+      },
+      {
         "calendar": "modern",
         "feastKey": "ot-30-c",
         "part": "gradual",
@@ -486,7 +502,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Clamaverunt iusti holds two assurances together: the Lord hears the cry of the just and stays near the contrite. The Gradual lets deliverance and humility become one prayer.",
+      "text": "Clamaverunt justi sings two neighboring verses of Psalm 34. The first says that the Lord delivered the just from all their troubles. Sung for martyrs, who were put to death, it points to a deliverance after death.",
       "source": "Ps. 34:18-19 (Vulgate numbering Ps. 33:18-19) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
@@ -822,6 +838,31 @@ window.CHANT_INDEX = {
       "source": "Matt. 19:28 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
     }
   },
+  "gb1029": {
+    "id": "gb1029",
+    "gregobaseId": "1029",
+    "title": "Tu es Petrus",
+    "part": "tract",
+    "mode": "Tract · The Chair of St. Peter, Apostle · Mode II",
+    "gabc": "(f3) TU(f) es(efE'C//efe/fgf./efe/fgf.) *(,) Pe(ef/hgh)trus,(ghG'Fgf//ghghvGFgf..) (:) et(e) su(ef!hhi)per(h) hanc(hggf) pe(fe)tram(ef/gf/ggf/gh/iffe.) (;) ae(e)di(gh)fi(f)cá(f_e/f!gwh'!iv)bo(hg/hiih.0) (;) Ec(ef)clé(eh)si(h)am(gh/ih) me(hvGF')am.(f/ggf.0) (::) ℣. Et(ef) por(h'/ihhf/g'/hggf/h'/ihhg/i'/jiig/h'/ighf)tae(f) ín(h)fe(hvGF)ri(f.) (;) non(f) prae(f)va(hg)lé(h)bunt(f.) (,) ad(f)vér(fg~)sus(f) e(f!hh//hhh)am :(fe/ggf/gh/iffe.) (:) et(e) ti(gh)bi(f) da(f_e/f!gwh'!iv)bo(hg/hiih.0) (;) cla(ef)ves(eh) re(gh~)gni(h) cae(gh/ih)ló(hvGF')rum.(f/ggf.0) (::) ℣. Quod(ef)cúm(hihhf/hh/ijhhg/ihhggf!gwhgh)que(gf..) (,) li(h)gá(h)ve(hvGF)ris(f) su(f)per(hg~) ter(hvGF)ram,(fe/ggf/gh/iffe.) (:) e(gh)rit(f) li(f)gá(f_e/f!gwh'!iv)tum(hg/hiih.0) (;) et(ef) in(eh) cae(gh/ihhvGF')lis.(f/ggf.0) (::) ℣. Et(h) quod(i)cúm(j_i~)que(kxiji___/jkI'H//j_i/jkI'H) (,) (jjijvIH//jjijvIH//j_i/jiif.) sól(hi)ve(hvGF)ris(f.) (;) su(f')per(i) ter(jiif/hhfjvIH'hvGF)ram,(fe/ggf/gh/iffe.) (:) e(gh)rit(f) so(f)lú(f_e/f!gwh'!iv)tum(kxhgi.jkiih.0) (;) * et(h/ihhe) in(fgfg.) cae(i_[oh:h]hivHFg.)(,)(h!jijH'GF)lis.(fe/f!hh/ijI'Gh.) (,) (gh!jvIH'hvGFggf.0) (::)",
+    "latin": "Tu es Petrus, et super hanc petram aedificábo Ecclésiam meam. ℣. Et portae ínferi non praevalébunt advérsus eam : et tibi dabo claves regni caelórum. ℣. Quodcúmque ligáveris super terram, erit ligátum et in caelis. ℣. Et quodcúmque sólveris super terram, erit solútum et in caelis.",
+    "translation": "You are Peter, and upon this rock I will build my Church. ℣. And the gates of hell shall not prevail against it: and I will give to you the keys of the kingdom of heaven. ℣. Whatsoever you shall bind upon earth, it shall be bound also in heaven. ℣. And whatsoever you shall loose upon earth, it shall be loosed also in heaven.",
+    "source": "Graduale Romanum (GregoBase #1029, Solesmes 1961, p. 409); per Divinum Officium, Sancti/02-22.txt [Tractus] (@Commune/Coronatio).",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "chair-peter",
+        "part": "tract",
+        "feastTitle": "The Chair of St. Peter, Apostle",
+        "rank": "Duplex II classis",
+        "dateMD": "2-22"
+      }
+    ],
+    "commentary": {
+      "text": "Tu es Petrus sings the whole of Christ's promise to Peter in Matthew 16:18-19, one clause to a verse: the rock, the gates of hell and the keys, the power to bind, and the power to loose. The Offertory and Communion of this Mass come back to the same words. February 22 always falls after Septuagesima, so this feast has a Tract every year and never an Alleluia.",
+      "source": "Matt. 16:18-19 (Douay-Rheims; Latin from the Clementine Vulgate)"
+    }
+  },
   "gb103": {
     "id": "gb103",
     "gregobaseId": "103",
@@ -875,7 +916,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Anima nostra takes both verses 7 and 8 of Psalm 124:7-8. The image of a sparrow freed from the fowler's snare gives way to the confession that the snare is broken and deliverance has come. The psalm's earlier images of enemies' teeth and an overwhelming torrent are left outside the chant, which begins at the moment of escape.",
+      "text": "Anima nostra takes its words from Psalm 124, where the soul escapes like a sparrow from the fowler's snare. The psalm's last verse names the reason for that deliverance, \"Our help is in the name of the Lord, who made heaven and earth.\" On this feast the freed sparrow is an image of the children of Bethlehem, whom Herod could kill but could not hold.",
       "source": "Ps. 124:7-8 (Vulgate numbering Ps. 123:7-8) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
@@ -902,25 +943,9 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-virgin-martyr",
         "part": "communion",
-        "feastTitle": "St. Cecilia, Virgin and Martyr",
-        "rank": "Duplex",
-        "dateMD": "11-22"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin-martyr",
-        "part": "communion",
         "feastTitle": "St. Catherine of Alexandria, Virgin and Martyr",
         "rank": "Duplex",
         "dateMD": "11-25"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin-martyr",
-        "part": "communion",
-        "feastTitle": "St. Agatha, Virgin and Martyr",
-        "rank": "Duplex",
-        "dateMD": "2-5"
       },
       {
         "calendar": "modern",
@@ -937,14 +962,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Catherine of Alexandria, Virgin and Martyr",
         "rank": "Optional Memorial",
         "dateMD": "11-25"
-      },
-      {
-        "calendar": "modern",
-        "feastKey": "common-virgin-martyr",
-        "part": "communion",
-        "feastTitle": "St. Agatha, Virgin and Martyr",
-        "rank": "Memorial",
-        "dateMD": "2-5"
       }
     ],
     "commentary": {
@@ -1277,7 +1294,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Convertere Domine aliquantulum takes its respond from verse 13 of Psalm 90 and its versicle from verse 1, moving backward through the psalm rather than forward. Verse 1 carries a superscription not quoted in the chant, \"A prayer of Moses the man of God,\" so the petition for refuge from generation to generation already has a name attached to it in the psalm itself. The versicle's phrase \"a generatione et progenie\" abbreviates the Vulgate's \"a generatione in generationem,\" drawing the same thought into a shorter form.",
+      "text": "Convertere Domine reverses the order of Psalm 90, taking the later verse first. The body of the Gradual draws on verse 13, and the versicle steps back to verse 1 for the familiar cry, \"Lord, you have been our refuge from generation to generation.\" The chant text also departs slightly from verse 13 as the Clementine Vulgate gives it: where the psalm reads \"usquequo?\" (how long?), the chant substitutes \"aliquantulum\" (somewhat), softening the urgency of the original address.",
       "source": "Ps. 90:13, 1 (Vulgate numbering Ps. 89:13, 1) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
@@ -1308,7 +1325,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "The source of this Introit, chapter 13 of Esther, exists only in the longer Greek-derived text of the book preserved in the Vulgate. It belongs to the Additions to Esther found in Catholic and Orthodox Bibles but absent from the shorter Hebrew-based text used in Protestant and Jewish canons. Mordecai's plea sung here has no equivalent chapter or verse in most non-Catholic Bibles at all.",
+      "text": "In voluntate tua takes its words from the plea of Mordecai in chapter 13 of Esther, where he prays that no one can resist God's will if he decides to save Israel. That chapter exists only in the longer Greek-derived text of the book preserved in the Vulgate. Mordecai's plea sung here has no equivalent chapter or verse in most non-Catholic Bibles at all.",
       "source": "USCCB, Esther (NABRE), with its note on the Greek additions."
     }
   },
@@ -1684,6 +1701,31 @@ window.CHANT_INDEX = {
       "source": "Ps. 118:24, 1 (Vulgate numbering Ps. 117:24, 1) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
     }
   },
+  "gb1076": {
+    "id": "gb1076",
+    "gregobaseId": "1076",
+    "title": "Diffusa est gratia",
+    "part": "alleluia",
+    "mode": "Alleluia · St. Lucy, Virgin and Martyr · Mode VIII",
+    "gabc": "(c3) AL(def)le(f_e/f!gwhg)lú(fhh'1h){ia}.(hiHF'fe.) *(;) ij.(gh//efED.f!gwhhg//ehf/gffe.) (::) ℣. Dif(h)fú(hv.gih)sa(hg) est(g) grá(gh!ivvHFhfg)ti(hg)a(g.) (;) in(gf~) lá(hji)bi(h)is(ghf'gvF'E) tú(hhvGE.gxfgFD.egF'Efe)is :(e.) (:) pro(e)ptér(feh)e(h)a(h.) be(h)ne(h)dí(h)xit(h) te(h) (,) De(hfh'GE//fhF'DgxgvFEf.0!/[-0.5]hhh/ijHF.1)(,)(g_[oh:h]i_[oh:h]g_[oh:h]ivHG'he.gxf_e/g_[oh:h]e//gvFEfd)us(d.) (;) * in(fde) ae(ef)tér(hg/hfh)num.(ghFE.) (,) (df!hvF'E//d.0f!gwhg/!hvGFg.//egf'gvE'Defe.) (,) (gxhhvF'EfgED.gyhhvF'Ef_gffe.) (::)",
+    "latin": "Allelúia. ℣. Diffúsa est grátia in lábiis tuis : proptérea benedíxit te Deus in aetérnum.",
+    "translation": "Alleluia. ℣. Grace is poured abroad in your lips: therefore has God blessed you for ever.",
+    "source": "Graduale Romanum (GregoBase #1076, Solesmes 1961, p. 405); per Divinum Officium, Sancti/12-13.txt [Graduale].",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "lucy",
+        "part": "alleluia",
+        "feastTitle": "St. Lucy, Virgin and Martyr",
+        "rank": "Semiduplex",
+        "dateMD": "12-13"
+      }
+    ],
+    "commentary": {
+      "text": "Diffusa est gratia comes from Psalm 45, a wedding song for a king. In the psalm this verse praises the king, and it begins \"Thou art beautiful above the sons of men.\" The chant leaves that line out, so the rest can be sung to St. Lucy.",
+      "source": "Ps. 45:3 (Vulgate numbering Ps. 44:3) (Douay-Rheims; Latin from the Clementine Vulgate)"
+    }
+  },
   "gb1077": {
     "id": "gb1077",
     "gregobaseId": "1077",
@@ -1764,6 +1806,70 @@ window.CHANT_INDEX = {
     "translation": "The just shall flourish like the palm tree: he shall grow up like the cedar of Lebanon: planted in the house of the Lord, in the courts of the house of our God.",
     "source": "Graduale Romanum (GregoBase #108)",
     "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "introit",
+        "feastTitle": "St. Peter Nolasco, Confessor",
+        "rank": "Duplex",
+        "dateMD": "1-28"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "introit",
+        "feastTitle": "St. Peter of Alcantara, Confessor",
+        "rank": "Duplex",
+        "dateMD": "10-19"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "introit",
+        "feastTitle": "St. Didacus, Confessor",
+        "rank": "Semiduplex",
+        "dateMD": "11-13"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "introit",
+        "feastTitle": "St. Felix of Valois, Confessor",
+        "rank": "Duplex",
+        "dateMD": "11-20"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "introit",
+        "feastTitle": "St. Francis of Paola, Confessor",
+        "rank": "Simplex",
+        "dateMD": "4-2"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "introit",
+        "feastTitle": "St. Vincent de Paul, Confessor",
+        "rank": "Duplex",
+        "dateMD": "7-19"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "introit",
+        "feastTitle": "St. Philip Benizi, Confessor",
+        "rank": "Duplex",
+        "dateMD": "8-23"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "introit",
+        "feastTitle": "St. Nicholas of Tolentino, Confessor",
+        "rank": "Semiduplex",
+        "dateMD": "9-10"
+      },
       {
         "calendar": "1962",
         "feastKey": "joseph",
@@ -1879,6 +1985,111 @@ window.CHANT_INDEX = {
     "commentary": {
       "text": "Electi mei draws its text from Isaiah 65:23, a verse set within a vision of a renewed creation where God's people will build and plant and eat the fruit of their own labor. The verses surrounding it describe those earthly blessings; verse 23 names the elect themselves and their descendants as the seed of the blessed of the Lord. At the feast of the Seven Founders of the Servite Order, the chant directs that promise toward those founders.",
       "source": "Is. 65:23 (Douay-Rheims; Latin from the Clementine Vulgate)"
+    }
+  },
+  "gb1085": {
+    "id": "gb1085",
+    "gregobaseId": "1085",
+    "title": "Annuntiavi justitiam tuam",
+    "part": "tract",
+    "mode": "Tract · Common of a Pope · Mode VIII",
+    "gabc": "(c4) AN(f)nun(f)ti(f)á(fg!hvhg)vi(hggf!gwhghvGFgf..) (,) * ju(fg)stí(gjjk)ti(h)am(hg/hf//h!jhj) tu(jvIH'iw!jvI'HG'h)am(hg..) (;) in(g) ec(g)clé(gj)si(j)a(j) ma(ik/ljjh)gna,(jhhg/hg/jjh/jggf.0) (:) ec(fh)ce(hghvGF) lá(gh)bi(g)a(g) me(gh)a(g.) (,) non(g) pro(g)hi(gh/jij)bé(j.h!iwj)bo :(jjjvIHivHGhg..) (;) Dó(h_g/h!iwj)mi(ghG'F)ne,(f'_) (,) tu(f!h'j) sci(j)sti.(jijHG.ixjjvH'GhiGF.) (,) (iyh./jh/ig/hhg.) (::) ℣. Ju(g)stí(g!hwi'!jv)ti(j)am(j) tu(ij)am(j.) (,) non(j) abs(j)cón(j_kJ//Gh_g/h!iw!jvIHijh)di(hg..) (;) in(g) cor(gj)de(j) me(ik/ljjh)o :(jhhg/hg/jjh/jggf.0) (:) ve(f!h'j)ri(igh)tá(gfg)tem(gh/jij) tu(j.h!iwj)am(jjjvIHivHGhg..) (;) et(g) sa(g)lu(g)tá(h_g/h!iwj)re(ghf) tu(f!h'j)um(j) di(j)xi.(jijHG.ixjjvH'GhiGF.) (,) (iyh./jh/ig/hhg.) (::) ℣. Non(gd) abs(g)cón(hihj'jjkvJ'IGh_g/h!iw!jvIHijh)di(hg..) (;) mi(g)se(ghg)ri(fg)cór(g/h'j~)di(ji)am(i) tu(ik/ljjh)am,(jhhg/hg/jjh/jggf.0) (:) et(f) ve(hj)ri(igh)tá(gfg)tem(gh/jij) tu(j.h!iwj)am(jjjvIHivHGhg..) (;) a(gh) con(g)cí(h_g/h!iwj)li(ghG'F)o(f!h'j) () * mul(j)to.(jijHGg'g/hggfg.) (,) (jjjkvJ'IH'hg/hjI'HG'ghf.1) (,) (h!iw!jvIH'ihhg.) (::)",
+    "latin": "Annuntiávi justítiam tuam in ecclésia magna, ecce lábia mea non prohibébo : Dómine, tu scisti. ℣. Justítiam tuam non abscóndi in corde meo : veritátem tuam et salutáre tuum dixi. ℣. Non abscóndi misericórdiam tuam, et veritátem tuam a concílio multo.",
+    "translation": "I have declared your justice in a great church, behold, I will not restrain my lips: O Lord, you know it. ℣. I have not hid your justice within my heart: I have declared your truth and your salvation. ℣. I have not concealed your mercy and your truth from a great council.",
+    "source": "Graduale Romanum (GregoBase #1085, Solesmes 1961, p. [2B]); per Divinum Officium, Commune/C4b.txt [Tractus].",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "tract",
+        "feastTitle": "St. Marcellus, Pope and Martyr",
+        "rank": "Semiduplex",
+        "dateMD": "1-16"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "tract",
+        "feastTitle": "St. Callistus I, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "10-14"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "tract",
+        "feastTitle": "St. Evaristus, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "10-26"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "tract",
+        "feastTitle": "St. Martin I, Pope and Martyr",
+        "rank": "Semiduplex",
+        "dateMD": "11-12"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "tract",
+        "feastTitle": "St. Damasus I, Pope and Confessor",
+        "rank": "Duplex",
+        "dateMD": "12-11"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "tract",
+        "feastTitle": "St. Gregory the Great, Pope, Confessor and Doctor of the Church",
+        "rank": "Duplex",
+        "dateMD": "3-12"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "tract",
+        "feastTitle": "St. Anicetus, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "4-17"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "tract",
+        "feastTitle": "St. Felix I, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "5-30"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "tract",
+        "feastTitle": "St. Silverius, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "6-20"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "tract",
+        "feastTitle": "St. Pius I, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "7-11"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "tract",
+        "feastTitle": "St. Zephyrinus, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "8-26"
+      }
+    ],
+    "commentary": {
+      "text": "Annuntiavi sings two whole verses of Psalm 40, in which the speaker says he has not kept God's justice and mercy to himself. In the Common of Popes the words describe a pope as a public teacher.",
+      "source": "Ps. 40:10-11 (Vulgate numbering Ps. 39:10-11) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
   "gb1086": {
@@ -2148,30 +2359,6 @@ window.CHANT_INDEX = {
     "source": "Graduale Romanum (GregoBase #11)",
     "usages": [
       {
-        "calendar": "1962",
-        "feastKey": "common-several-martyrs",
-        "part": "introit",
-        "feastTitle": "Sts. Vincent and Anastasius, Martyrs",
-        "rank": "Semiduplex",
-        "dateMD": "1-22"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-several-martyrs",
-        "part": "introit",
-        "feastTitle": "Sts. Protus and Hyacinth, Martyrs",
-        "rank": "Simplex",
-        "dateMD": "9-11"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-several-martyrs",
-        "part": "introit",
-        "feastTitle": "St. Januarius, Bishop, and Companions, Martyrs",
-        "rank": "Semiduplex",
-        "dateMD": "9-19"
-      },
-      {
         "calendar": "modern",
         "feastKey": "common-several-martyrs",
         "part": "introit",
@@ -2372,81 +2559,25 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-martyr-bishop",
         "part": "alleluia",
-        "feastTitle": "St. Marcellus, Pope and Martyr",
-        "rank": "Semiduplex",
-        "dateMD": "1-16"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "alleluia",
-        "feastTitle": "St. Callistus I, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "10-14"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "alleluia",
-        "feastTitle": "St. Evaristus, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "10-26"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "alleluia",
-        "feastTitle": "St. Martin I, Pope and Martyr",
-        "rank": "Semiduplex",
-        "dateMD": "11-12"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "alleluia",
-        "feastTitle": "St. Clement I, Pope and Martyr",
+        "feastTitle": "St. Polycarp, Bishop and Martyr",
         "rank": "Duplex",
-        "dateMD": "11-23"
+        "dateMD": "1-26"
       },
       {
         "calendar": "1962",
         "feastKey": "common-martyr-bishop",
         "part": "alleluia",
-        "feastTitle": "St. Anicetus, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "4-17"
+        "feastTitle": "St. Eusebius, Bishop and Martyr",
+        "rank": "Semiduplex",
+        "dateMD": "12-16"
       },
       {
         "calendar": "1962",
         "feastKey": "common-martyr-bishop",
         "part": "alleluia",
-        "feastTitle": "St. Felix I, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "5-30"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "alleluia",
-        "feastTitle": "St. Silverius, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "6-20"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "alleluia",
-        "feastTitle": "St. Pius I, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "7-11"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "alleluia",
-        "feastTitle": "St. Zephyrinus, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "8-26"
+        "feastTitle": "St. Blaise, Bishop and Martyr",
+        "rank": "Duplex",
+        "dateMD": "2-3"
       },
       {
         "calendar": "1962",
@@ -2458,7 +2589,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Josaphat's Alleluia acclaims him as a priest crowned by the Lord. The Bishop and Martyr's feast places that single verse before the Gospel as its brief praise of the saint.",
+      "text": "Hic est sacerdos acclaims the bishop-martyr as the priest whom the Lord has crowned. The crown is a traditional sign of martyrdom, so a single short verse honors him both as a priest and as a martyr.",
       "source": "Chant of the Day (this project's own chant entry)"
     }
   },
@@ -2467,12 +2598,52 @@ window.CHANT_INDEX = {
     "gregobaseId": "1119",
     "title": "Exaltent eum in ecclesia",
     "part": "gradual",
-    "mode": "Gradual · Common of a Pope · Mode V",
+    "mode": "Gradual · The Chair of St. Peter, Apostle · Mode V",
     "gabc": "(c3) EX(b)ál(dd)tent(ef~) e(f_devDC[ull:0]B.e_[oh:h]c/de)um(d.) *(;) in(d) ec(d)clé(fd/ef!hh/ihi)si(hgh)a(f_e) (,) ple(f!hhvFD.1fvEDe[ll:1]d)bis :(d.) (:) et(d) in(fe~) cá(eh)the(h)dra(hfhED.) (`) (fd/ef!hh/ig/hf/hi/kkkh..) (,) se(f)ni(fi)ó(iv.hhhjvIH'hvGF'g)rum(gf..) (;) lau(hh)dent(h) e(ihhf)um.(hhhf/hhhf/hhf.) (,) (de/f!hh/ijghf.0gxegFD.1) (::) ℣. Con(d)fi(d)te(f)án(hf/hhf/hhf/hhh)(,)(f!hhf/hhf/hhh//ihhf/hhf/hhh)tur(h.) (,) Dó(h)mi(h)no(ih//h'hh_f//hhf/hhe//gxfgED./[-0.5]hhjvIH.) (:) mi(d)se(d)ri(fe)cór(eh)di(h)ae(ih) (,) (hhh'/ih/!hg./[-0.5]i/jiih.0/[-0.5]j/kjjh.0/[-0.5]i/jiig./h/ihh//fh//ghFE'e[ll:1]d.0) (;) e(fdfED//f_d/ef!gwh'!iv)jus :(hg/ijIH.ghGF.) (:) et(f) mi(hfh)ra(h)bí(i)li(hi)a(hh) (,) e(hh//hhjvIG'hvF'Ef!hhivHG)jus(h.) (;) fí(hh)li(hih)is(h_f) () * hó(fh!ij)mi(hg)num.(hhhf/hhhf/hhf.) (,) (de/f!hh/ijghf.0gxegFD.1) (::)",
     "latin": "Exáltent eum in ecclésia plebis : et in cáthedra seniórum laudent eum. ℣. Confiteántur Dómino misericórdiae ejus, et mirabília ejus fíliis hóminum.",
     "translation": "Let them exalt him in the church of the people: and praise him in the chair of the elders. ℣. Let them give thanks to the Lord for his mercy, and his wonderful works to the children of men.",
-    "source": "Graduale Romanum (GregoBase #1119)",
+    "source": "Graduale Romanum (GregoBase #1119); assigned in Graduale Romanum 1974, pp. 548-550, sung at p. 548.",
     "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "chair-peter",
+        "part": "gradual",
+        "feastTitle": "The Chair of St. Peter, Apostle",
+        "rank": "Duplex II classis",
+        "dateMD": "2-22"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "gradual",
+        "feastTitle": "St. Marcellus, Pope and Martyr",
+        "rank": "Semiduplex",
+        "dateMD": "1-16"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "gradual",
+        "feastTitle": "St. Callistus I, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "10-14"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "gradual",
+        "feastTitle": "St. Evaristus, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "10-26"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "gradual",
+        "feastTitle": "St. Martin I, Pope and Martyr",
+        "rank": "Semiduplex",
+        "dateMD": "11-12"
+      },
       {
         "calendar": "1962",
         "feastKey": "common-pope",
@@ -2485,14 +2656,62 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-pope",
         "part": "gradual",
-        "feastTitle": "St. Anacletus, Pope and Martyr",
-        "rank": "Semiduplex",
-        "dateMD": "7-13"
+        "feastTitle": "St. Gregory the Great, Pope, Confessor and Doctor of the Church",
+        "rank": "Duplex",
+        "dateMD": "3-12"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "gradual",
+        "feastTitle": "St. Anicetus, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "4-17"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "gradual",
+        "feastTitle": "St. Felix I, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "5-30"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "gradual",
+        "feastTitle": "St. Silverius, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "6-20"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "gradual",
+        "feastTitle": "St. Pius I, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "7-11"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "gradual",
+        "feastTitle": "St. Zephyrinus, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "8-26"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "chair-peter",
+        "part": "gradual",
+        "feastTitle": "The Chair of St. Peter, Apostle",
+        "rank": "Feast",
+        "dateMD": "2-22"
       }
     ],
     "commentary": {
       "text": "Psalm 107 supplies both halves of this gradual, but in reverse order: the antiphon body draws on verse 32, and the verse steps back to verse 31. The Gospel of the day, Matthew 16:13-19, gives the psalm's image of the chair of the ancients its pointed context, for it is the passage in which Christ tells Simon Peter, \"tu es Petrus, et super hanc petram aedificabo Ecclesiam meam,\" and hands him the keys of the kingdom.",
-      "source": "Ps. 107:32, 31 (Vulgate numbering Ps. 106:32, 31) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C4b (Missale Romanum formulary)"
+      "source": "Ps. 107:32, 31 (Vulgate numbering Ps. 106:32, 31); Matt. 16:13-19 (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
   "gb1121": {
@@ -2650,7 +2869,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Benedicite omnes Angeli draws from verse 58 of Daniel 3, part of a long canticle in which the three young men in the fiery furnace call each part of creation in turn to bless the Lord: works of the Lord, angels, heavens, waters, and so on through many verses. The antiphon lifts only the angels' verse from that litany, and it adjusts the wording: where the Vulgate reads \"laudate et superexaltate,\" the antiphon substitutes \"hymnum dícite, et superexaltáte,\" replacing \"praise\" with a call to sing a hymn. St. Jerome noted in his own time that this entire section of Daniel 3 was absent from the Hebrew manuscripts he knew.",
+      "text": "Benedicite omnes Angeli draws from verse 58 of Daniel 3, part of a long canticle in which the three young men in the fiery furnace call each part of creation in turn to bless the Lord: works of the Lord, angels, heavens, waters, and so on through many verses. The antiphon lifts only the angels' verse from that litany, and it adjusts the wording: where the Vulgate reads \"laudate et superexaltate,\" the antiphon substitutes \"hymnum dícite, et superexaltáte,\" replacing \"praise\" with a call to sing a hymn.",
       "source": "Dan. 3:58 (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
@@ -3013,25 +3232,9 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-confessor",
         "part": "communion",
-        "feastTitle": "St. Peter Nolasco, Confessor",
-        "rank": "Duplex",
-        "dateMD": "1-28"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "communion",
         "feastTitle": "St. Edward the Confessor, King",
         "rank": "Semiduplex",
         "dateMD": "10-13"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "communion",
-        "feastTitle": "St. Peter of Alcantara, Confessor",
-        "rank": "Duplex",
-        "dateMD": "10-19"
       },
       {
         "calendar": "1962",
@@ -3048,22 +3251,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Andrew Avellino, Confessor",
         "rank": "Duplex",
         "dateMD": "11-10"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "communion",
-        "feastTitle": "St. Didacus, Confessor",
-        "rank": "Semiduplex",
-        "dateMD": "11-13"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "communion",
-        "feastTitle": "St. Felix of Valois, Confessor",
-        "rank": "Duplex",
-        "dateMD": "11-20"
       },
       {
         "calendar": "1962",
@@ -3093,14 +3280,6 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-confessor",
         "part": "communion",
-        "feastTitle": "St. Francis of Paola, Confessor",
-        "rank": "Simplex",
-        "dateMD": "4-2"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "communion",
         "feastTitle": "St. Vincent Ferrer, Confessor",
         "rank": "Duplex",
         "dateMD": "4-5"
@@ -3125,14 +3304,6 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-confessor",
         "part": "communion",
-        "feastTitle": "St. Vincent de Paul, Confessor",
-        "rank": "Duplex",
-        "dateMD": "7-19"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "communion",
         "feastTitle": "St. Hyacinth, Confessor",
         "rank": "Duplex",
         "dateMD": "8-17"
@@ -3144,14 +3315,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. John Eudes, Confessor",
         "rank": "Duplex",
         "dateMD": "8-19"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "communion",
-        "feastTitle": "St. Philip Benizi, Confessor",
-        "rank": "Duplex",
-        "dateMD": "8-23"
       },
       {
         "calendar": "1962",
@@ -3171,19 +3334,19 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "communion",
-        "feastTitle": "St. Nicholas of Tolentino, Confessor",
-        "rank": "Semiduplex",
-        "dateMD": "9-10"
-      },
-      {
-        "calendar": "1962",
         "feastKey": "joseph",
         "part": "communion",
         "feastTitle": "St. Joseph, Spouse of the Blessed Virgin Mary",
         "rank": "Duplex I classis",
         "dateMD": "3-19"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "martin-of-tours",
+        "part": "communion",
+        "feastTitle": "St. Martin of Tours, Bishop and Confessor",
+        "rank": "Duplex",
+        "dateMD": "11-11"
       },
       {
         "calendar": "modern",
@@ -3268,6 +3431,31 @@ window.CHANT_INDEX = {
     "commentary": {
       "text": "Beatus servus draws its text from the closing verses of the Gospel sung at this Mass, Matthew 24:42-47, which moves from the command to watch through the parable of the faithful servant. The antiphon quotes those final two verses with one change. Where the Vulgate reads \"invenerit sic facientem,\" finding the servant doing so, the chant substitutes \"invenerit vigilantem,\" finding him watching. That small change loops the antiphon back to the command to keep vigil.",
       "source": "Matt. 24:46-47 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C4d (Missale Romanum formulary)"
+    }
+  },
+  "gb1162": {
+    "id": "gb1162",
+    "gregobaseId": "1162",
+    "title": "Christo confixus sum",
+    "part": "alleluia",
+    "mode": "Alleluia · St. Ignatius, Bishop and Martyr · Mode I",
+    "gabc": "(c4) AL(cd~)le(d!ewf!gvFED.fvEDC')lú(fg'h~){ia}.(h.) *(,) ij.(ixivHGhvGF'ghhvGFgdevDC.) (,) (fg!hvGF'E/fvEDee[ll:1]d.0) (::) ℣. Chri(cd)sto(d!ewf!gvFED.fvEDC.) (,) con(f)fí(ixfg!hvGFghg/hi)xus(h) sum(gf) cru(gh)ci :(h.) (:) vi(fe)vo(d) e(d!ewfef)go,(e[ll:1]d..) (;) jam(hvGFgdevDC.) non(fg!hvGF'ED) e(cd)go,(d.) (:) vi(fg'h)vit(hj) ve(jvIH'GhhvGFgvFD)ro(e[ll:1]d..) (;) in(cd~) me(d!ewf!gvFED.fvEDC') () * Chri(fg'h)stus.(h.) (,) (ixivHGhvGF'ghhvGFgdevDC.) (,) (fg!hvGF'EfvEDee[ll:1]d.0) (::)",
+    "latin": "Allelúia. ℣. Christo confíxus sum cruci : vivo ego, jam non ego, vivit vero in me Christus.",
+    "translation": "Alleluia. ℣. With Christ I am nailed to the cross: I live, now not I, but Christ lives in me.",
+    "source": "Graduale Romanum (GregoBase #1162, Solesmes 1961, p. 427); per Divinum Officium, Sancti/02-01.txt [Graduale].",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "ignatius-antioch",
+        "part": "alleluia",
+        "feastTitle": "St. Ignatius, Bishop and Martyr",
+        "rank": "Duplex",
+        "dateMD": "2-1"
+      }
+    ],
+    "commentary": {
+      "text": "Christo confixus sum joins the end of Galatians 2:19 to the start of verse 20. The verse goes on, \"And that I live now in the flesh: I live in the faith of the Son of God, who loved me, and delivered himself for me,\" but the Alleluia stops on the name of Christ. The Introit of the same Mass comes from the same letter.",
+      "source": "Gal. 2:19-20 (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
   "gb1163": {
@@ -3683,6 +3871,39 @@ window.CHANT_INDEX = {
       "source": "Ps. 34:2-3 (Vulgate numbering Ps. 33:2-3) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
+  "gb1183": {
+    "id": "gb1183",
+    "gregobaseId": "1183",
+    "title": "Gaudeamus ... Agathae",
+    "part": "introit",
+    "mode": "Introit · St. Agatha, Virgin and Martyr · Mode I",
+    "gabc": "(c4) GAU(c)DE(d)Á(ixdh'!iv)MUS(h.) *(,) o(hg~)mnes(hg) in(fg) Dó(gjh)mi(ixh.g!hwihi)no,(ih..) (;) di(h)em(fg~) fe(g)stum(gff) ce(dg)le(gff)brán(dg~)tes(gff) (,) sub(f) ho(g)nó(g./hjh)re(ghg.) A(f)ga(h)thae(gjj) Már(h)ty(h_[oh:h]i_[oh:h]h_[oh:h])ris :(h.) (:) de(fg) cu(fg)jus(f) pas(f)si(g)ó(g./hjh)ne(ghg.) (,) gau(fg)dent(f) An(fg/hgh)ge(gvFE'fwgfg)li,(gf..) (;) et(f) col(g)láu(g./hjH~G~)dant(h_g) (,) Fí(fge)li(f)um(fg/hfgvFE) De(d!ewfef)i.(e[ll:1]d..) (::)",
+    "latin": "Gaudeámus omnes in Dómino, diem festum celebrántes sub honóre Agathae Mártyris : de cujus passióne gaudent Angeli, et colláudant Fílium Dei.",
+    "translation": "Let us all rejoice in the Lord, celebrating a feast day in honor of the Martyr Agatha: at whose passion the Angels rejoice, and give praise to the Son of God.",
+    "source": "Graduale Romanum (GregoBase #1183, Solesmes 1961, p. 436); assigned in Graduale Romanum 1974, pp. 545-546, sung at p. 545.",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "agatha",
+        "part": "introit",
+        "feastTitle": "St. Agatha, Virgin and Martyr",
+        "rank": "Duplex",
+        "dateMD": "2-5"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "agatha",
+        "part": "introit",
+        "feastTitle": "St. Agatha, Virgin and Martyr",
+        "rank": "Memorial",
+        "dateMD": "2-5"
+      }
+    ],
+    "commentary": {
+      "text": "Many feasts share this Introit, with the name of the saint changed, and St. Agatha's was apparently the first to have it. All Saints' Day and the Nativity of Mary sing the same melody in this app. Here the angels rejoice at her passion, meaning her martyrdom.",
+      "source": "chantblog, \"The Introit for the Solemnity of All Saints: Gaudeamus Omnes.\""
+    }
+  },
   "gb119": {
     "id": "gb119",
     "gregobaseId": "119",
@@ -3863,19 +4084,26 @@ window.CHANT_INDEX = {
     "gregobaseId": "1201",
     "title": "Qui sequitur me",
     "part": "alleluia",
-    "mode": "Alleluia · Common of a Martyr · Mode II",
+    "mode": "Alleluia · St. Ignatius of Antioch, Bishop and Martyr · Mode II",
     "gabc": "(f3) AL(fgF'E)le(gh/ih)lú(gf~){ia}.(f.) *(,) ij.(gh!ivHFE.c!ef!hv.) (,) (gh!ijjvIH'GF//gvFEggf.0) (::) ℣. Qui(fgF'E) sé(gh/ih)qui(gf)tur(ef) me,(f/ggf.0) (;) non(fgf) ám(e)bu(g)lat(kxiji/jkJI'i) in(g!ij) té(hg)ne(fg)bris,(gf/hhg.) (:) sed(e) ha(fg)bé(gfivvH'GF'E)bit(fg) lu(efehvvGF'g)men(g.) *(,) vi(fgF'Eg)tae(g.) ae(gh/ih)tér(gf~)nae.(f.) (,) (gh!ivHFE.c!ef!hv.) (,) (gh!ijjvIH'GF//gvFEggf.0) (::)",
     "latin": "Allelúia. ℣. Qui séquitur me, non ámbulat in ténebris : sed habébit lumen vitae aetérnae.",
     "translation": "Alleluia. ℣. He that follows me walks not in darkness: but shall have the light of life everlasting.",
-    "source": "Graduale Romanum (GregoBase #1201)",
+    "source": "Graduale Romanum (GregoBase #1201); assigned in Graduale Romanum 1974, pp. 616-617, sung at p. 481.",
     "usages": [
       {
-        "calendar": "1962",
+        "calendar": "modern",
         "feastKey": "common-martyr-3",
         "part": "alleluia",
-        "feastTitle": "St. Valentine, Priest and Martyr",
-        "rank": "Simplex",
-        "dateMD": "2-14"
+        "feastTitle": "Common of a Martyr (Laetabitur)",
+        "rank": ""
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "ignatius-antioch",
+        "part": "alleluia",
+        "feastTitle": "St. Ignatius of Antioch, Bishop and Martyr",
+        "rank": "Memorial",
+        "dateMD": "10-17"
       }
     ],
     "commentary": {
@@ -3960,81 +4188,25 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-martyr-bishop",
         "part": "gradual",
-        "feastTitle": "St. Marcellus, Pope and Martyr",
-        "rank": "Semiduplex",
-        "dateMD": "1-16"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "gradual",
-        "feastTitle": "St. Callistus I, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "10-14"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "gradual",
-        "feastTitle": "St. Evaristus, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "10-26"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "gradual",
-        "feastTitle": "St. Martin I, Pope and Martyr",
-        "rank": "Semiduplex",
-        "dateMD": "11-12"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "gradual",
-        "feastTitle": "St. Clement I, Pope and Martyr",
+        "feastTitle": "St. Polycarp, Bishop and Martyr",
         "rank": "Duplex",
-        "dateMD": "11-23"
+        "dateMD": "1-26"
       },
       {
         "calendar": "1962",
         "feastKey": "common-martyr-bishop",
         "part": "gradual",
-        "feastTitle": "St. Anicetus, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "4-17"
+        "feastTitle": "St. Eusebius, Bishop and Martyr",
+        "rank": "Semiduplex",
+        "dateMD": "12-16"
       },
       {
         "calendar": "1962",
         "feastKey": "common-martyr-bishop",
         "part": "gradual",
-        "feastTitle": "St. Felix I, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "5-30"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "gradual",
-        "feastTitle": "St. Silverius, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "6-20"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "gradual",
-        "feastTitle": "St. Pius I, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "7-11"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "gradual",
-        "feastTitle": "St. Zephyrinus, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "8-26"
+        "feastTitle": "St. Blaise, Bishop and Martyr",
+        "rank": "Duplex",
+        "dateMD": "2-3"
       }
     ],
     "commentary": {
@@ -4129,30 +4301,6 @@ window.CHANT_INDEX = {
     "commentary": {
       "text": "Psalm 112:9 praises the one who gives to the poor and whose justice endures forever. The Year A Gradual adds its blessing on the generation of the upright, holding generosity and righteousness together.",
       "source": "Ps. 112:9 (Vulgate numbering Ps. 111:9) (Douay-Rheims; Latin from the Clementine Vulgate)"
-    }
-  },
-  "gb12179": {
-    "id": "gb12179",
-    "gregobaseId": "12179",
-    "title": "Cum venerit Paraclitus",
-    "part": "communion",
-    "mode": "Communion · Mode VIII",
-    "gabc": "(c3) CUM(e) vé(eh)ne(fe)rit(f) *() Pa(ed)rá(ef)cli(f)tus(e.) (,) Spí(f)ri(e)tus(d) ve(f)ri(fhg')tá(e)tis,(e.) (;) il(eg!hi~)le(i) ár(ij)gu(i)et(h') mun(i)dum(h) de(hg) pec(fh)cá(hg)to,(e'_) (,) et(e) de(g) ju(fe)stí(fh)ti(h)a,(g.) (,) et(gh) de(i) ju(h)dí(hg)ci(fe)o,(ef) al(g)le(f)lú(e.)ia.(e.) (::)",
-    "latin": "Cum vénerit Paráclitus Spíritus veritátis, ille árguet mundum de peccáto et de justítia et de judício, allelúia.",
-    "translation": "When the Paraclete comes, the Spirit of truth, he will convince the world of sin, and of justice, and of judgment, alleluia.",
-    "source": "Graduale Romanum (GregoBase #12179)",
-    "usages": [
-      {
-        "calendar": "1962",
-        "feastKey": "easter-cantate",
-        "part": "communion",
-        "feastTitle": "5th Sunday after Easter (Cantate, 1962)",
-        "rank": "Sunday"
-      }
-    ],
-    "commentary": {
-      "text": "Cum venerit Paraclitus repeats Christ's promise that the Paraclete, the Spirit of truth, will reveal sin, justice, and judgment. The passage continues by naming unbelief, Christ's return to the Father, and the judgment of the world's ruler.",
-      "source": "John 16:8 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pasc4-0.txt [Officium heading]; Divinum Officium, Pasc4-0 (Missale Romanum formulary)"
     }
   },
   "gb1221": {
@@ -4269,7 +4417,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Assigned to Trinity Sunday only after Vatican II — replacing the older \"Benedicta sit\" (this app's own trinity entry) as the Introit for Year C, when the second reading names the Spirit poured into believers' hearts — this text is older than that assignment: it was already sung on the Saturday after Pentecost (an Ember Day), and in today's reformed Missal it also serves as the regular Introit for the extended Vigil Mass of Pentecost, distinct from the older \"Dum sanctificatus\" this app uses for the traditional Pentecost Vigil.",
+      "text": "Caritas Dei became the Introit for Trinity Sunday in Year C only after Vatican II, replacing the older \"Benedicta sit.\" It was chosen for the year when the second reading speaks of the love of God poured into believers' hearts through the Holy Spirit. The chant itself is much older than that assignment. It was already sung on the Saturday after Pentecost, an Ember Day, and in today's Missal it is also the Introit for the extended Vigil Mass of Pentecost.",
       "source": "PrayTellBlog, \"Introitus: Trinity Sunday.\""
     }
   },
@@ -4432,6 +4580,31 @@ window.CHANT_INDEX = {
       "source": "Ps. 74:20, 19, 22 (Vulgate numbering Ps. 73:20, 19, 22) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent13-0.txt [Officium heading]; Divinum Officium, Pent13-0 (Missale Romanum formulary)"
     }
   },
+  "gb1234": {
+    "id": "gb1234",
+    "gregobaseId": "1234",
+    "title": "Tu es Petrus",
+    "part": "offertory",
+    "mode": "Offertory · The Chair of St. Peter, Apostle · Mode I",
+    "gabc": "(c4) TU(fffvDC'dff/hgh) es(fgf.) *(,) Pe(fg'h)trus,(ixhf/higff/ded.) (:) et(d) su(dgfg)per(d) hanc(dgfefdevDC'd) pe(dv.cd'f/ef!hvGE'fd)tram(d.) (;) ae(e)di(c)fi(d)cá(ixdf'!hv//j_hivGEf_g)bo(f.) (,) Ec(de)clé(gh)si(hggvE'DC'd)am(d.) (,) me(cd'f/ef'!gvE'Dfv.efd)am :(dfddc.) (:) et(ev.dec) por(cd'f/ef/gfh./ghF'ED'dc//d!ewfd)tae(d.) (,) ín(de)fe(cd)ri(d/ffd/ffdd'dgffd/ec.) (;) non(d) prae(cd)va(d)lé(d!ewfd)bunt(d.) (,) ad(de)vér(c)sus(df) e(efE'DgvvFD'ec)am :(c.) (:) et(d) ti(c)bi(df) da(efE'D)bo(cd) cla(d!ewfd)ves(d.) (;) re(de)gni(c) cae(df)ló(efE'DgvvFD'ec.)(,)(fh//ghF'E//g_[oh:h]dfv.efDC.)(,)(e/ghE'DfvED'dc//e/ghE'Dfe)rum.(d.) (::)",
+    "latin": "Tu es Petrus, et super hanc petram aedificábo Ecclésiam meam : et portae ínferi non praevalébunt advérsus eam : et tibi dabo claves regni caelórum.",
+    "translation": "You are Peter, and upon this rock I will build my Church: and the gates of hell shall not prevail against it: and I will give to you the keys of the kingdom of heaven.",
+    "source": "Graduale Romanum (GregoBase #1234, Solesmes 1961, p. 411); per Divinum Officium, Sancti/02-22.txt [Offertorium] (@Commune/Coronatio).",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "chair-peter",
+        "part": "offertory",
+        "feastTitle": "The Chair of St. Peter, Apostle",
+        "rank": "Duplex II classis",
+        "dateMD": "2-22"
+      }
+    ],
+    "commentary": {
+      "text": "The Offertory takes up the promise the Tract has just sung, but ends earlier, at the keys of the kingdom. Christ's next words, about binding and loosing, are left to the Tract. The Communion is shorter still and keeps only the first clause.",
+      "source": "Matt. 16:18-19 (Douay-Rheims; Latin from the Clementine Vulgate)"
+    }
+  },
   "gb1235": {
     "id": "gb1235",
     "gregobaseId": "1235",
@@ -4564,7 +4737,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "This Introit is a genuine Marian all-purpose text, doing triple duty across the calendar: it also opens the Votive Mass of the Blessed Virgin during Christmastide and the Annunciation. William Byrd set it for five voices (SATTB) as no. 16 of Gradualia I (1605), its music built to flower at the words \"in laetitia et exsultatione\" — \"in joy and exultation.\"",
+      "text": "Vultum tuum serves three occasions in the older calendar: the Vigil of the Assumption, the Annunciation, and the Votive Mass of the Blessed Virgin during Christmastide. William Byrd set it for five voices (SATTB) as no. 16 of Gradualia I (1605), and his music flowers at the words \"in laetitia et exsultatione,\" in joy and exultation.",
       "source": "CPDL ChoralWiki, \"Vultum tuum (William Byrd).\""
     }
   },
@@ -4645,41 +4818,9 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-martyr-2",
         "part": "alleluia",
-        "feastTitle": "St. Timothy, Bishop and Martyr",
-        "rank": "Duplex",
-        "dateMD": "1-24"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-2",
-        "part": "alleluia",
-        "feastTitle": "St. Polycarp, Bishop and Martyr",
-        "rank": "Duplex",
-        "dateMD": "1-26"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-2",
-        "part": "alleluia",
-        "feastTitle": "St. Eusebius, Bishop and Martyr",
-        "rank": "Semiduplex",
-        "dateMD": "12-16"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-2",
-        "part": "alleluia",
-        "feastTitle": "St. Simeon, Bishop and Martyr",
+        "feastTitle": "St. Valentine, Priest and Martyr",
         "rank": "Simplex",
-        "dateMD": "2-18"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-2",
-        "part": "alleluia",
-        "feastTitle": "St. Blaise, Bishop and Martyr",
-        "rank": "Duplex",
-        "dateMD": "2-3"
+        "dateMD": "2-14"
       },
       {
         "calendar": "1962",
@@ -4693,6 +4834,31 @@ window.CHANT_INDEX = {
     "commentary": {
       "text": "Posuisti Domine draws from Psalm 21:4 but takes only the second half of the verse. The full verse in the Douay-Rheims reads: \"For thou hast prevented him with blessings of sweetness: thou hast set on his head a crown of precious stones.\" The chant carries only the crown image, allowing the crown to refer to the crown of martyrdom won by today's saint. The chant text also reads \"super caput ejus\" where the Clementine Vulgate has \"in capite ejus.\"",
       "source": "Ps. 21:4 (Vulgate numbering Ps. 20:4) (Douay-Rheims; Latin from the Clementine Vulgate)"
+    }
+  },
+  "gb1250": {
+    "id": "gb1250",
+    "gregobaseId": "1250",
+    "title": "Corpora sanctorum",
+    "part": "alleluia",
+    "mode": "Alleluia · Common of Several Martyrs · Mode II",
+    "gabc": "(f3) AL(ef!gh)le(f!gw!hvGFgvFE)lú(h!iwj){ia}.(j_i) *(,) ij.(jvIHfgFE.gh!ijjvIHfgFE.gf/hf.) (,) (giH'GFgvFEf.) (::) ℣. Cór(ef!gh)po(f/ghg)ra(hvGFgvFE) san(efg)ctó(gf/ghGF'g)rum(gf..) (;) in(f) pa(e)ce(f!gwh) se(hij)púl(ih)ta(fg) sunt,(g'ivH'GFgvFE.) (,) (gh!ijjvIHfgFE.gf/hf.) (,) (giH'GFgvFEf.) (:) et(c) nó(ef)mi(fe)na(efh) e(hij)ó(ih)rum(i.) (,) vi(hij)vent(j) in(i) ge(hvGF)ne(e)ra(f)ti(ghg)ó(f.)ne(f.) *(;) et(c) ge(ef)ne(fe)ra(efh)ti(hij)ó(ihj)nem.(j_i) (,) (jvIHfgFE.gh!ijjvIHfgFE.gf/hf.) (,) (giH'GFgvFEf.) (::)",
+    "latin": "Allelúia. ℣. Córpora sanctórum in pace sepúlta sunt, et nómina eórum vivent in generatióne et generatiónem.",
+    "translation": "Alleluia. ℣. The bodies of the saints are buried in peace, and their names shall live unto generation and generation.",
+    "source": "Graduale Romanum (GregoBase #1250, Solesmes 1961, p. [23]); per Divinum Officium, Commune/C3.txt [Graduale].",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "common-several-martyrs-2",
+        "part": "alleluia",
+        "feastTitle": "Sts. Vincent and Anastasius, Martyrs",
+        "rank": "Semiduplex",
+        "dateMD": "1-22"
+      }
+    ],
+    "commentary": {
+      "text": "Corpora sanctorum comes from the praise of Israel's ancestors in Ecclesiasticus 44. The book says \"corpora ipsorum,\" \"their bodies,\" and the chant changes this to \"the bodies of the saints\" so that the line fits the martyrs.",
+      "source": "Ecclus. 44:14 (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
   "gb1254": {
@@ -4740,30 +4906,6 @@ window.CHANT_INDEX = {
     "commentary": {
       "text": "An anonymous polyphonic setting of this Introit was printed in the 1528 Lyons Contrapunctus as part of a complete set of Candlemas Mass propers; more recently the contemporary composer Robert Hugill wrote a five-voice (SATTB) setting, published in 2011.",
       "source": "CPDL ChoralWiki, \"Suscepimus Deus (Lyon 1528) (Anonymous)\"; CPDL ChoralWiki, \"Suscepimus, Deus (Robert Hugill).\""
-    }
-  },
-  "gb12593": {
-    "id": "gb12593",
-    "gregobaseId": "12593",
-    "title": "Dextera Domini fecit virtutem",
-    "part": "alleluia",
-    "mode": "Alleluia · Mode VIII",
-    "gabc": "(c3) DEx(h_)te(hg)ra(fe) Dó(fg)mi(f)ni(e'_) *(,) fe(f)cit(e') vir(d)tú(e_f)tem:(f.) (;) déx(h_)te(hg)ra(fe) Dó(fg)mi(f)ni(e'_) (,) ex(e)al(d)tá(ef)vit(f) me.(e.) (::)",
-    "latin": "Allelúia. ℣. Déxtera Dómini fecit virtútem : déxtera Dómini exaltávit me.",
-    "translation": "Alleluia. ℣. The right hand of the Lord has wrought strength: the right hand of the Lord has exalted me.",
-    "source": "Graduale Romanum (GregoBase #12593)",
-    "usages": [
-      {
-        "calendar": "1962",
-        "feastKey": "easter-cantate",
-        "part": "alleluia",
-        "feastTitle": "5th Sunday after Easter (Cantate, 1962)",
-        "rank": "Sunday"
-      }
-    ],
-    "commentary": {
-      "text": "Psalm 118:16 in the Vulgate repeats its opening clause at the end, so that the full verse runs: \"Dextera Domini fecit virtutem ; dextera Domini exaltavit me : dextera Domini fecit virtutem.\" The Alleluia verse keeps the first two clauses and drops the third, ending on the note of exaltation rather than returning to the declaration of strength.",
-      "source": "Ps. 118:16 (Vulgate numbering Ps. 117:16) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
   "gb1260": {
@@ -5093,7 +5235,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Christ the King is a young feast, instituted by Pope Pius XI only in 1925, so its Introit has no medieval pedigree of its own. Its melody was newly adapted from an older chant, \"Dum sanctificatus fuero,\" the very Introit this app uses for the Pentecost Vigil Mass.",
+      "text": "Christ the King is a young feast, instituted by Pope Pius XI only in 1925, so its Introit has no medieval pedigree of its own. Its melody was newly adapted from an older chant, \"Dum sanctificatus fuero,\" the same chant used as the Introit of the Pentecost Vigil Mass.",
       "source": "MusicaSacra Church Music Forum, \"Dignus est Agnus\" (citing Dom Johner); chantblog, \"The Introit for the Solemnity of Christ the King: Dignus Est Agnus.\""
     }
   },
@@ -5188,6 +5330,31 @@ window.CHANT_INDEX = {
     "commentary": {
       "text": "In salutari tuo draws on three verses of Psalm 119, verses 81, 84, and 86, skipping the verses between them to press longing, petition, and the cry for help into a single arc. The opening also quietly reshapes the psalm's own language: verse 81 begins \"Defecit in salutare tuum anima mea,\" meaning the soul has fainted or given out in its longing for salvation, but the antiphon drops \"Defecit\" and opens instead with \"In salutari tuo anima mea.\" The closing words \"Dómine Deus meus\" do not appear in verse 86 of the psalm.",
       "source": "Ps. 119:81, 84, 86 (Vulgate numbering Ps. 118:81, 84, 86) (Douay-Rheims; Latin from the Clementine Vulgate)"
+    }
+  },
+  "gb1292": {
+    "id": "gb1292",
+    "gregobaseId": "1292",
+    "title": "Principes persecuti sunt me",
+    "part": "communion",
+    "mode": "Communion · St. Lucy, Virgin and Martyr · Mode I",
+    "gabc": "(c4) PRín(fg'h)ci(h)pes(ixh_[oh:h]i_[oh:h]h._[oh:h]) *() per(h)se(h)cú(hj)ti(h) sunt(g) me(f.) gra(ixf!gwh'!iv)tis,(hg..) (;) et(g) a(gf) ver(ixhi)bis(h_g) tu(ixhiH'G)is(hg__) (,) for(g)mi(gf)dá(ixhig)vit(fh) cor(g) me(egff)um :(fe..) (:) lae(g)tá(g)bor(f) e(g)go(f.) (,) su(fff)per(d) e(g)ló(iij)qui(hg)a(g) tu(gh!ivHG'h)a,(hg..) (:) qua(gh)si(gh) qui(g) in(h)vé(jkj)nit(ijh'//jvG'F) (,) spó(hfh)li(g)a(ef/ghffe) mul(d!ewfef)ta.(e[ll:1]d..) (::)",
+    "latin": "Príncipes persecúti sunt me gratis, et a verbis tuis formidávit cor meum : laetábor ego super elóquia tua, quasi qui invénit spólia multa.",
+    "translation": "Princes have persecuted me without cause, and my heart has been in awe of your words: I will rejoice at your words, as one that has found great spoil.",
+    "source": "Graduale Romanum (GregoBase #1292, Solesmes 1961, p. [68]); per Divinum Officium, Sancti/12-13.txt [Communio].",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "lucy",
+        "part": "communion",
+        "feastTitle": "St. Lucy, Virgin and Martyr",
+        "rank": "Semiduplex",
+        "dateMD": "12-13"
+      }
+    ],
+    "commentary": {
+      "text": "Principes persecuti sunt me sings two verses of Psalm 119 almost word for word. The first line suits a martyr put to death under Roman rule, and the second compares the joy of God's word to finding great spoil.",
+      "source": "Ps. 119:161-162 (Vulgate numbering Ps. 118:161-162) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
   "gb1293": {
@@ -5449,7 +5616,7 @@ window.CHANT_INDEX = {
     "usages": [
       {
         "calendar": "1962",
-        "feastKey": "common-virgin",
+        "feastKey": "common-virgin-not-martyr",
         "part": "communion",
         "feastTitle": "St. Teresa of Ávila, Virgin",
         "rank": "Duplex",
@@ -5457,7 +5624,7 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "1962",
-        "feastKey": "common-virgin",
+        "feastKey": "common-virgin-not-martyr",
         "part": "communion",
         "feastTitle": "St. Gertrude, Virgin",
         "rank": "Duplex",
@@ -5465,7 +5632,7 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "1962",
-        "feastKey": "common-virgin",
+        "feastKey": "common-virgin-not-martyr",
         "part": "communion",
         "feastTitle": "St. Scholastica, Virgin",
         "rank": "Duplex",
@@ -5473,7 +5640,7 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "1962",
-        "feastKey": "common-virgin",
+        "feastKey": "common-virgin-not-martyr",
         "part": "communion",
         "feastTitle": "St. Catherine of Siena, Virgin",
         "rank": "Duplex",
@@ -5481,7 +5648,7 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "1962",
-        "feastKey": "common-virgin",
+        "feastKey": "common-virgin-not-martyr",
         "part": "communion",
         "feastTitle": "St. Mary Magdalene de Pazzi, Virgin",
         "rank": "Semiduplex",
@@ -5489,7 +5656,7 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "1962",
-        "feastKey": "common-virgin",
+        "feastKey": "common-virgin-not-martyr",
         "part": "communion",
         "feastTitle": "St. Angela Merici, Virgin",
         "rank": "Duplex",
@@ -5497,7 +5664,7 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "1962",
-        "feastKey": "common-virgin",
+        "feastKey": "common-virgin-not-martyr",
         "part": "communion",
         "feastTitle": "St. Juliana Falconieri, Virgin",
         "rank": "Duplex",
@@ -5505,7 +5672,7 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "1962",
-        "feastKey": "common-virgin",
+        "feastKey": "common-virgin-not-martyr",
         "part": "communion",
         "feastTitle": "St. Martha, Virgin",
         "rank": "Duplex",
@@ -5513,7 +5680,7 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "1962",
-        "feastKey": "common-virgin",
+        "feastKey": "common-virgin-not-martyr",
         "part": "communion",
         "feastTitle": "St. Clare, Virgin",
         "rank": "Duplex",
@@ -5521,7 +5688,7 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "1962",
-        "feastKey": "common-virgin",
+        "feastKey": "common-virgin-not-martyr",
         "part": "communion",
         "feastTitle": "St. Rose of Lima, Virgin",
         "rank": "Duplex",
@@ -5571,14 +5738,6 @@ window.CHANT_INDEX = {
         "calendar": "modern",
         "feastKey": "common-virgin",
         "part": "communion",
-        "feastTitle": "St. Scholastica, Virgin",
-        "rank": "Optional Memorial",
-        "dateMD": "2-10"
-      },
-      {
-        "calendar": "modern",
-        "feastKey": "common-virgin",
-        "part": "communion",
         "feastTitle": "St. Catherine of Siena, Virgin and Doctor of the Church",
         "rank": "Optional Memorial",
         "dateMD": "4-29"
@@ -5619,8 +5778,9 @@ window.CHANT_INDEX = {
         "calendar": "modern",
         "feastKey": "common-virgin-not-martyr",
         "part": "communion",
-        "feastTitle": "Common of a Virgin (Dilexisti)",
-        "rank": ""
+        "feastTitle": "St. Scholastica, Virgin",
+        "rank": "Optional Memorial",
+        "dateMD": "2-10"
       },
       {
         "calendar": "modern",
@@ -5664,7 +5824,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Anima nostra draws its verse from Psalm 124:7, which the psalm pairs with a second verse: \"Our help is in the name of the Lord, who made heaven and earth.\" The chant stops before that line, letting the image of the broken snare stand on its own.",
+      "text": "Anima nostra takes its words from Psalm 124, where the soul escapes like a sparrow from the fowler's snare. The psalm's last verse names the reason for that deliverance, \"Our help is in the name of the Lord, who made heaven and earth.\" On this feast the freed sparrow is an image of the children of Bethlehem, whom Herod could kill but could not hold.",
       "source": "Ps. 124:7-8 (Vulgate numbering Ps. 123:7-8) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
@@ -6066,11 +6226,92 @@ window.CHANT_INDEX = {
     "source": "Graduale Romanum (GregoBase #1333)",
     "usages": [
       {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "offertory",
+        "feastTitle": "St. Teresa of Ávila, Virgin",
+        "rank": "Duplex",
+        "dateMD": "10-15"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "offertory",
+        "feastTitle": "St. Gertrude, Virgin",
+        "rank": "Duplex",
+        "dateMD": "11-16"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "offertory",
+        "feastTitle": "St. Scholastica, Virgin",
+        "rank": "Duplex",
+        "dateMD": "2-10"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "offertory",
+        "feastTitle": "St. Catherine of Siena, Virgin",
+        "rank": "Duplex",
+        "dateMD": "4-30"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "offertory",
+        "feastTitle": "St. Mary Magdalene de Pazzi, Virgin",
+        "rank": "Semiduplex",
+        "dateMD": "5-29"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "offertory",
+        "feastTitle": "St. Angela Merici, Virgin",
+        "rank": "Duplex",
+        "dateMD": "6-1"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "offertory",
+        "feastTitle": "St. Juliana Falconieri, Virgin",
+        "rank": "Duplex",
+        "dateMD": "6-19"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "offertory",
+        "feastTitle": "St. Martha, Virgin",
+        "rank": "Duplex",
+        "dateMD": "7-29"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "offertory",
+        "feastTitle": "St. Clare, Virgin",
+        "rank": "Duplex",
+        "dateMD": "8-12"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "offertory",
+        "feastTitle": "St. Rose of Lima, Virgin",
+        "rank": "Duplex",
+        "dateMD": "8-30"
+      },
+      {
         "calendar": "modern",
         "feastKey": "common-virgin-not-martyr",
         "part": "offertory",
-        "feastTitle": "Common of a Virgin (Dilexisti)",
-        "rank": ""
+        "feastTitle": "St. Scholastica, Virgin",
+        "rank": "Optional Memorial",
+        "dateMD": "2-10"
       }
     ],
     "commentary": {
@@ -6089,6 +6330,70 @@ window.CHANT_INDEX = {
     "translation": "Amen I say to you: that you who have left all things and followed me, shall receive a hundredfold, and shall possess life everlasting.",
     "source": "Graduale Romanum (GregoBase #1337)",
     "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "communion",
+        "feastTitle": "St. Peter Nolasco, Confessor",
+        "rank": "Duplex",
+        "dateMD": "1-28"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "communion",
+        "feastTitle": "St. Peter of Alcantara, Confessor",
+        "rank": "Duplex",
+        "dateMD": "10-19"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "communion",
+        "feastTitle": "St. Didacus, Confessor",
+        "rank": "Semiduplex",
+        "dateMD": "11-13"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "communion",
+        "feastTitle": "St. Felix of Valois, Confessor",
+        "rank": "Duplex",
+        "dateMD": "11-20"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "communion",
+        "feastTitle": "St. Francis of Paola, Confessor",
+        "rank": "Simplex",
+        "dateMD": "4-2"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "communion",
+        "feastTitle": "St. Vincent de Paul, Confessor",
+        "rank": "Duplex",
+        "dateMD": "7-19"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "communion",
+        "feastTitle": "St. Philip Benizi, Confessor",
+        "rank": "Duplex",
+        "dateMD": "8-23"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "communion",
+        "feastTitle": "St. Nicholas of Tolentino, Confessor",
+        "rank": "Semiduplex",
+        "dateMD": "9-10"
+      },
       {
         "calendar": "modern",
         "feastKey": "common-confessor-2",
@@ -6163,6 +6468,31 @@ window.CHANT_INDEX = {
     "commentary": {
       "text": "Psalm 111:9 reads in full: \"He hath sent redemption to his people: he hath commanded his covenant for ever. Holy and terrible is his name.\" The verse sets the sending of redemption within a covenant that endures forever, and closes with an awe-struck declaration about God's name. The Alleluia verse draws on only the first clause, letting the single act of sending redemption stand on its own as the Easter season's proclamation.",
       "source": "Ps. 111:9 (Vulgate numbering Ps. 110:9) (Douay-Rheims; Latin from the Clementine Vulgate)"
+    }
+  },
+  "gb1346": {
+    "id": "gb1346",
+    "gregobaseId": "1346",
+    "title": "Nunc dimittis",
+    "part": "tract",
+    "mode": "Tract · The Presentation of the Lord · Mode VIII",
+    "gabc": "(c4) NUnc(d!f'g) di(gf)mít(g)tis(gv.fff_d/e_[oh:h]c//cd!fvv//g./hjhhg.) (;) * ser(gh~)vum(f) tu(ixg!hwi)um,(i) (/[0]) Dó(ixi)mi(iiivHG)ne,(hg..) (:) se(g)cún(h_g/h!iwj)dum(ghf) ver(f!h'j)bum(j) tu(jijHG.ixjjvH'GhiGF.)(,)(iyh./!jh/!ig)um(g.) in(fg) pa(g/hhg)ce.(g.) (::) ℣. Qui(g!hwi'!jv)a(j) vi(j)dé(ij)runt(j.) ó(j)cu(j)li(j) me(j_kJ'//Gh_g/h!iw!jvIHijh)i(hg..) (:) sa(ghg)lu(fg)tá(jj)re(hji') tu(j)um.(jjjkhhg/hg/jjh/jggf.0) (::) ℣. Quod(g) pa(hjh)rá(jjjkvJ'IGh_g/h!iw!jvIHijh)sti(hg..) (:) an(g)te(g) fá(h_g/h!iwj)ci(ghG'F)em(f.) (;) ó(ghf~)mni(g)um(hf~) po(g)pu(h)ló(jv.kli/jki'/jhhg.ixhiGF.)(,)(iyh./jh/ig)rum.(g/hhg.) (::) ℣. Lu(d!ff//fffd//f_!h_f_g_)men(fg!hvhg.) (;) ad(g) re(ghg)ve(fg)la(g)ti(g)ó(gh)nem(g.) (,) gén(h!jij)ti(hj)um,(jjjkhhg/hg/jjh/jggf.0) (:) et(g/hji) gló(j)ri(h!iwj)am(jjjvIHivHGhg..) (;) ple(h_g/h!iwj)bis(ghG'F) tu(f!h'j)ae(j.) (,) * Is(j)ra(j)el.(jijHGg'g/hggfg.) (,) (jjjkvJ'IH'/!hg/hjI'HG'ghf.1) (,) (h!iw!jvIH'ihhg.) (::)",
+    "latin": "Nunc dimíttis servum tuum, Dómine, secúndum verbum tuum in pace. ℣. Quia vidérunt óculi mei salutáre tuum. ℣. Quod parásti ante fáciem ómnium populórum. ℣. Lumen ad revelatiónem géntium, et glóriam plebis tuae Israel.",
+    "translation": "Now you dismiss your servant, O Lord, according to your word in peace. ℣. Because my eyes have seen your salvation. ℣. Which you have prepared before the face of all peoples. ℣. A light to the revelation of the Gentiles, and the glory of your people Israel.",
+    "source": "Graduale Romanum (GregoBase #1346, Solesmes 1961, p. 434); per Divinum Officium, Sancti/02-02.txt [Tractus].",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "candlemas",
+        "part": "tract",
+        "feastTitle": "The Purification of the Blessed Virgin Mary (Candlemas)",
+        "rank": "Feast",
+        "dateMD": "2-2"
+      }
+    ],
+    "commentary": {
+      "text": "Nunc dimittis is the whole of Simeon's prayer in Luke 2:29-32, sung on the feast that recalls it. Luke says that Simeon took the child Jesus into his arms in the temple and then spoke these words.",
+      "source": "Luke 2:27-32 (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
   "gb135": {
@@ -6333,7 +6663,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Unus militum lancea latus ejus aperuit remembers John's account of the soldier opening Christ's side with a lance. John's Gospel tells that blood and water came forth.",
+      "text": "Unus militum lancea latus ejus aperuit recalls the soldier who opened Christ's side with a lance, and the blood and water that came out at once. The wound in his side lies close to his Heart, which is why the Church sings this verse on the feast of the Sacred Heart. It is sung at Communion, as the faithful receive the Body and Blood that were given for them on the cross.",
       "source": "John 19:34 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent02-5.txt [Officium heading]; Divinum Officium, Pent02-5 (Missale Romanum formulary)"
     }
   },
@@ -6496,6 +6826,39 @@ window.CHANT_INDEX = {
       "source": "John 21:18-19 (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
+  "gb1373": {
+    "id": "gb1373",
+    "gregobaseId": "1373",
+    "title": "Adjuvabit eam",
+    "part": "gradual",
+    "mode": "Gradual · St. Agatha, Virgin and Martyr · Mode V",
+    "gabc": "(c3) AD(d)ju(fh)vá(hv.hh//hhh)bit(f.) *(,) e(f!hgh)am(g) De(fhG'E)us(ef//e!hhhf/hf/!f/ded.) (;) vul(f_d/ef!gwh/ih~)tu(hi/kkh/ihh/fgf.) (,) su(hhghihhg/h'/ihhg/h'/ihhggfg)o :(gf..) (:) De(fh/ih)us(hg/ijIH./!ghGF.) (,) in(fh) mé(hh//fh/ihi)di(ig/hf)o(f) e(gxfv.ef!hvFEfhF'ED'ewf!gvF~E~)jus,(fe..) (:) non(df//eh/ih) com(hhh)mo(fhg)vé(hhhf//hef)bi(de)tur.(def!hv.ijHF.1) (,) (gxhhvF'EfgED'ewfe/fhff/ded.) (::) ℣. Flú(hh/ihh'hh//ihh'hh_fhv.ijIH.jlihvGEfv.hfh./ghF'De_[oh:h][ll:1]d/e_[oh:h][ll:1]d)(,)(df!hv.ijh)mi(igh)nis(h.) ím(ih/i!kkh/ihi)pe(i)tus(jihh/fgf.) (;) lae(f)tí(hi/k.i!jw!kl)fi(lkkvJ'IH)cat(iih.0) (,) ci(f)vi(h)tá(hhhvGE'f!hhgxih/!hvG'FEfg)tem(f.) (,) De(gxgg//gghvG'FE'fw!gvF'ED'e)i :(e[ll:1]d..) (:) san(f)cti(d)fi(fh)cá(hv.fh/iih/ii)(,)(fh/i!kkkh//klk/!kvI'Hh'hf/hhhi)vit(h.) (;) ta(h)ber(h)ná(hiH'GE)(,)(ffe/ff//eh/ihi)cu(ig/hf)lum,(f.) (`) su(fhF'E)um(f!hhhf//hhhvGF'hee[ll:1]d.0) (;) * Al(de'f~)tís(fhGF')si(i)mus.(hhf.) (,) (gxg_[oh:h]fgvED.fgED.fehv.hhhff//dfe/fee[ll:1]d.0) (::)",
+    "latin": "Adjuvábit eam Deus vultu suo : Deus in médio ejus, non commovébitur. ℣. Flúminis ímpetus laetíficat civitátem Dei : sanctificávit tabernáculum suum Altíssimus.",
+    "translation": "God will help her with his countenance: God is in the midst of her, she shall not be moved. ℣. The stream of the river makes the city of God joyful: the Most High has sanctified his own tabernacle.",
+    "source": "Graduale Romanum (GregoBase #1373, Solesmes 1961, p. [56]); assigned in Graduale Romanum 1974, pp. 545-546, sung at p. 526.",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "agatha",
+        "part": "gradual",
+        "feastTitle": "St. Agatha, Virgin and Martyr",
+        "rank": "Duplex",
+        "dateMD": "2-5"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "agatha",
+        "part": "gradual",
+        "feastTitle": "St. Agatha, Virgin and Martyr",
+        "rank": "Memorial",
+        "dateMD": "2-5"
+      }
+    ],
+    "commentary": {
+      "text": "Adjuvabit eam comes from Psalm 46, where \"her\" is the city of God. Sung on this feast, the words also fit St. Agatha. The psalm says that God will help the city \"in the morning early,\" and the chant says \"with his countenance.\"",
+      "source": "Ps. 46:5-6 (Vulgate numbering Ps. 45:5-6) (Douay-Rheims; Latin from the Clementine Vulgate)"
+    }
+  },
   "gb1374": {
     "id": "gb1374",
     "gregobaseId": "1374",
@@ -6511,25 +6874,9 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-confessor",
         "part": "introit",
-        "feastTitle": "St. Peter Nolasco, Confessor",
-        "rank": "Duplex",
-        "dateMD": "1-28"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "introit",
         "feastTitle": "St. Edward the Confessor, King",
         "rank": "Semiduplex",
         "dateMD": "10-13"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "introit",
-        "feastTitle": "St. Peter of Alcantara, Confessor",
-        "rank": "Duplex",
-        "dateMD": "10-19"
       },
       {
         "calendar": "1962",
@@ -6546,22 +6893,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Andrew Avellino, Confessor",
         "rank": "Duplex",
         "dateMD": "11-10"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "introit",
-        "feastTitle": "St. Didacus, Confessor",
-        "rank": "Semiduplex",
-        "dateMD": "11-13"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "introit",
-        "feastTitle": "St. Felix of Valois, Confessor",
-        "rank": "Duplex",
-        "dateMD": "11-20"
       },
       {
         "calendar": "1962",
@@ -6591,14 +6922,6 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-confessor",
         "part": "introit",
-        "feastTitle": "St. Francis of Paola, Confessor",
-        "rank": "Simplex",
-        "dateMD": "4-2"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "introit",
         "feastTitle": "St. Vincent Ferrer, Confessor",
         "rank": "Duplex",
         "dateMD": "4-5"
@@ -6623,14 +6946,6 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-confessor",
         "part": "introit",
-        "feastTitle": "St. Vincent de Paul, Confessor",
-        "rank": "Duplex",
-        "dateMD": "7-19"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "introit",
         "feastTitle": "St. Hyacinth, Confessor",
         "rank": "Duplex",
         "dateMD": "8-17"
@@ -6647,14 +6962,6 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-confessor",
         "part": "introit",
-        "feastTitle": "St. Philip Benizi, Confessor",
-        "rank": "Duplex",
-        "dateMD": "8-23"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "introit",
         "feastTitle": "St. Raymond Nonnatus, Confessor",
         "rank": "Duplex",
         "dateMD": "8-31"
@@ -6666,14 +6973,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. John Mary Vianney, Confessor",
         "rank": "Duplex",
         "dateMD": "8-9"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "introit",
-        "feastTitle": "St. Nicholas of Tolentino, Confessor",
-        "rank": "Semiduplex",
-        "dateMD": "9-10"
       },
       {
         "calendar": "modern",
@@ -6845,7 +7144,7 @@ window.CHANT_INDEX = {
     "part": "offertory",
     "mode": "Offertory · Common of a Martyr (Paschal Time) · Mode VII",
     "gabc": "(c3) COn(e)fi(e/gih)te(h)bún(hih)tur(h.) *(,) cae(hhh/iji/kkklk)li(iji.) (;) mi(ei)ra(i)bí(i/jkj)li(ih)a(hkJIH'hg) tu(fi)a(i./[-0.5]kkk) (,) Dó(h!kki)mi(hg/hi!jvIH'i)ne,(ijIH'hg.) (:) et(e) ve(e/gih)ri(h)tá(h)tem(hgh) tu(hjihhf/h_g)am(hhhiHG.) (;) in(fhg) ec(h)clé(i)si(h)a(hji/jh) san(gf~)ctó(hihhe/hh/i_[oh:h]h)rum,(h.) (:) al(ih~)le(iv.hh/ih/ihhe//f!hhh)lú(fe~){ia},(efED.) (;) al(df)le(hv.iijh.1/ji/jhhe)(,)(f!hhhjvIH'GF'//hvGF'gvFE')lú(ef'g){ia}.(fe..) (::)",
-    "latin": "Confitebúntur caéli mirabília tua, Dómine : et veritátem tuam in ecclésia sanctórum, allelúja, allelúja.",
+    "latin": "Confitebúntur caeli mirabília tua, Dómine : et veritátem tuam in ecclésia sanctórum, allelúia, allelúia.",
     "translation": "The heavens shall confess your wonders, O Lord: and your truth in the church of the saints, alleluia, alleluia.",
     "source": "Graduale Romanum (GregoBase #1382)",
     "usages": [
@@ -6865,7 +7164,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Confitebuntur caeli draws a single verse from Psalm 89, lifting it out of a passage about God's covenant with David. The verses just before speak of God settling David's seed and throne forever, and two verses further on the psalm continues, \"Deus, qui glorificatur in consilio sanctorum,\" God glorified in the assembly of the saints. The chant takes the verse that falls between these two, letting the single mention of truth in the church of the saints carry the weight of a martyr's feast.",
+      "text": "Confitebuntur caeli takes a single verse from Psalm 89, which recalls God's covenant with David. The verses just before it promise that David's line and throne will last forever, and a verse soon after calls God \"glorified in the assembly of the saints.\" On a martyr's feast in Paschal Time, the saint being honored stands in that assembly.",
       "source": "Ps. 89:6 (Vulgate numbering Ps. 88:6) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
@@ -6898,7 +7197,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Dolorosa et lacrimabilis alludes to John 19:25 without quoting it directly: where that verse speaks of Mary standing by the cross in the third person, the Gradual turns toward her in the second person, addressing her directly as the one standing there. The day's Gospel, John 19:25-27, opens at that same moment, and the Gradual prepares it by first drawing the heart toward Mary herself. The verse, Virgo Dei Génitrix, quem totus non capit orbis, hoc crucis fert supplicium, auctor vitae factus homo, is not drawn from scripture but is a composed text, dwelling on the paradox of the Author of life made man and put to death.",
+      "text": "Dolorosa et lacrimabilis alludes to John 19:25 without quoting it directly: where that verse speaks of Mary standing by the cross in the third person, the Gradual turns toward her in the second person, addressing her directly as the one standing there. The day's Gospel, John 19:25-27, opens at that same moment, and the Gradual prepares it by first drawing the heart toward Mary herself.",
       "source": "Cf. John 19:25 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-09-15 (Missale Romanum formulary)"
     }
   },
@@ -7213,41 +7512,9 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-martyr-2",
         "part": "gradual",
-        "feastTitle": "St. Timothy, Bishop and Martyr",
-        "rank": "Duplex",
-        "dateMD": "1-24"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-2",
-        "part": "gradual",
-        "feastTitle": "St. Polycarp, Bishop and Martyr",
-        "rank": "Duplex",
-        "dateMD": "1-26"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-2",
-        "part": "gradual",
-        "feastTitle": "St. Eusebius, Bishop and Martyr",
-        "rank": "Semiduplex",
-        "dateMD": "12-16"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-2",
-        "part": "gradual",
-        "feastTitle": "St. Simeon, Bishop and Martyr",
+        "feastTitle": "St. Valentine, Priest and Martyr",
         "rank": "Simplex",
-        "dateMD": "2-18"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-2",
-        "part": "gradual",
-        "feastTitle": "St. Blaise, Bishop and Martyr",
-        "rank": "Duplex",
-        "dateMD": "2-3"
+        "dateMD": "2-14"
       },
       {
         "calendar": "1962",
@@ -7346,6 +7613,13 @@ window.CHANT_INDEX = {
     "source": "Graduale Romanum (GregoBase #159). In Eastertide a second Paschal Alleluia follows; only the first is shown.",
     "usages": [
       {
+        "calendar": "1962",
+        "feastKey": "easter-cantate",
+        "part": "alleluia",
+        "feastTitle": "5th Sunday after Easter (Cantate, 1962)",
+        "rank": "Sunday"
+      },
+      {
         "calendar": "modern",
         "feastKey": "easter-5",
         "part": "alleluia",
@@ -7354,8 +7628,8 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Psalm 118:16 repeats the Lord's right hand three times, but Dextera Dei fecit virtutem stops after its second phrase. The Alleluia for the fifth Sunday of Easter keeps strength and exaltation together in a brief acclamation.",
-      "source": "Ps. 118:16 (Vulgate numbering Ps. 117:16) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
+      "text": "Psalm 118:16 in the Vulgate repeats its opening clause at the end, so that the full verse runs: \"Dextera Domini fecit virtutem ; dextera Domini exaltavit me : dextera Domini fecit virtutem.\" The Alleluia verse keeps the first two clauses and drops the third, ending on the note of exaltation rather than returning to the declaration of strength.",
+      "source": "Ps. 118:16 (Vulgate numbering Ps. 117:16) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
   "gb160": {
@@ -7544,7 +7818,7 @@ window.CHANT_INDEX = {
     "usages": [
       {
         "calendar": "1962",
-        "feastKey": "common-virgin",
+        "feastKey": "common-virgin-not-martyr",
         "part": "gradual",
         "feastTitle": "St. Teresa of Ávila, Virgin",
         "rank": "Duplex",
@@ -7552,7 +7826,7 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "1962",
-        "feastKey": "common-virgin",
+        "feastKey": "common-virgin-not-martyr",
         "part": "gradual",
         "feastTitle": "St. Gertrude, Virgin",
         "rank": "Duplex",
@@ -7560,7 +7834,7 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "1962",
-        "feastKey": "common-virgin",
+        "feastKey": "common-virgin-not-martyr",
         "part": "gradual",
         "feastTitle": "St. Scholastica, Virgin",
         "rank": "Duplex",
@@ -7568,7 +7842,7 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "1962",
-        "feastKey": "common-virgin",
+        "feastKey": "common-virgin-not-martyr",
         "part": "gradual",
         "feastTitle": "St. Catherine of Siena, Virgin",
         "rank": "Duplex",
@@ -7576,7 +7850,7 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "1962",
-        "feastKey": "common-virgin",
+        "feastKey": "common-virgin-not-martyr",
         "part": "gradual",
         "feastTitle": "St. Mary Magdalene de Pazzi, Virgin",
         "rank": "Semiduplex",
@@ -7584,7 +7858,7 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "1962",
-        "feastKey": "common-virgin",
+        "feastKey": "common-virgin-not-martyr",
         "part": "gradual",
         "feastTitle": "St. Angela Merici, Virgin",
         "rank": "Duplex",
@@ -7592,7 +7866,7 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "1962",
-        "feastKey": "common-virgin",
+        "feastKey": "common-virgin-not-martyr",
         "part": "gradual",
         "feastTitle": "St. Juliana Falconieri, Virgin",
         "rank": "Duplex",
@@ -7600,7 +7874,7 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "1962",
-        "feastKey": "common-virgin",
+        "feastKey": "common-virgin-not-martyr",
         "part": "gradual",
         "feastTitle": "St. Martha, Virgin",
         "rank": "Duplex",
@@ -7608,7 +7882,7 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "1962",
-        "feastKey": "common-virgin",
+        "feastKey": "common-virgin-not-martyr",
         "part": "gradual",
         "feastTitle": "St. Clare, Virgin",
         "rank": "Duplex",
@@ -7616,7 +7890,7 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "1962",
-        "feastKey": "common-virgin",
+        "feastKey": "common-virgin-not-martyr",
         "part": "gradual",
         "feastTitle": "St. Rose of Lima, Virgin",
         "rank": "Duplex",
@@ -7673,14 +7947,6 @@ window.CHANT_INDEX = {
         "calendar": "modern",
         "feastKey": "common-virgin",
         "part": "gradual",
-        "feastTitle": "St. Scholastica, Virgin",
-        "rank": "Optional Memorial",
-        "dateMD": "2-10"
-      },
-      {
-        "calendar": "modern",
-        "feastKey": "common-virgin",
-        "part": "gradual",
         "feastTitle": "St. Catherine of Siena, Virgin and Doctor of the Church",
         "rank": "Optional Memorial",
         "dateMD": "4-29"
@@ -7721,13 +7987,167 @@ window.CHANT_INDEX = {
         "calendar": "modern",
         "feastKey": "common-virgin-not-martyr",
         "part": "gradual",
-        "feastTitle": "Common of a Virgin (Dilexisti)",
-        "rank": ""
+        "feastTitle": "St. Scholastica, Virgin",
+        "rank": "Optional Memorial",
+        "dateMD": "2-10"
       }
     ],
     "commentary": {
       "text": "Specie tua draws its respond and versicle from a single verse of Psalm 45, splitting verse 5 across the two parts: the respond takes the first half, the versicle the second. The Gospel appointed for this Common is the parable of the ten virgins from Matthew 25, in which the virgins go out to meet the bridegroom. The gradual's address to one who will \"proceed prosperously, and reign\" points directly at today's saint, who like the wise virgins entered the wedding feast.",
       "source": "Ps. 45:5 (Vulgate numbering Ps. 44:5) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C6 (Missale Romanum formulary)"
+    }
+  },
+  "gb176": {
+    "id": "gb176",
+    "gregobaseId": "176",
+    "title": "Desiderium animae ejus",
+    "part": "tract",
+    "mode": "Tract · The Chair of St. Peter, Apostle · Mode VIII",
+    "gabc": "(c4) DE(f)si(f)dé(fg!hvhg)ri(hggf)um(fg!hvhghvGFgf..) *(;) á(gjjk)ni(h)mae(hg/hf/h!jhj) e(jvIH'iw!jvI'HG'h)jus(hg..) (;) tri(ghg)bu(fg)í(jj)sti(hji') e(j)i :(jjjkhhg/hg/jjh/jggf.0) (:) et(f) vo(f)lun(f)tá(hj)te(igh) la(gf/gh)bi(g)ó(g)rum(gh/jij) (`) e(j.h!iwj)jus(jjjvIHivHGhg..) (;) non(h_g/h!iwj) frau(g_[oh:h]f~)dá(g)sti(h) (`) e(j./kjjg//j./kjj'jj/kjjh)(,)(ji/jjvI'G//hjh'jvHF.1)(,)(gh!jvvI'G//hjHF'g)um.(g/hhg.) (::) ℣. Quó(g)ni(g)am(g_[oh:h]d) prae(g)ve(hih)ní(jjji)sti(g) e(h_g/h!iw!jvIHijh)um(hg..) (:) in(g) be(ghg)ne(fg)di(jj)cti(hji')ó(j)ne(jkjj'j/kjjh) (,) (ji/jjvI'G//hjh'jvHF.g.h!iwjjv) (;) dul(jk~)cé(jv.ikjjv'1jvIG'h//jjhjvHG)di(fg)nis.(g/hhg.) (::) ℣. Po(g)su(g)í(gh'j)sti(jjjvIH') su(jhhg)per(g_[uh:l]h) ca(h/jjh)put(gf) e(ghg~)jus(h_g) (,) (ixi_[oh:h]hivGF.g/hg/hg/hg/jjh/jggf.0) (:) co(gh/jij)ró(j.h!iwj)nam(jjjvIHivHGhg..) (;) de(g) lá(h_g/h!iwj)pi(ghG'F)de(f.) (,) * pre(f!h'j)ti(j)ó(i_0[uh:l]/jhhg/hggfg.)(,)(jjjkvJ'IH'hg)so.(ghGF.) (,) (h!iwjijjh/ihhg.) (::)",
+    "latin": "Desidérium ánimae ejus tribuísti ei : et voluntáte labiórum ejus non fraudásti eum. ℣. Quóniam praevenísti eum in benedictióne dulcédinis. ℣. Posuísti super caput ejus corónam de lápide pretióso.",
+    "translation": "You have given him his soul's desire: and have not withheld from him the will of his lips. ℣. For you have gone before him with the blessing of sweetness. ℣. You have set upon his head a crown of precious stone.",
+    "source": "Graduale Romanum (GregoBase #176); from the Common of Apostles in Graduale Romanum 1974, pp. 432-433, for Lent.",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "common-apostles",
+        "part": "tract",
+        "feastTitle": "St. Luke, Evangelist",
+        "rank": "Duplex II classis",
+        "dateMD": "10-18"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-apostles",
+        "part": "tract",
+        "feastTitle": "Sts. Simon and Jude, Apostles",
+        "rank": "Duplex II classis",
+        "dateMD": "10-28"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-apostles",
+        "part": "tract",
+        "feastTitle": "St. Matthias, Apostle",
+        "rank": "Duplex II classis",
+        "dateMD": "2-24"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-apostles",
+        "part": "tract",
+        "feastTitle": "St. Barnabas, Apostle",
+        "rank": "Duplex majus",
+        "dateMD": "6-11"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-apostles",
+        "part": "tract",
+        "feastTitle": "St. James, Apostle",
+        "rank": "Duplex II classis",
+        "dateMD": "7-25"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-apostles",
+        "part": "tract",
+        "feastTitle": "St. Bartholomew, Apostle",
+        "rank": "Duplex II classis",
+        "dateMD": "8-24"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-martyr-2",
+        "part": "tract",
+        "feastTitle": "St. Valentine, Priest and Martyr",
+        "rank": "Simplex",
+        "dateMD": "2-14"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-martyr-2",
+        "part": "tract",
+        "feastTitle": "St. Stanislaus, Bishop and Martyr",
+        "rank": "Duplex",
+        "dateMD": "5-7"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-martyr-bishop-2",
+        "part": "tract",
+        "feastTitle": "St. Timothy, Bishop and Martyr",
+        "rank": "Duplex",
+        "dateMD": "1-24"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-martyr-bishop-2",
+        "part": "tract",
+        "feastTitle": "St. Simeon, Bishop and Martyr",
+        "rank": "Simplex",
+        "dateMD": "2-18"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "ignatius-antioch",
+        "part": "tract",
+        "feastTitle": "St. Ignatius, Bishop and Martyr",
+        "rank": "Duplex",
+        "dateMD": "2-1"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "chair-peter",
+        "part": "tract",
+        "feastTitle": "The Chair of St. Peter, Apostle",
+        "rank": "Feast",
+        "dateMD": "2-22"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-apostles",
+        "part": "tract",
+        "feastTitle": "Sts. Simon and Jude, Apostles",
+        "rank": "Feast",
+        "dateMD": "10-28"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-apostles",
+        "part": "tract",
+        "feastTitle": "St. Matthias, Apostle",
+        "rank": "Feast",
+        "dateMD": "5-14"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-apostles",
+        "part": "tract",
+        "feastTitle": "St. Barnabas, Apostle",
+        "rank": "Memorial",
+        "dateMD": "6-11"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-apostles",
+        "part": "tract",
+        "feastTitle": "St. James, Apostle",
+        "rank": "Feast",
+        "dateMD": "7-25"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-apostles",
+        "part": "tract",
+        "feastTitle": "St. Bartholomew, Apostle",
+        "rank": "Feast",
+        "dateMD": "8-24"
+      }
+    ],
+    "commentary": {
+      "text": "Desiderium animae ejus replaces the Alleluia when the feast falls after Septuagesima. It sings verses 3 and 4 of Psalm 21, a psalm about a king. The Vulgate psalm speaks of the desire of his heart, \"desiderium cordis ejus,\" while the chant speaks of the desire of his soul. The crown in its last verse suits a martyr.",
+      "source": "Ps. 21:3-4 (Vulgate numbering Ps. 20:3-4) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
   "gb1767": {
@@ -7799,6 +8219,31 @@ window.CHANT_INDEX = {
     "commentary": {
       "text": "Diffusa est gratia begins in the middle of Psalm 45:3, dropping the verse's opening phrase, \"Thou art beautiful above the sons of men.\" The verse closes with \"benedixit te Deus in æternum,\" and the Offertory extends it with \"et in saéculum saéculi,\" and for ages of ages. A version of that phrase, \"per omnia sæcula sæculorum,\" ends many of the prayers spoken throughout every Mass.",
       "source": "Ps. 45:3 (Vulgate numbering Ps. 44:3) (Douay-Rheims; Latin from the Clementine Vulgate)"
+    }
+  },
+  "gb178": {
+    "id": "gb178",
+    "gregobaseId": "178",
+    "title": "Mihi autem absit",
+    "part": "introit",
+    "mode": "Introit · St. Ignatius, Bishop and Martyr · Mode II",
+    "gabc": "(f3) MI(e)hi(f) au(f)tem(hh) *(,) ab(ihi)sit(ihi_[oh:h]f) glo(hj)ri(ih)á(hg)ri,(e_[uh:l]f) (;) ni(fi)si(i) in(i) cru(kxi!jwkj)ce(ji__) (,) Dó(ij)mi(ih)ni(hv.gih) no(fge)stri(f.) (,) Je(f)su(hhi) Chri(fgF'E)sti,(e.) (:) per(h) quem(hhh) mi(f)hi(fi) mun(i)dus(h) cru(h)ci(hi)fí(i)xus(h) est,(hji.) (;) et(hihh) e(ef!hhi)go(h) mun(hjI~'H~)do.(hhh/f_[oh:h]g_[oh:h]f._[oh:h]) (::)",
+    "latin": "Mihi autem absit gloriári, nisi in cruce Dómini nostri Jesu Christi : per quem mihi mundus crucifíxus est, et ego mundo.",
+    "translation": "But God forbid that I should glory, save in the cross of our Lord Jesus Christ: by whom the world is crucified to me, and I to the world.",
+    "source": "Graduale Romanum (GregoBase #178, Solesmes 1961, p. 426); per Divinum Officium, Sancti/02-01.txt [Introitus].",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "ignatius-antioch",
+        "part": "introit",
+        "feastTitle": "St. Ignatius, Bishop and Martyr",
+        "rank": "Duplex",
+        "dateMD": "2-1"
+      }
+    ],
+    "commentary": {
+      "text": "Mihi autem absit takes a single verse of Galatians, 6:14, and sings it whole, with nothing added or left out. St. Paul says there that the cross is his only boast. The Church gives the words to Ignatius, the bishop of Antioch who was condemned to the wild beasts and taken to Rome to die.",
+      "source": "Gal. 6:14 (Douay-Rheims; Latin from the Clementine Vulgate); St. Jerome, De viris illustribus, ch. 16"
     }
   },
   "gb18120": {
@@ -7890,6 +8335,31 @@ window.CHANT_INDEX = {
       "source": "Ps. 79:2, 11 (Vulgate numbering Ps. 78:2, 11) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry); Divinum Officium, Sancti-07-30 (Missale Romanum formulary)"
     }
   },
+  "gb18803": {
+    "id": "gb18803",
+    "gregobaseId": "18803",
+    "title": "Nos autem gloriari",
+    "part": "introit",
+    "mode": "Introit · St. Ignatius of Antioch, Bishop and Martyr · Mode IV",
+    "gabc": "(c4) NOS(dfe) au(ef!gvFDfe)tem(fff) *(,) glo(fd)ri(f)á(ef'g)ri(g_[oh:h]d) o(fh)pór(gv.fhg)tet,(eef.) (;) in(d) cru(g)ce(g) Dó(ixhg/hi)mi(h)ni(h) no(jj)stri(hhg) (,) Je(hhg)su(f) Chri(ixef!hig)sti :(g.) (:) in(ge~) quo(g) est(h) sa(ixhi)lus,(h.) (,) vi(jj)ta,(hhg) (,) et(gh~) re(hhg)sur(f)ré(ef'g)cti(g)o(ixgih) no(g_[oh:h]f/gfg)stra :(d.) (:) per(d!fff) quem(f) sal(fd~)vá(fh)ti,(g.) (,) et(h) li(f)be(gf)rá(ef'g)ti(ixgiH'G) su(g_[oh:h]fhvGFgvFE)mus.(e.) (::)",
+    "latin": "Nos autem gloriári opórtet in cruce Dómini nostri Jesu Christi : in quo est salus, vita, et resurréctio nostra : per quem salváti, et liberáti sumus.",
+    "translation": "But it behooves us to glory in the Cross of our Lord Jesus Christ: in whom is our salvation, life, and resurrection: through whom we are saved and set free.",
+    "source": "Graduale Romanum (GregoBase #18803); assigned in Graduale Romanum 1974, pp. 616-617, sung at p. 162, with the psalm verse at p. 617.",
+    "usages": [
+      {
+        "calendar": "modern",
+        "feastKey": "ignatius-antioch",
+        "part": "introit",
+        "feastTitle": "St. Ignatius of Antioch, Bishop and Martyr",
+        "rank": "Memorial",
+        "dateMD": "10-17"
+      }
+    ],
+    "commentary": {
+      "text": "Nos autem gloriari opens the Evening Mass of the Lord's Supper on Holy Thursday, and the Exaltation of the Holy Cross sings it again. The Graduale of 1974 gives it to St. Ignatius, who was martyred in Rome, and replaces its verse from Psalm 67 with the first verse of Psalm 132. The antiphon adapts Galatians 6:14, where St. Paul will glory in nothing except the cross of Christ.",
+      "source": "Graduale Romanum (1974), pp. 162, 616-617; Gal. 6:14 (Douay-Rheims; Latin from the Clementine Vulgate)"
+    }
+  },
   "gb195": {
     "id": "gb195",
     "gregobaseId": "195",
@@ -7947,6 +8417,26 @@ window.CHANT_INDEX = {
       "text": "Isaiah 66 addresses Jerusalem, and the Vulgate uses the feminine pronoun: \"declinabo super eam,\" upon her. This alleluia verse quietly shifts to \"super eum,\" upon him, redirecting the image of a river of peace toward Boniface himself. The compiler also stops midway through the verse, before the Vulgate's \"gloriam gentium\" and before the closing image of being carried at the breast and caressed upon the knee, leaving only the single flowing image of peace and glory.",
       "source": "Is. 66:12 (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
+  },
+  "gb20": {
+    "id": "gb20",
+    "gregobaseId": "20",
+    "title": "In excelso throno",
+    "part": "introit",
+    "mode": "Introit · Mode VIII",
+    "gabc": "(c4) IN(g) ex(gh)cél(h)so(f) thro(hfh)no(h.) *(,) vi(jj)di(g) se(gh/i.h!iwj)dé(hjg)re(g.f!gwh_g) vi(ghg___)rum,(g.) (:) quem(fg) ad(gh)ó(h!jjg//h!jjh)rat(ghg.) (,) mul(f)ti(gh)tú(jjk)do(j) An(j)ge(j_i)ló(jkjijh)rum,(h.) (;) psal(g)lén(gh!jjjvH'~G~)tes(h_g) in(hfg) u(ixhg/hig)num :(fgFD.1) (:) ec(df!gh)ce(g.) (,) cu(gh~)jus(hgh) im(fg)pé(gjj)ri(h.g!hwi_[oh:h]h)i(h_f) no(g)men(hj) est(ii/j_g.) (,) in(jj) ae(hfh_g)tér(ghg___)num.(g.) (::)",
+    "latin": "In excélso throno vidi sedére virum, quem adórat multitúdo Angelórum, psalléntes in unum : ecce, cujus impérii nomen est in aetérnum.",
+    "translation": "On a high throne I saw a man sitting, whom a multitude of angels adores, singing psalms together: behold him, the name of whose empire is for ever.",
+    "source": "Graduale Romanum (GregoBase #20)",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "epiph-1",
+        "part": "introit",
+        "feastTitle": "Epiph 1",
+        "rank": ""
+      }
+    ]
   },
   "gb200": {
     "id": "gb200",
@@ -8105,25 +8595,89 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-virgin-martyr",
         "part": "alleluia",
-        "feastTitle": "St. Cecilia, Virgin and Martyr",
-        "rank": "Duplex",
-        "dateMD": "11-22"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin-martyr",
-        "part": "alleluia",
         "feastTitle": "St. Catherine of Alexandria, Virgin and Martyr",
         "rank": "Duplex",
         "dateMD": "11-25"
       },
       {
         "calendar": "1962",
-        "feastKey": "common-virgin-martyr",
+        "feastKey": "common-virgin-not-martyr",
         "part": "alleluia",
-        "feastTitle": "St. Agatha, Virgin and Martyr",
+        "feastTitle": "St. Teresa of Ávila, Virgin",
         "rank": "Duplex",
-        "dateMD": "2-5"
+        "dateMD": "10-15"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "alleluia",
+        "feastTitle": "St. Gertrude, Virgin",
+        "rank": "Duplex",
+        "dateMD": "11-16"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "alleluia",
+        "feastTitle": "St. Scholastica, Virgin",
+        "rank": "Duplex",
+        "dateMD": "2-10"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "alleluia",
+        "feastTitle": "St. Catherine of Siena, Virgin",
+        "rank": "Duplex",
+        "dateMD": "4-30"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "alleluia",
+        "feastTitle": "St. Mary Magdalene de Pazzi, Virgin",
+        "rank": "Semiduplex",
+        "dateMD": "5-29"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "alleluia",
+        "feastTitle": "St. Angela Merici, Virgin",
+        "rank": "Duplex",
+        "dateMD": "6-1"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "alleluia",
+        "feastTitle": "St. Juliana Falconieri, Virgin",
+        "rank": "Duplex",
+        "dateMD": "6-19"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "alleluia",
+        "feastTitle": "St. Martha, Virgin",
+        "rank": "Duplex",
+        "dateMD": "7-29"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "alleluia",
+        "feastTitle": "St. Clare, Virgin",
+        "rank": "Duplex",
+        "dateMD": "8-12"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "alleluia",
+        "feastTitle": "St. Rose of Lima, Virgin",
+        "rank": "Duplex",
+        "dateMD": "8-30"
       },
       {
         "calendar": "modern",
@@ -8143,18 +8697,11 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "modern",
-        "feastKey": "common-virgin-martyr",
-        "part": "alleluia",
-        "feastTitle": "St. Agatha, Virgin and Martyr",
-        "rank": "Memorial",
-        "dateMD": "2-5"
-      },
-      {
-        "calendar": "modern",
         "feastKey": "common-virgin-not-martyr",
         "part": "alleluia",
-        "feastTitle": "Common of a Virgin (Dilexisti)",
-        "rank": ""
+        "feastTitle": "St. Scholastica, Virgin",
+        "rank": "Optional Memorial",
+        "dateMD": "2-10"
       }
     ],
     "commentary": {
@@ -8428,81 +8975,25 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-martyr-bishop",
         "part": "introit",
-        "feastTitle": "St. Marcellus, Pope and Martyr",
-        "rank": "Semiduplex",
-        "dateMD": "1-16"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "introit",
-        "feastTitle": "St. Callistus I, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "10-14"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "introit",
-        "feastTitle": "St. Evaristus, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "10-26"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "introit",
-        "feastTitle": "St. Martin I, Pope and Martyr",
-        "rank": "Semiduplex",
-        "dateMD": "11-12"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "introit",
-        "feastTitle": "St. Clement I, Pope and Martyr",
+        "feastTitle": "St. Polycarp, Bishop and Martyr",
         "rank": "Duplex",
-        "dateMD": "11-23"
+        "dateMD": "1-26"
       },
       {
         "calendar": "1962",
         "feastKey": "common-martyr-bishop",
         "part": "introit",
-        "feastTitle": "St. Anicetus, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "4-17"
+        "feastTitle": "St. Eusebius, Bishop and Martyr",
+        "rank": "Semiduplex",
+        "dateMD": "12-16"
       },
       {
         "calendar": "1962",
         "feastKey": "common-martyr-bishop",
         "part": "introit",
-        "feastTitle": "St. Felix I, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "5-30"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "introit",
-        "feastTitle": "St. Silverius, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "6-20"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "introit",
-        "feastTitle": "St. Pius I, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "7-11"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "introit",
-        "feastTitle": "St. Zephyrinus, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "8-26"
+        "feastTitle": "St. Blaise, Bishop and Martyr",
+        "rank": "Duplex",
+        "dateMD": "2-3"
       }
     ],
     "commentary": {
@@ -8525,6 +9016,38 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-pope",
         "part": "alleluia",
+        "feastTitle": "St. Marcellus, Pope and Martyr",
+        "rank": "Semiduplex",
+        "dateMD": "1-16"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "alleluia",
+        "feastTitle": "St. Callistus I, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "10-14"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "alleluia",
+        "feastTitle": "St. Evaristus, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "10-26"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "alleluia",
+        "feastTitle": "St. Martin I, Pope and Martyr",
+        "rank": "Semiduplex",
+        "dateMD": "11-12"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "alleluia",
         "feastTitle": "St. Damasus I, Pope and Confessor",
         "rank": "Duplex",
         "dateMD": "12-11"
@@ -8533,9 +9056,49 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-pope",
         "part": "alleluia",
-        "feastTitle": "St. Anacletus, Pope and Martyr",
-        "rank": "Semiduplex",
-        "dateMD": "7-13"
+        "feastTitle": "St. Gregory the Great, Pope, Confessor and Doctor of the Church",
+        "rank": "Duplex",
+        "dateMD": "3-12"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "alleluia",
+        "feastTitle": "St. Anicetus, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "4-17"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "alleluia",
+        "feastTitle": "St. Felix I, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "5-30"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "alleluia",
+        "feastTitle": "St. Silverius, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "6-20"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "alleluia",
+        "feastTitle": "St. Pius I, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "7-11"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "alleluia",
+        "feastTitle": "St. Zephyrinus, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "8-26"
       },
       {
         "calendar": "1962",
@@ -8633,7 +9196,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Signum magnum is a 20th-century composition: after Pope Pius XII infallibly defined the dogma of the Assumption in 1950, a new set of Mass propers was written for the feast, replacing the older Introit \"Gaudeamus omnes\" (still used in this app as the alternate Option 2) with this newly composed \"Signum magnum,\" drawn from the Woman-clothed-with-the-sun of Revelation 12.",
+      "text": "Signum magnum is a 20th-century composition. After Pope Pius XII infallibly defined the dogma of the Assumption in 1950, a new set of Mass propers was written for the feast. The older Introit, \"Gaudeamus omnes,\" gave way to this one, whose words come from the vision in Revelation 12 of the woman clothed with the sun.",
       "source": "liberreader.wordpress.com, \"Polyphonic Introit: Signum magnum.\""
     }
   },
@@ -8718,14 +9281,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Cyril of Alexandria, Bishop, Confessor and Doctor of the Church",
         "rank": "Duplex",
         "dateMD": "2-9"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor-doctor",
-        "part": "introit",
-        "feastTitle": "St. Gregory the Great, Pope, Confessor and Doctor of the Church",
-        "rank": "Duplex",
-        "dateMD": "3-12"
       },
       {
         "calendar": "1962",
@@ -8933,6 +9488,47 @@ window.CHANT_INDEX = {
       "source": "Wikipedia, \"Gregorian chant.\""
     }
   },
+  "gb235": {
+    "id": "gb235",
+    "gregobaseId": "235",
+    "title": "Ecce sacerdos magnus",
+    "part": "gradual",
+    "mode": "Gradual · St. Ignatius of Antioch, Bishop and Martyr · Mode V",
+    "gabc": "(c4) EC(ffg)ce(f.) *() sa(f)cér(f)dos(gh~) ma(h_fgvFED.g_[oh:h]e/fg)gnus,(f.) (;) qui(f) in(f) di(f)é(hf/gh!jj/kjk)bus(jij) su(ixh_g/h!jjvHF.1ivHGhf)is(f.) (:) plá(ixf/hhi)cu(gjj)it(j.h!iw!jvIG'hw!ivHG) De(fv.ff)o.(f_c) (,) (fg!hvGF.e!g'h//fhg/hggf.0) (z0::c3) ℣. Non(d) est(d) in(fe~)vén(eh)tus(h.) (,) sí(h)mi(h)lis(h) il(h)li,(ihhe./h_[oh:h]i_[oh:h]h_[oh:h]/ihhe.) (,) (hi!kv//lvKI'jvHF.1) (,) (h_g/ijh'___jvIH'jvIH'//hvGF.) (:) qui(hh) con(h)ser(h)vá(ih/ij_hih/ij_ij//hi/jij)ret(jh/jkihh/fgf.) *(;) le(f)gem(d) Ex(ef)cél(fhG'Fhhh)si.(hhf.) (,) (gxg_[oh:h]fgvED.fgED.fehv.hhhff//dfe/fee[ll:1]d.0) (::)",
+    "latin": "Ecce sacérdos magnus, qui in diébus suis plácuit Deo. ℣. Non est invéntus símilis illi, qui conserváret legem Excélsi.",
+    "translation": "Behold a great priest, who in his days pleased God. ℣. There was not found any like to him, who kept the law of the Most High.",
+    "source": "Graduale Romanum (GregoBase #235); assigned in Graduale Romanum 1974, pp. 616-617, sung at p. 486.",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "ignatius-antioch",
+        "part": "gradual",
+        "feastTitle": "St. Ignatius, Bishop and Martyr",
+        "rank": "Duplex",
+        "dateMD": "2-1"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "martin-of-tours",
+        "part": "gradual",
+        "feastTitle": "St. Martin of Tours, Bishop and Confessor",
+        "rank": "Duplex",
+        "dateMD": "11-11"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "ignatius-antioch",
+        "part": "gradual",
+        "feastTitle": "St. Ignatius of Antioch, Bishop and Martyr",
+        "rank": "Memorial",
+        "dateMD": "10-17"
+      }
+    ],
+    "commentary": {
+      "text": "Ecce sacerdos magnus is built from the praise of the fathers in Ecclesiasticus 44, but the words belong there to other men. Verse 16 says that Henoch pleased God, and verse 20 says that no one was found like Abraham, who kept the law of the Most High. The chant drops both names and puts \"a great priest\" in their place, so that the praise can be sung of a bishop.",
+      "source": "Ecclus. 44:16, 20 (Douay-Rheims; Latin from the Clementine Vulgate)"
+    }
+  },
   "gb236": {
     "id": "gb236",
     "gregobaseId": "236",
@@ -8953,7 +9549,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "This is one of the few Sundays whose Introit steps outside the Psalter altogether, quoting instead the close of the hymn in Philippians 2: \"at the name of Jesus every knee should bend.\" Many New Testament scholars think Paul is himself quoting here, incorporating an early Christian hymn that was already in liturgical use in the young Church before it was written into his letter.",
+      "text": "This is one of the few Sundays whose Introit steps outside the Psalter altogether, quoting instead the close of the hymn in Philippians 2: \"at the name of Jesus every knee should bend.\" Many New Testament scholars think Paul is himself quoting here, incorporating an early Christian hymn that was already in liturgical use in the young Church.",
       "source": "Blue Letter Bible, \"The Hymn of Christ (Philippians 2:5-11)\"; USCCB, Philippians, chapter 2."
     }
   },
@@ -9042,39 +9638,6 @@ window.CHANT_INDEX = {
     "commentary": {
       "text": "Lux aeterna is the Communion antiphon for the Mass for the Dead. The text it sets is part of a longer Latin passage; the antiphon stops before the closing petition, which runs \"Requiem aeternam dona eis, Domine; et lux perpetua luceat eis,\" a prayer that God grant them eternal rest and that everlasting light shine upon them once more. The antiphon draws on the opening of that text, resting on the image of light and the mercy of God.",
       "source": "Wikipedia, \"Lux Aeterna\" (rev. 1336040155); Wikipedia, \"Lux Aeterna (Ligeti)\" (rev. 1338432940)"
-    }
-  },
-  "gb2419": {
-    "id": "gb2419",
-    "gregobaseId": "2419",
-    "title": "Dispersit, dedit pauperibus",
-    "part": "introit",
-    "mode": "Introit · St. Lawrence, Deacon and Martyr · Mode VIII",
-    "gabc": "(c3) DIs(e)pér(eh)sit,(fe) *(,) de(f)dit(e') pau(d)pé(ef)ri(f)bus :(e.) (;) ju(gh)stí(i)ti(h)a(g_[uh:l]h) e(i_[uh:l]j)jus(i.) (,) ma(hih)net(hgh) in(f) saé(fh)cu(h)lum(g) saé(e)cu(e)li.(e.) (::)",
-    "latin": "Dispérsit, dedit paupéribus : justítia ejus manet in saéculum saéculi.",
-    "translation": "He has distributed, he has given to the poor: his justice remains for ever and ever.",
-    "source": "Graduale Romanum (GregoBase #2419)",
-    "usages": [
-      {
-        "calendar": "1962",
-        "feastKey": "lawrence",
-        "part": "introit",
-        "feastTitle": "St. Lawrence, Deacon and Martyr",
-        "rank": "Duplex II classis",
-        "dateMD": "8-10"
-      },
-      {
-        "calendar": "modern",
-        "feastKey": "lawrence",
-        "part": "introit",
-        "feastTitle": "St. Lawrence, Deacon and Martyr",
-        "rank": "Feast",
-        "dateMD": "8-10"
-      }
-    ],
-    "commentary": {
-      "text": "Psalm 112:9 reads in full: he hath distributed, he hath given to the poor, his justice remaineth for ever and ever, his horn shall be exalted in glory. This Introit draws on only the first part of that verse, leaving aside the closing image of the horn raised in glory.",
-      "source": "Ps. 112:9 (Vulgate numbering Ps. 111:9) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
   "gb242": {
@@ -9168,12 +9731,11 @@ window.CHANT_INDEX = {
     "source": "Graduale Romanum (GregoBase #251)",
     "usages": [
       {
-        "calendar": "1962",
+        "calendar": "modern",
         "feastKey": "common-martyr-3",
         "part": "introit",
-        "feastTitle": "St. Valentine, Priest and Martyr",
-        "rank": "Simplex",
-        "dateMD": "2-14"
+        "feastTitle": "Common of a Martyr (Laetabitur)",
+        "rank": ""
       }
     ],
     "commentary": {
@@ -9203,6 +9765,55 @@ window.CHANT_INDEX = {
     "commentary": {
       "text": "Ultimo festivitatis die hears Christ promise living water to the thirsty and identifies that water with the Spirit believers will receive. At Pentecost's Vigil Mass, the Communion holds thirst, faith, and the Spirit's coming within the last day of the feast.",
       "source": "John 7:37-39 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
+    }
+  },
+  "gb256": {
+    "id": "gb256",
+    "gregobaseId": "256",
+    "title": "Veni sponsa Christi",
+    "part": "tract",
+    "mode": "Tract · Common of a Virgin Martyr · Mode VIII",
+    "gabc": "(c4) VE(g)ni(gv.fff_d/e_[oh:h]c//cd!fvv//g./hjhhg.) (;) * spon(gh~)sa(f) Chri(ixg!hwii'1iivHG'h)sti,(hg..) (;) ác(gjjk)ci(h)pe(hg/hf//h!jhj) co(jvIH'iw!jvI'HG)ró(ghg___)nam,(g.) (;) quam(ghg) ti(fg)bi(gi) Dó(h!jij)mi(hj)nus(jjj'/kh/!hg/hg/jjh/jggf.0) (;) prae(f)pa(f)rá(hj)vit(igh) in(gfg) ae(gh/jij)tér(j.h!iwj)num :(jjjvIHivHGhg..) *(:) pro(g) cu(h_g/h!iwj)jus(g_[oh:h]f) a(g)mó(hjh)re(j.) (,) sán(ij)gui(h)nem(hji') tu(j)um(jkjj'j/kjjh) (,) (ji/jjvI'G//hjh'jvHF.g.h!iwjjv) (;) fu(jk)dí(jv.ikjjv'1jvIG'h//jjhjvHF'g)sti.(g/hhg.) (::) ℣. Di(g_[oh:h]d)le(g)xí(hjh)sti(j) ju(j)stí(jk)ti(j_g)am,(h_g/h!iw!jvIHijhhg.) (;) et(g_[uh:l]h) o(d)dí(ff//fffd//f_!h_f_g_)sti(fg!hvhg.) (;) in(hg)i(h)qui(gf)tá(g)tem :(g_0[uh:l]/hfg.) (,) (ixi_[oh:h]hivGF.g/hg/hg/hg/jjh/jggf.0) (:) pro(gh)ptér(fg)e(g)a(ghhg/hhg//hjjhj.) (,) un(gh)xit(gf) te(f) De(hj)us,(j.) (,) De(jk)us(kij) tu(hjI'G)us,(gv.fh/ji/jkhhg/hg/jjh/jggf.0) (;) ó(gh)le(fg)o(ghg) lae(hji')tí(j)ti(h!iwj)ae(ijhhg.) (;) prae(hggf) con(f)sór(f!h'j)ti(j)bus(j) tu(j)is.(jijHG.ixjjvH'GhiGF.) (,) (iyh./jh/ig/hhg.) (::) ℣. Spé(jj)ci(j)e(j) tu(kjjg)(,)(jv.kli/jki'/jhhg.ixhiGF.iyh!iwjjk)a,(j.) (;) et(j) pul(ij'k)chri(kj)tú(jl)di(kj)ne(jij) tu(h_g)a(gfg.) (,) (jv.hkJI.hjIH.giH'G//hg/hg/hg/jjh/jggf.0) (:) in(g)tén(hfg)de,(gh/ji) pró(j)spe(h!iwj)re(jjjvH'G) (,) pro(g)cé(h_g/h!iwj)de,(g_[uh:l]h) * et(f!h'j) re(j)gna.(jijHGg'g/hggfg.) (,) (jjjkvJ'IH'/!hg/hjI'HG'ghf.1) (,) (h!iw!jvIH'ihhg.) (::)",
+    "latin": "Veni sponsa Christi, áccipe corónam, quam tibi Dóminus praeparávit in aetérnum : pro cujus amóre sánguinem tuum fudísti. ℣. Dilexísti justítiam, et odísti iniquitátem : proptérea unxit te Deus, Deus tuus, óleo laetítiae prae consórtibus tuis. ℣. Spécie tua, et pulchritúdine tua inténde, próspere procéde, et regna.",
+    "translation": "Come, bride of Christ, receive the crown which the Lord has prepared for you for ever: for whose love you shed your blood. ℣. You have loved justice, and hated iniquity: therefore God, your God, has anointed you with the oil of gladness above your fellows. ℣. With your comeliness and your beauty, set out, proceed prosperously, and reign.",
+    "source": "Graduale Romanum (GregoBase #256, Solesmes 1961, p. [52]); per Divinum Officium, Commune/C6.txt [Tractus]; modern calendar: Graduale Romanum 1974, p. 503.",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-martyr",
+        "part": "tract",
+        "feastTitle": "St. Martina, Virgin and Martyr",
+        "rank": "Semiduplex",
+        "dateMD": "1-30"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-martyr",
+        "part": "tract",
+        "feastTitle": "St. Catherine of Alexandria, Virgin and Martyr",
+        "rank": "Duplex",
+        "dateMD": "11-25"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-virgin-martyr",
+        "part": "tract",
+        "feastTitle": "St. Agnes, Virgin and Martyr",
+        "rank": "Memorial",
+        "dateMD": "1-21"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-virgin-martyr",
+        "part": "tract",
+        "feastTitle": "St. Catherine of Alexandria, Virgin and Martyr",
+        "rank": "Optional Memorial",
+        "dateMD": "11-25"
+      }
+    ],
+    "commentary": {
+      "text": "Veni sponsa Christi opens with a line that is not from the Bible. It calls a virgin martyr to her crown and names the blood she shed. The two verses after it come from Psalm 45, verse 8 first and then verse 5.",
+      "source": "Ps. 45:5, 8 (Vulgate numbering Ps. 44:5, 8) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
   "gb260": {
@@ -9240,6 +9851,14 @@ window.CHANT_INDEX = {
     "translation": "Let the sighing of the prisoners come before you, O Lord: render to our neighbors sevenfold into their bosom: avenge the blood of your saints, which has been shed.",
     "source": "Graduale Romanum (GregoBase #261)",
     "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "common-several-martyrs-2",
+        "part": "introit",
+        "feastTitle": "Sts. Vincent and Anastasius, Martyrs",
+        "rank": "Semiduplex",
+        "dateMD": "1-22"
+      },
       {
         "calendar": "1962",
         "feastKey": "fabian-sebastian",
@@ -9485,13 +10104,6 @@ window.CHANT_INDEX = {
     "source": "Graduale Romanum (GregoBase #282)",
     "usages": [
       {
-        "calendar": "1962",
-        "feastKey": "pent-18",
-        "part": "communion",
-        "feastTitle": "18th Sunday after Pentecost",
-        "rank": "Sunday"
-      },
-      {
         "calendar": "modern",
         "feastKey": "ot-5-b",
         "part": "gradual",
@@ -9668,53 +10280,6 @@ window.CHANT_INDEX = {
       "source": "Ps. 91:4-5 (Vulgate numbering Ps. 90:4-5) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Quad1-0.txt [Officium heading]; Divinum Officium, Quad1-0 (Missale Romanum formulary)"
     }
   },
-  "gb2945": {
-    "id": "gb2945",
-    "gregobaseId": "2945",
-    "title": "Nos autem gloriari",
-    "part": "introit",
-    "mode": "Introit · Holy Thursday (Mass of the Lord's Supper) · Mode VII",
-    "gabc": "(c3) NOS(ig/ij) au(i_[uh:l]j)tem(i'_[oh:h]) *(,) glo(i)ri(g')á(h)ri(f') o(g)pór(ff)tet(e.) (;) in(e) Cru(h')ce(h) Dó(h')mi(h)ni(f') no(h)stri(gv_[oh:h]FE) Je(fg)su(f) Chri(e.)sti.(e.) (::)",
-    "latin": "Nos autem gloriári opórtet in Cruce Dómini nostri Jesu Christi.",
-    "translation": "But it behooves us to glory in the Cross of our Lord Jesus Christ.",
-    "source": "Graduale Romanum (GregoBase #2945)",
-    "usages": [
-      {
-        "calendar": "1962",
-        "feastKey": "nos-autem",
-        "part": "introit",
-        "feastTitle": "Holy Thursday of the Lord's Supper",
-        "rank": "Solemnity"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "triumph-cross",
-        "part": "introit",
-        "feastTitle": "The Exaltation of the Holy Cross",
-        "rank": "Duplex II classis",
-        "dateMD": "9-14"
-      },
-      {
-        "calendar": "modern",
-        "feastKey": "nos-autem",
-        "part": "introit",
-        "feastTitle": "Holy Thursday of the Lord's Supper",
-        "rank": "Solemnity"
-      },
-      {
-        "calendar": "modern",
-        "feastKey": "triumph-cross",
-        "part": "introit",
-        "feastTitle": "The Exaltation of the Holy Cross",
-        "rank": "Feast",
-        "dateMD": "9-14"
-      }
-    ],
-    "commentary": {
-      "text": "Nos autem gloriári is shared with the Introit for the Exaltation of the Holy Cross, set there by Heinrich Isaac. For Holy Thursday itself it was set as a four-voice motet by Palestrina, first published in 1564 in his Motecta festorum totius anni liber primus, and again separately by Felice Anerio.",
-      "source": "CPDL ChoralWiki, \"Nos autem gloriari (Giovanni Pierluigi da Palestrina)\"; CPDL ChoralWiki, \"Nos autem gloriari (Felice Anerio).\""
-    }
-  },
   "gb296": {
     "id": "gb296",
     "gregobaseId": "296",
@@ -9766,7 +10331,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Dum clamárem opens with a phrase melodically almost identical to a separate, older chant of the Easter season, Vocem iucunditatis, one of many small borrowings that link individual Gregorian melodies across the church year. Its text, from Psalm 55 (54 in the Vulgate numbering), survives in medieval antiphoners as geographically scattered as Bamberg, Benevento, Brussels, Chartres, and Einsiedeln, evidence of how thoroughly a single Roman melodic repertory had spread across Europe by the ninth and tenth centuries.",
+      "text": "Dum clamárem opens with a phrase melodically almost identical to a separate, older chant of the Easter season, Vocem iucunditatis, one of many small borrowings that link individual Gregorian melodies across the church year. Its text, from Psalm 55 (54 in the Vulgate numbering), survives in medieval antiphoners as geographically scattered as Bamberg, Benevento, Brussels, Chartres, and Einsiedeln.",
       "source": "Richard L. Crocker, “Introits in Modes 3”; gregorien.info, “Introitus - Dum clamarem ad Dominum.”"
     }
   },
@@ -9782,6 +10347,14 @@ window.CHANT_INDEX = {
     "source": "Graduale Romanum (GregoBase #301)",
     "usages": [
       {
+        "calendar": "1962",
+        "feastKey": "cecilia",
+        "part": "alleluia",
+        "feastTitle": "St. Cecilia, Virgin and Martyr",
+        "rank": "Duplex",
+        "dateMD": "11-22"
+      },
+      {
         "calendar": "modern",
         "feastKey": "ot-32-a",
         "part": "alleluia",
@@ -9792,6 +10365,79 @@ window.CHANT_INDEX = {
     "commentary": {
       "text": "Quinque prudentes virgines sets the wise virgins' oil and lamps beside the midnight cry that the bridegroom has come. Its final command keeps watch for Christ the Lord: go out to meet him.",
       "source": "Matt. 25:4-6 (Douay-Rheims; Latin from the Clementine Vulgate)"
+    }
+  },
+  "gb305": {
+    "id": "gb305",
+    "gregobaseId": "305",
+    "title": "Qui seminant in lacrimis",
+    "part": "tract",
+    "mode": "Tract · St. Agatha, Virgin and Martyr · Mode VIII",
+    "gabc": "(c4) QUI(d) sé(fg)mi(ge/fgD'Cd)nant(ixf_[oh:h]g_[oh:h]f_[oh:h]!gwh!ivHGhhg.) *(,) in(ixfgi~) lá(ixiih)cri(iv.hig)mis,(hiH'Ghg..) (;) in(g) gáu(hg!jjghvG'F)di(f!h'j)o(j) me(jijHG.ixjjvH'GhiGF.)(,)(iyh./jh/ig)tent.(g/hhg.) (::) ℣. E(g)ún(gh'j)tes(jjjvIH') i(jhhg)bant,(g_[uh:l]h) (,) et(df~) fle(fv.d!fffdg.ixfg/ihivHG'h)bant,(hg..) (:) mit(gh)tén(gh~)tes(g) sé(hg!jjghvG'F)mi(f!h'j)na(j) su(j)a.(jijHG.ixjjvH'GhiGF.) (,) (iyh./jh/ig/hhg.) (::) ℣. Ve(g)ni(g)én(gh'j)tes(jjjvIH') au(jhhg~)tem(gh) (,) vé(h!jjh)ni(gf)ent(ixg_0[uh:l]/hfg.i_[oh:h]hivGF.g/hg/hg/hg/jjh/jggf.0) (:) cum(f) ex(f!h'j)sul(igh)ta(gfg)ti(gh/jij)ó(j.h!iwj)ne,(jjjvIHivHGhg..) (:) por(gh~)tán(gh~)tes(g.) *() ma(g)ní(hg/jjghvG'F)pu(f!h'j)los(j) su(j)os.(jijHGg'g/hggfg.) (,) (jjjkvJ'IH'hg/hjI'HG'ghf.1) (,) (h!iw!jvIH'ihhg.) (::)",
+    "latin": "Qui séminant in lácrimis, in gáudio metent. ℣. Eúntes ibant, et flebant, mitténtes sémina sua. ℣. Veniéntes autem vénient cum exsultatióne, portántes manípulos suos.",
+    "translation": "They who sow in tears shall reap in joy. ℣. Going they went and wept, casting their seeds. ℣. But coming they shall come with joyfulness, carrying their sheaves.",
+    "source": "Graduale Romanum (GregoBase #305, Solesmes 1961, p. [24]); per Divinum Officium, Sancti/02-05.txt.",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "agatha",
+        "part": "tract",
+        "feastTitle": "St. Agatha, Virgin and Martyr",
+        "rank": "Duplex",
+        "dateMD": "2-5"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-several-martyrs-2",
+        "part": "tract",
+        "feastTitle": "Sts. Vincent and Anastasius, Martyrs",
+        "rank": "Semiduplex",
+        "dateMD": "1-22"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-several-martyrs-3",
+        "part": "tract",
+        "feastTitle": "Sts. Protus and Hyacinth, Martyrs",
+        "rank": "Simplex",
+        "dateMD": "9-11"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-several-martyrs-3",
+        "part": "tract",
+        "feastTitle": "St. Januarius, Bishop, and Companions, Martyrs",
+        "rank": "Semiduplex",
+        "dateMD": "9-19"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "seven-founders",
+        "part": "tract",
+        "feastTitle": "Ss. Seven Founders of the Servite Order, Confessors",
+        "rank": "Duplex",
+        "dateMD": "2-12"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-several-martyrs",
+        "part": "tract",
+        "feastTitle": "Sts. Vincent and Anastasius, Martyrs",
+        "rank": "Optional Memorial",
+        "dateMD": "1-22"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-several-martyrs",
+        "part": "tract",
+        "feastTitle": "Sts. John and Paul, Martyrs",
+        "rank": "Optional Memorial",
+        "dateMD": "6-26"
+      }
+    ],
+    "commentary": {
+      "text": "Qui seminant in lacrimis sings the last two verses of Psalm 126, a psalm about the return from captivity. The sowers weep as they go out and come back carrying their sheaves. The Vulgate psalm says they reap \"in exsultatione,\" and the chant says \"in gaudio.\"",
+      "source": "Ps. 126:1, 5-6 (Vulgate numbering Ps. 125:1, 5-6) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
   "gb307": {
@@ -9922,41 +10568,9 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-martyr-2",
         "part": "introit",
-        "feastTitle": "St. Timothy, Bishop and Martyr",
-        "rank": "Duplex",
-        "dateMD": "1-24"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-2",
-        "part": "introit",
-        "feastTitle": "St. Polycarp, Bishop and Martyr",
-        "rank": "Duplex",
-        "dateMD": "1-26"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-2",
-        "part": "introit",
-        "feastTitle": "St. Eusebius, Bishop and Martyr",
-        "rank": "Semiduplex",
-        "dateMD": "12-16"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-2",
-        "part": "introit",
-        "feastTitle": "St. Simeon, Bishop and Martyr",
+        "feastTitle": "St. Valentine, Priest and Martyr",
         "rank": "Simplex",
-        "dateMD": "2-18"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-2",
-        "part": "introit",
-        "feastTitle": "St. Blaise, Bishop and Martyr",
-        "rank": "Duplex",
-        "dateMD": "2-3"
+        "dateMD": "2-14"
       },
       {
         "calendar": "1962",
@@ -9977,6 +10591,55 @@ window.CHANT_INDEX = {
     "commentary": {
       "text": "Psalm 21 opens, in the Douay-Rheims, with the words \"In thy strength, O Lord, the king shall joy\", and the Vulgate Latin has \"lætabitur rex\". The introit quietly shifts that word: where the psalm says rex, the king, the chant sings justus, the just man, turning an explicitly royal psalm into a portrait of the martyr. The antiphon also stops midway through verse 3, taking \"Thou hast given him his heart's desire\" and leaving aside the remainder of that verse, \"and hast not withholden from him the will of his lips.\"",
       "source": "Ps. 21:2-3 (Vulgate numbering Ps. 20:2-3) (Douay-Rheims; Latin from the Clementine Vulgate)"
+    }
+  },
+  "gb317": {
+    "id": "gb317",
+    "gregobaseId": "317",
+    "title": "Semel juravi",
+    "part": "communion",
+    "mode": "Communion · St. Nicholas, Bishop · Mode IV",
+    "gabc": "(c4) SE(g)mel(f') ju(e)rá(g)vi(f') *() in(e) san(ghgh)cto(g) me(egff)o :(fe..) (:) se(h)men(hg) e(ixhi)jus(h.) (,) in(h) ae(gf)tér(gh)num(g) ma(fd)né(egff)bit :(eef.) (:) et(e[ll:1]d~) se(gh)des(gf) e(gh)jus(g.) (,) sic(g)ut(hj~) sol(jij) in(h) con(h)spé(h)ctu(h) me(hgh)o,(h.) (;) et(ixhi~) sic(h)ut(hg~) lu(h)na(ghg) per(fe~)fé(fg)cta(gh) in(f) ae(d)tér(gefvE~D~)num :(e[ll:1]d..) (;) et(f) te(gh)stis(ghg) in(ge~) cae(g)lo(gd) fi(f)dé(egff)lis.(fe..) (::)",
+    "latin": "Semel jurávi in sancto meo : semen ejus in aetérnum manébit : et sedes ejus sicut sol in conspéctu meo, et sicut luna perfécta in aetérnum : et testis in caelo fidélis.",
+    "translation": "Once have I sworn by my holiness: his seed shall endure for ever: and his throne as the sun before me, and as the moon perfect for ever: and a faithful witness in heaven.",
+    "source": "Graduale Romanum (GregoBase #317); assigned in Graduale Romanum 1974, p. 627, sung at p. 492.",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "common-martyr-bishop-2",
+        "part": "communion",
+        "feastTitle": "St. Timothy, Bishop and Martyr",
+        "rank": "Duplex",
+        "dateMD": "1-24"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-martyr-bishop-2",
+        "part": "communion",
+        "feastTitle": "St. Simeon, Bishop and Martyr",
+        "rank": "Simplex",
+        "dateMD": "2-18"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "nicholas",
+        "part": "communion",
+        "feastTitle": "St. Nicholas, Bishop and Confessor",
+        "rank": "Duplex",
+        "dateMD": "12-6"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "nicholas",
+        "part": "communion",
+        "feastTitle": "St. Nicholas, Bishop",
+        "rank": "Optional Memorial",
+        "dateMD": "12-6"
+      }
+    ],
+    "commentary": {
+      "text": "Semel juravi returns to Psalm 89, the psalm of the Gradual and Offertory, for God's oath that David's line will last. The chant leaves out the end of verse 36, \"I will not lie unto David,\" and with it David's name. Without the name, the lasting throne and the faithful witness can be understood of the bishop whose feast it is.",
+      "source": "Ps. 89:36-38 (Vulgate numbering Ps. 88:36-38) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
   "gb318": {
@@ -10177,30 +10840,6 @@ window.CHANT_INDEX = {
     "source": "Graduale Romanum (GregoBase #33)",
     "usages": [
       {
-        "calendar": "1962",
-        "feastKey": "common-several-martyrs",
-        "part": "offertory",
-        "feastTitle": "Sts. Vincent and Anastasius, Martyrs",
-        "rank": "Semiduplex",
-        "dateMD": "1-22"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-several-martyrs",
-        "part": "offertory",
-        "feastTitle": "Sts. Protus and Hyacinth, Martyrs",
-        "rank": "Simplex",
-        "dateMD": "9-11"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-several-martyrs",
-        "part": "offertory",
-        "feastTitle": "St. Januarius, Bishop, and Companions, Martyrs",
-        "rank": "Semiduplex",
-        "dateMD": "9-19"
-      },
-      {
         "calendar": "modern",
         "feastKey": "common-several-martyrs",
         "part": "offertory",
@@ -10273,7 +10912,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Another instance of the reusable \"Gaudeamus\" festal formula already documented on this app's all-saints and nativity-mary entries. Alexander Agricola wrote a two-voice polyphonic setting of this Assumption version, preserved in the Segovia Cancionero manuscript, and Heinrich Isaac set the same reused melody, refitted to its various feast-day texts, eight separate times.",
+      "text": "Gaudeamus omnes is a festal melody shared by several feasts, with the words changed to suit each one. Alexander Agricola wrote a two-voice setting of this Assumption version, preserved in the Segovia Cancionero manuscript, and Heinrich Isaac set the melody eight separate times with its various feast-day texts.",
       "source": "chantblog, \"The Introit for the Solemnity of All Saints: Gaudeamus Omnes\" (same source already cited on all-saints/nativity-mary); Wikipedia, \"Missa Gaudeamus.\""
     }
   },
@@ -10621,25 +11260,9 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-confessor",
         "part": "gradual",
-        "feastTitle": "St. Peter Nolasco, Confessor",
-        "rank": "Duplex",
-        "dateMD": "1-28"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "gradual",
         "feastTitle": "St. Edward the Confessor, King",
         "rank": "Semiduplex",
         "dateMD": "10-13"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "gradual",
-        "feastTitle": "St. Peter of Alcantara, Confessor",
-        "rank": "Duplex",
-        "dateMD": "10-19"
       },
       {
         "calendar": "1962",
@@ -10656,22 +11279,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Andrew Avellino, Confessor",
         "rank": "Duplex",
         "dateMD": "11-10"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "gradual",
-        "feastTitle": "St. Didacus, Confessor",
-        "rank": "Semiduplex",
-        "dateMD": "11-13"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "gradual",
-        "feastTitle": "St. Felix of Valois, Confessor",
-        "rank": "Duplex",
-        "dateMD": "11-20"
       },
       {
         "calendar": "1962",
@@ -10701,14 +11308,6 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-confessor",
         "part": "gradual",
-        "feastTitle": "St. Francis of Paola, Confessor",
-        "rank": "Simplex",
-        "dateMD": "4-2"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "gradual",
         "feastTitle": "St. Vincent Ferrer, Confessor",
         "rank": "Duplex",
         "dateMD": "4-5"
@@ -10733,14 +11332,6 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-confessor",
         "part": "gradual",
-        "feastTitle": "St. Vincent de Paul, Confessor",
-        "rank": "Duplex",
-        "dateMD": "7-19"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "gradual",
         "feastTitle": "St. Hyacinth, Confessor",
         "rank": "Duplex",
         "dateMD": "8-17"
@@ -10757,14 +11348,6 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-confessor",
         "part": "gradual",
-        "feastTitle": "St. Philip Benizi, Confessor",
-        "rank": "Duplex",
-        "dateMD": "8-23"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "gradual",
         "feastTitle": "St. Raymond Nonnatus, Confessor",
         "rank": "Duplex",
         "dateMD": "8-31"
@@ -10776,14 +11359,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. John Mary Vianney, Confessor",
         "rank": "Duplex",
         "dateMD": "8-9"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "gradual",
-        "feastTitle": "St. Nicholas of Tolentino, Confessor",
-        "rank": "Semiduplex",
-        "dateMD": "9-10"
       },
       {
         "calendar": "1962",
@@ -10824,14 +11399,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Cyril of Alexandria, Bishop, Confessor and Doctor of the Church",
         "rank": "Duplex",
         "dateMD": "2-9"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor-doctor",
-        "part": "gradual",
-        "feastTitle": "St. Gregory the Great, Pope, Confessor and Doctor of the Church",
-        "rank": "Duplex",
-        "dateMD": "3-12"
       },
       {
         "calendar": "1962",
@@ -11318,6 +11885,38 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-pope",
         "part": "offertory",
+        "feastTitle": "St. Marcellus, Pope and Martyr",
+        "rank": "Semiduplex",
+        "dateMD": "1-16"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "offertory",
+        "feastTitle": "St. Callistus I, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "10-14"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "offertory",
+        "feastTitle": "St. Evaristus, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "10-26"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "offertory",
+        "feastTitle": "St. Martin I, Pope and Martyr",
+        "rank": "Semiduplex",
+        "dateMD": "11-12"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "offertory",
         "feastTitle": "St. Damasus I, Pope and Confessor",
         "rank": "Duplex",
         "dateMD": "12-11"
@@ -11326,13 +11925,53 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-pope",
         "part": "offertory",
-        "feastTitle": "St. Anacletus, Pope and Martyr",
-        "rank": "Semiduplex",
-        "dateMD": "7-13"
+        "feastTitle": "St. Gregory the Great, Pope, Confessor and Doctor of the Church",
+        "rank": "Duplex",
+        "dateMD": "3-12"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "offertory",
+        "feastTitle": "St. Anicetus, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "4-17"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "offertory",
+        "feastTitle": "St. Felix I, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "5-30"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "offertory",
+        "feastTitle": "St. Silverius, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "6-20"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "offertory",
+        "feastTitle": "St. Pius I, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "7-11"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "offertory",
+        "feastTitle": "St. Zephyrinus, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "8-26"
       }
     ],
     "commentary": {
-      "text": "Ecce dedi verba mea draws on Jeremiah 1:9-10, God's call to the prophet, but trims verse 10 considerably. The Vulgate reads six verbs: \"ut evellas, et destruas, et disperdas, et dissipes, et ædifices, et plantes\"; the chant keeps only four, dropping \"disperdas\" and \"dissipes,\" so the balance tips away from destruction and toward the final pair, to build and to plant. These words are sung as the Mass moves toward its Gospel, Matthew 16:13-19, in which Christ gives Peter authority to bind and loose on earth and in heaven.",
+      "text": "Ecce dedi verba mea draws on Jeremiah 1:9-10, God's call to the prophet, but trims verse 10 considerably. The Vulgate reads six verbs, \"ut evellas, et destruas, et disperdas, et dissipes, et ædifices, et plantes,\" and the chant keeps only four, dropping \"disperdas\" and \"dissipes.\" The balance tips away from destruction and toward the final pair, to build and to plant. Those two verbs fit the pope's role, since in the Gospel just heard Christ builds his Church on Peter.",
       "source": "Jer. 1:9-10 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C4b (Missale Romanum formulary)"
     }
   },
@@ -11429,6 +12068,39 @@ window.CHANT_INDEX = {
     "commentary": {
       "text": "Revelabitur gloria Domini draws from Isaiah 40:5, the verse that follows the call to prepare a way in the desert. The Vulgate closes that verse with \"quod os Domini locutum est,\" that the mouth of the Lord has spoken, but the chant replaces that ending with \"salutáre Dei nostri,\" turning the promise of revealed glory into an explicit reference to the salvation of God. Sung as the Communion on the eve of Christmas, it is paired with an Epistle from Romans 1:1-6, in which Paul announces the Gospel of God concerning his Son, born of the seed of David.",
       "source": "Is. 40:5 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-12-24 (Missale Romanum formulary)"
+    }
+  },
+  "gb368": {
+    "id": "gb368",
+    "gregobaseId": "368",
+    "title": "Frumentum Christi",
+    "part": "communion",
+    "mode": "Communion · St. Ignatius of Antioch, Bishop and Martyr · Mode III",
+    "gabc": "(c3) FRu(e)mén(g)tum(gf~) Chri(h)sti(g) sum,(f.) *(;) dén(eh~)ti(h)bus(h) be(h)sti(h)á(h_f)rum(g) mo(ef!gvFE'f)lar,(fe..) (;) ut(ei~) pa(ij)nis(hg) mun(hhh)dus(f_e) in(efe)vé(c)ni(cedd)ar.(dc..) (::)",
+    "latin": "Fruméntum Christi sum, déntibus bestiárum molar, ut panis mundus invéniar.",
+    "translation": "I am the wheat of Christ: may I be ground by the teeth of beasts, that I may be found pure bread.",
+    "source": "Graduale Romanum (GregoBase #368); assigned in Graduale Romanum 1974, pp. 616-617, sung at p. 617.",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "ignatius-antioch",
+        "part": "communion",
+        "feastTitle": "St. Ignatius, Bishop and Martyr",
+        "rank": "Duplex",
+        "dateMD": "2-1"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "ignatius-antioch",
+        "part": "communion",
+        "feastTitle": "St. Ignatius of Antioch, Bishop and Martyr",
+        "rank": "Memorial",
+        "dateMD": "10-17"
+      }
+    ],
+    "commentary": {
+      "text": "The words of Frumentum Christi are the saint's own. On his way to Rome, Ignatius wrote to the Christians there and asked them not to save him: \"I am the wheat of God, and let me be ground by the teeth of the wild beasts, that I may be found the pure bread of Christ.\" The chant follows the Latin of St. Jerome, who says that Ignatius spoke the words when he heard the lions roar.",
+      "source": "St. Ignatius, Epistle to the Romans, ch. 4 (Ante-Nicene Fathers); St. Jerome, De viris illustribus, ch. 16"
     }
   },
   "gb3683": {
@@ -11544,6 +12216,53 @@ window.CHANT_INDEX = {
       "source": "Ps. 5:2-4 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Quad1-3.txt [Officium heading]; Divinum Officium, Quad1-3 (Missale Romanum formulary)"
     }
   },
+  "gb374": {
+    "id": "gb374",
+    "gregobaseId": "374",
+    "title": "Nos autem gloriari",
+    "part": "introit",
+    "mode": "Introit · Holy Thursday (Mass of the Lord's Supper) · Mode IV",
+    "gabc": "(c4) NOS(dfe) au(ef!gvFDfe)tem(fff) *(,) glo(fd)ri(f)á(ef'g)ri(g_[oh:h]d) o(fh)pór(gv.fhg)tet,(eef.) (;) in(d) cru(g)ce(g) Dó(ixhg/hi)mi(h)ni(h) no(jj)stri(hhg) (,) Je(hhg)su(f) Chri(ixef!hig)sti :(g.) (:) in(ge~) quo(g) est(h) sa(ixhi)lus,(h.) (,) vi(jj)ta,(hhg) (,) et(gh~) re(hhg)sur(f)ré(ef'g)cti(g)o(ixgih) no(g_[oh:h]f/gfg)stra :(d.) (:) per(d!fff) quem(f) sal(fd~)vá(fh)ti,(g.) (,) et(h) li(f)be(gf)rá(ef'g)ti(ixgiH'G) su(g_[oh:h]fhvGFgvFE)mus.(e.) (::)",
+    "latin": "Nos autem gloriári opórtet in cruce Dómini nostri Jesu Christi : in quo est salus, vita, et resurréctio nostra : per quem salváti, et liberáti sumus.",
+    "translation": "But it behooves us to glory in the Cross of our Lord Jesus Christ: in whom is our salvation, life, and resurrection: through whom we are saved and set free.",
+    "source": "Graduale Romanum (GregoBase #374)",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "nos-autem",
+        "part": "introit",
+        "feastTitle": "Holy Thursday of the Lord's Supper",
+        "rank": "Solemnity"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "triumph-cross",
+        "part": "introit",
+        "feastTitle": "The Exaltation of the Holy Cross",
+        "rank": "Duplex II classis",
+        "dateMD": "9-14"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "nos-autem",
+        "part": "introit",
+        "feastTitle": "Holy Thursday of the Lord's Supper",
+        "rank": "Solemnity"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "triumph-cross",
+        "part": "introit",
+        "feastTitle": "The Exaltation of the Holy Cross",
+        "rank": "Feast",
+        "dateMD": "9-14"
+      }
+    ],
+    "commentary": {
+      "text": "Nos autem gloriári is shared with the Introit for the Exaltation of the Holy Cross, set there by Heinrich Isaac. For Holy Thursday itself it was set as a four-voice motet by Palestrina, first published in 1564 in his Motecta festorum totius anni liber primus, and again separately by Felice Anerio.",
+      "source": "CPDL ChoralWiki, \"Nos autem gloriari (Giovanni Pierluigi da Palestrina)\"; CPDL ChoralWiki, \"Nos autem gloriari (Felice Anerio).\""
+    }
+  },
   "gb383": {
     "id": "gb383",
     "gregobaseId": "383",
@@ -11626,8 +12345,32 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Most introits address God in the first person, drawing on the Psalter. This one turns that around: God speaks, declaring himself the salvation of the people. That oracle-style opening, \"dicit Dominus,\" appears in only a handful of other introits across Ordinary Time, including the one sung on the 33rd Sunday.",
+      "text": "Most introits address God in the first person, drawing on the Psalter. This one turns that around, and God himself speaks, declaring that he is the salvation of the people. That oracle-style opening, \"dicit Dominus,\" appears in only a handful of other introits across Ordinary Time, including the one sung on the 33rd Sunday.",
       "source": "Gregorien.info, \"Introitus - Salus populi ego sum\"; New Advent Catholic Encyclopedia, \"Introit.\""
+    }
+  },
+  "gb39": {
+    "id": "gb39",
+    "gregobaseId": "39",
+    "title": "Dum venerit Paraclitus",
+    "part": "communion",
+    "mode": "Communion · Mode VIII",
+    "gabc": "(c3) DUM(fh~) vé(hgh)ne(gxfgF'D)rit(d.) *() Pa(f)rá(hgh)cli(fe)tus(ev.de!fvfe.) (;) Spí(ggh)ri(f!gwh)tus(he~) ve(ggh)ri(hf)tá(f!ihi)tis,(hg..) (:) il(fi)le(i_[oh:h]h) ár(hi/jij)gu(h)et(g) mun(hih)dum(g.f!gwh.) de(f) pec(e)cá(f'/hfg)to,(fe..) (;) et(ec~) de(e) ju(fgf)stí(g)ti(fe)a,(e.) (,) et(g_[oh:h]f~) de(hih) ju(g)dí(ef'g)ci(fe)o,(e.) (;) al(e)le(e_[oh:h]g_[oh:h]e_[oh:h]//gi)lú(ihi){ia},(g.) (,) al(h)le(fv.ef'g)lú(gffef){ia}.(fe..) (::)",
+    "latin": "Dum vénerit Paráclitus Spíritus veritátis, ille árguet mundum de peccáto, et de justítia, et de judício, allelúia, allelúia.",
+    "translation": "When the Paraclete comes, the Spirit of truth, he will convince the world of sin, and of justice, and of judgment, alleluia, alleluia.",
+    "source": "Graduale Romanum (GregoBase #39)",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "easter-cantate",
+        "part": "communion",
+        "feastTitle": "5th Sunday after Easter (Cantate, 1962)",
+        "rank": "Sunday"
+      }
+    ],
+    "commentary": {
+      "text": "Dum venerit Paraclitus repeats Christ's promise that the Paraclete, the Spirit of truth, will reveal sin, justice, and judgment. The passage continues by naming unbelief, Christ's return to the Father, and the judgment of the world's ruler.",
+      "source": "John 16:8 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pasc4-0.txt [Officium heading]; Divinum Officium, Pasc4-0 (Missale Romanum formulary)"
     }
   },
   "gb390": {
@@ -11760,7 +12503,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Benedicta et venerabilis sings of Christ enclosing himself in Mary's womb, and the Gospel appointed for this same Vigil Mass opens on precisely that mystery. A woman in the crowd cries out to Jesus in the Gospel of the day: \"Beátus venter, qui te portávit, et úbera, quæ suxísti,\" blessed is the womb that bore you, and the breasts you nursed at. The gradual has already answered her, in song, before the Gospel is proclaimed.",
+      "text": "The Gospel of the day, Luke 11:27-28, opens with a woman in the crowd calling out to Christ: blessed is the womb that bore you. The Gradual's verse sings the same image, \"quem totus non capit orbis, in tua se clausit víscera factus homo,\" he whom the whole world cannot contain enclosed himself in your womb, being made man. Christ's answer, blessed rather are they who hear the word of God and keep it, does not take that praise from Mary. Instead it directs the praise toward her fiat, when she heard the word of God and kept it.",
       "source": "Divinum Officium, Commune/C10 (Missale Romanum formulary)"
     }
   },
@@ -11787,25 +12530,9 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-virgin-martyr",
         "part": "gradual",
-        "feastTitle": "St. Cecilia, Virgin and Martyr",
-        "rank": "Duplex",
-        "dateMD": "11-22"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin-martyr",
-        "part": "gradual",
         "feastTitle": "St. Catherine of Alexandria, Virgin and Martyr",
         "rank": "Duplex",
         "dateMD": "11-25"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin-martyr",
-        "part": "gradual",
-        "feastTitle": "St. Agatha, Virgin and Martyr",
-        "rank": "Duplex",
-        "dateMD": "2-5"
       },
       {
         "calendar": "1962",
@@ -11830,14 +12557,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Catherine of Alexandria, Virgin and Martyr",
         "rank": "Optional Memorial",
         "dateMD": "11-25"
-      },
-      {
-        "calendar": "modern",
-        "feastKey": "common-virgin-martyr",
-        "part": "gradual",
-        "feastTitle": "St. Agatha, Virgin and Martyr",
-        "rank": "Memorial",
-        "dateMD": "2-5"
       }
     ],
     "commentary": {
@@ -11999,6 +12718,13 @@ window.CHANT_INDEX = {
     "source": "Graduale Romanum (GregoBase #404)",
     "usages": [
       {
+        "calendar": "1962",
+        "feastKey": "pent-18",
+        "part": "communion",
+        "feastTitle": "18th Sunday after Pentecost",
+        "rank": "Sunday"
+      },
+      {
         "calendar": "modern",
         "feastKey": "ot-24-a",
         "part": "communion",
@@ -12054,86 +12780,6 @@ window.CHANT_INDEX = {
     "source": "Graduale Romanum (GregoBase #406)",
     "usages": [
       {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "alleluia",
-        "feastTitle": "St. Teresa of Ávila, Virgin",
-        "rank": "Duplex",
-        "dateMD": "10-15"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "alleluia",
-        "feastTitle": "St. Gertrude, Virgin",
-        "rank": "Duplex",
-        "dateMD": "11-16"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "alleluia",
-        "feastTitle": "St. Scholastica, Virgin",
-        "rank": "Duplex",
-        "dateMD": "2-10"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "alleluia",
-        "feastTitle": "St. Catherine of Siena, Virgin",
-        "rank": "Duplex",
-        "dateMD": "4-30"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "alleluia",
-        "feastTitle": "St. Mary Magdalene de Pazzi, Virgin",
-        "rank": "Semiduplex",
-        "dateMD": "5-29"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "alleluia",
-        "feastTitle": "St. Angela Merici, Virgin",
-        "rank": "Duplex",
-        "dateMD": "6-1"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "alleluia",
-        "feastTitle": "St. Juliana Falconieri, Virgin",
-        "rank": "Duplex",
-        "dateMD": "6-19"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "alleluia",
-        "feastTitle": "St. Martha, Virgin",
-        "rank": "Duplex",
-        "dateMD": "7-29"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "alleluia",
-        "feastTitle": "St. Clare, Virgin",
-        "rank": "Duplex",
-        "dateMD": "8-12"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "alleluia",
-        "feastTitle": "St. Rose of Lima, Virgin",
-        "rank": "Duplex",
-        "dateMD": "8-30"
-      },
-      {
         "calendar": "modern",
         "feastKey": "common-holy-women",
         "part": "alleluia",
@@ -12179,14 +12825,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Lucy, Virgin and Martyr",
         "rank": "Memorial",
         "dateMD": "12-13"
-      },
-      {
-        "calendar": "modern",
-        "feastKey": "common-virgin",
-        "part": "alleluia",
-        "feastTitle": "St. Scholastica, Virgin",
-        "rank": "Optional Memorial",
-        "dateMD": "2-10"
       },
       {
         "calendar": "modern",
@@ -12239,51 +12877,19 @@ window.CHANT_INDEX = {
     "gregobaseId": "407",
     "title": "Gloria et honore",
     "part": "offertory",
-    "mode": "Offertory · The Nativity of St. John the Baptist (Vigil) · Mode I",
+    "mode": "Offertory · St. Ignatius of Antioch, Bishop and Martyr · Mode I",
     "gabc": "(c4) GLó(f)ri(ixf.g!hwihi)a(h.) *(,) et(h) ho(h)nó(iyh!jjjvIHjjjvIH//gih)re(hggfg.) (;) co(fg'h)ro(ghG'F)ná(ghg___hvGF)sti(jvvI'G) e(jjvIH'G)um :(ghggf.0) (:) et(h) con(jjk)sti(hhg)tu(f)í(fg!hvhg)sti(jjjvIH) e(ghf___fd)um(d.) (;) su(f)per(ff) ó(ff/gfg)pe(deDC'd)ra(d_c/f!gwhg.) (;) má(h/jjjvIH//giH'G)nu(gf)um(f.) tu(f)á(fgF'E)rum,(fg!hvhg.) (;) Dó(giHG'g//fhGF'fdfv.//fff/gf/gff)mi(d)ne.(fff_[oh:h]g_[oh:h]d.1_[oh:h]) (::)",
     "latin": "Glória et honóre coronásti eum : et constituísti eum super ópera mánuum tuárum, Dómine.",
-    "translation": "With glory and honor you have crowned him: and you have set him over the works of your hands, O Lord.",
-    "source": "Graduale Romanum (GregoBase #407)",
+    "translation": "You have crowned him with glory and honor: and set him over the works of your hands, O Lord.",
+    "source": "Graduale Romanum (GregoBase #407); assigned in Graduale Romanum 1974, pp. 616-617, sung at p. 434.",
     "usages": [
       {
         "calendar": "1962",
         "feastKey": "common-martyr-2",
         "part": "offertory",
-        "feastTitle": "St. Timothy, Bishop and Martyr",
-        "rank": "Duplex",
-        "dateMD": "1-24"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-2",
-        "part": "offertory",
-        "feastTitle": "St. Polycarp, Bishop and Martyr",
-        "rank": "Duplex",
-        "dateMD": "1-26"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-2",
-        "part": "offertory",
-        "feastTitle": "St. Eusebius, Bishop and Martyr",
-        "rank": "Semiduplex",
-        "dateMD": "12-16"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-2",
-        "part": "offertory",
-        "feastTitle": "St. Simeon, Bishop and Martyr",
+        "feastTitle": "St. Valentine, Priest and Martyr",
         "rank": "Simplex",
-        "dateMD": "2-18"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-2",
-        "part": "offertory",
-        "feastTitle": "St. Blaise, Bishop and Martyr",
-        "rank": "Duplex",
-        "dateMD": "2-3"
+        "dateMD": "2-14"
       },
       {
         "calendar": "1962",
@@ -12292,6 +12898,14 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Stanislaus, Bishop and Martyr",
         "rank": "Duplex",
         "dateMD": "5-7"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "ignatius-antioch",
+        "part": "offertory",
+        "feastTitle": "St. Ignatius, Bishop and Martyr",
+        "rank": "Duplex",
+        "dateMD": "2-1"
       },
       {
         "calendar": "1962",
@@ -12308,6 +12922,14 @@ window.CHANT_INDEX = {
         "feastTitle": "The Transfiguration of the Lord",
         "rank": "Duplex II classis",
         "dateMD": "8-6"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "ignatius-antioch",
+        "part": "offertory",
+        "feastTitle": "St. Ignatius of Antioch, Bishop and Martyr",
+        "rank": "Memorial",
+        "dateMD": "10-17"
       },
       {
         "calendar": "modern",
@@ -12331,6 +12953,31 @@ window.CHANT_INDEX = {
       "source": "Ps. 8:6-7 (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
+  "gb409": {
+    "id": "gb409",
+    "gregobaseId": "409",
+    "title": "Dicit Dominus: Sermones mei",
+    "part": "introit",
+    "mode": "Introit · St. Clement I, Pope and Martyr · Mode I",
+    "gabc": "(c4) DI(dh)cit(h) Dó(ixhiHG')mi(hggfg)nus :(fg..) *(,) Ser(df~)mó(f)nes(fff) me(f)i,(ff//fff) (,) quos(c) de(d)di(e) in(f) os(g_[oh:h]e) tu(gf/gffvEC)um,(d.) (;) non(ff) de(f_d)fí(ff)ci(f!gwhg)ent(gff) (,) de(d_c) o(d!ewfe/f_g)re(f_d) tu(de!fvED'e)o :(e[ll:1]d..) (:) ad(e.f!gwh)est(ghg/hffd) e(e/fhg)nim(f_e) (,) no(fd/fff)men(df) tu(c!ew!fvED)um,(ee[ll:1]d.0) (:) et(df) mú(ef!gh)ne(g)ra(g) tu(gh)a(g.) (,) ac(gd)cé(fe)pta(f) e(fg!hvGFE'fwgfg)runt(fg..) (;) su(c)per(d) al(f)tá(fhg)re(gv.ffd//fgffe) me(de!fvED'e)um.(e[ll:1]d..) (::)",
+    "latin": "Dicit Dóminus : Sermónes mei, quos dedi in os tuum, non defícient de ore tuo : adest enim nomen tuum, et múnera tua accépta erunt super altáre meum.",
+    "translation": "The Lord says: My words, which I have put in your mouth, shall not fail from your mouth: for your name is present, and your gifts shall be accepted upon my altar.",
+    "source": "Graduale Romanum (GregoBase #409, Solesmes 1961, p. 656); per Divinum Officium, Sancti/11-23.txt [Introitus].",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "clement-i",
+        "part": "introit",
+        "feastTitle": "St. Clement I, Pope and Martyr",
+        "rank": "Duplex",
+        "dateMD": "11-23"
+      }
+    ],
+    "commentary": {
+      "text": "Dicit Dominus joins two promises from Isaiah, that God's words will not leave his servant's mouth and that offerings will be accepted on his altar. The line between them, \"adest enim nomen tuum,\" is not in either verse.",
+      "source": "Isa. 56:7, 59:21 (Douay-Rheims; Latin from the Clementine Vulgate)"
+    }
+  },
   "gb413": {
     "id": "gb413",
     "gregobaseId": "413",
@@ -12342,14 +12989,6 @@ window.CHANT_INDEX = {
     "translation": "Alleluia. ℣. A crown of gold upon his head, engraved with the seal of holiness, the glory of honor, and a work of might.",
     "source": "Graduale Romanum (GregoBase #413)",
     "usages": [
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor-bishop",
-        "part": "alleluia",
-        "feastTitle": "St. Martin of Tours, Bishop and Confessor",
-        "rank": "Duplex",
-        "dateMD": "11-11"
-      },
       {
         "calendar": "1962",
         "feastKey": "common-confessor-bishop",
@@ -12545,7 +13184,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Mary's Nativity receives an Alleluia that names her glorious solemnity and traces her descent through Abraham, Judah, and David. The verse celebrates her birth by placing it within a remembered ancestral line.",
+      "text": "Mary's Nativity receives an Alleluia that names her glorious solemnity and traces her descent through Abraham, Judah, and David.",
       "source": "Chant of the Day (this project's own chant entry)"
     }
   },
@@ -12769,30 +13408,6 @@ window.CHANT_INDEX = {
     "usages": [
       {
         "calendar": "1962",
-        "feastKey": "common-several-martyrs",
-        "part": "gradual",
-        "feastTitle": "Sts. Vincent and Anastasius, Martyrs",
-        "rank": "Semiduplex",
-        "dateMD": "1-22"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-several-martyrs",
-        "part": "gradual",
-        "feastTitle": "Sts. Protus and Hyacinth, Martyrs",
-        "rank": "Simplex",
-        "dateMD": "9-11"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-several-martyrs",
-        "part": "gradual",
-        "feastTitle": "St. Januarius, Bishop, and Companions, Martyrs",
-        "rank": "Semiduplex",
-        "dateMD": "9-19"
-      },
-      {
-        "calendar": "1962",
         "feastKey": "holy-innocents",
         "part": "gradual",
         "feastTitle": "The Holy Innocents, Martyrs",
@@ -12825,8 +13440,8 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Both verses 7 and 8 of Psalm 124 belong to this gradual, giving it two distinct movements. The respond carries the image of the sparrow freed from the snare, while the following verse, \"Adjutorium nostrum in nomine Domini, qui fecit cælum et terram,\" names the ground of that deliverance: help is in the Lord who made heaven and earth. The psalm's preceding verses, which speak of enemies' teeth and an overpowering torrent, are left aside; the chant enters only at the moment of escape and resolution.",
-      "source": "Ps. 124:7-8 (Vulgate numbering Ps. 123:7-8) (Douay-Rheims; Latin from the Clementine Vulgate)"
+      "text": "Anima nostra sicut passer draws its respond and verse from the final two verses of Psalm 124. The verse immediately before blesses the Lord for not giving the faithful as prey to their teeth, a raw image of enemies. The chant opens instead with the sparrow already free, the snare already broken. The Gospel of the day, from Luke 6, closes with Christ's own words to those set free from the snare of sin: your reward is great in heaven.",
+      "source": "Ps. 124:7-8 (Vulgate numbering Ps. 123:7-8) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C3a (Missale Romanum formulary)"
     }
   },
   "gb44": {
@@ -12891,6 +13506,31 @@ window.CHANT_INDEX = {
       "source": "Wikipedia, “Invitatory”; New Advent Catholic Encyclopedia, “Invitatorium.”"
     }
   },
+  "gb454": {
+    "id": "gb454",
+    "gregobaseId": "454",
+    "title": "Qui me dignatus est",
+    "part": "communion",
+    "mode": "Communion · St. Agatha, Virgin and Martyr · Mode VI",
+    "gabc": "(c4) QUI(d) me(ff) di(f)gná(ghgh)tus(g) est(fgFD.1) *(,) ab(d) o(fg~)mni(g) pla(gh)ga(f) cu(ff)rá(f_[oh:h]g_[oh:h]d_[oh:h]!ew!fvE'DC'd)re,(dc..) (;) et(f) ma(f)míl(fg~)lam(f) me(fg)am(f.) (,) me(f)o(f) pé(g)cto(f)ri(f_e) re(g)sti(ixi.g!hwi)tú(f)e(f_[oh:h]g_[oh:h]f_[oh:h])re,(f.) (:) i(h)psum(g) ín(h!iwj)vo(g_[oh:h]f)co(fgff/ded.) (,) De(df/gh)um(ff) vi(f_[oh:h]g_[oh:h]f_[oh:h])vum.(f.) (::)",
+    "latin": "Qui me dignátus est ab omni plaga curáre, et mamíllam meam meo péctori restitúere, ipsum ínvoco Deum vivum.",
+    "translation": "He who has been pleased to heal me of every wound, and to restore my breast to my bosom, on him I call, the living God.",
+    "source": "Graduale Romanum (GregoBase #454, Solesmes 1961, p. 437); per Divinum Officium, Sancti/02-05.txt.",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "agatha",
+        "part": "communion",
+        "feastTitle": "St. Agatha, Virgin and Martyr",
+        "rank": "Duplex",
+        "dateMD": "2-5"
+      }
+    ],
+    "commentary": {
+      "text": "Qui me dignatus est is not from the Bible. The words are St. Agatha's own in her legend, which says that her torturers cut off her breasts and that St. Peter healed her in a vision. The Catholic Encyclopedia finds no historical credibility in the surviving accounts of her martyrdom.",
+      "source": "Catholic Encyclopedia, \"St. Agatha.\""
+    }
+  },
   "gb455": {
     "id": "gb455",
     "gregobaseId": "455",
@@ -12920,19 +13560,19 @@ window.CHANT_INDEX = {
     "gregobaseId": "456",
     "title": "Statuit ei Dominus",
     "part": "introit",
-    "mode": "Introit · Common of a Bishop Confessor · Mode I",
+    "mode": "Introit · St. Nicholas, Bishop · Mode I",
     "gabc": "(c4) STá(ixdh'!iv)tu(h)it(h') *() e(h)i(h) Dó(hjjh)mi(ixihig)nus(hg..) (;) te(ixhig)sta(f)mén(fg)tum(ghF'Ef) pa(d_[oh:h]e_[oh:h]d_[oh:h])cis,(d.) (:) et(d) prín(df!gh~)ci(g)pem(g) fe(ixhig)cit(f') e(fg'h)um :(h.) (;) ut(h) sit(jj) il(jk)li(h.) (,) sa(jj)cer(j)dó(j)ti(j')i(kvJ'Ij') dí(h)gni(h_[oh:h]i_[oh:h]h_[oh:h])tas(h.) (;) in(de!fg//ef'h) ae(hghfgvFE)tér(d!ewfef)num.(e[ll:1]d..) (::)",
     "latin": "Státuit ei Dóminus testaméntum pacis, et príncipem fecit eum : ut sit illi sacerdótii dígnitas in aetérnum.",
     "translation": "The Lord made a covenant of peace with him, and made him a prince: that the dignity of priesthood should be to him for ever.",
-    "source": "Graduale Romanum (GregoBase #456)",
+    "source": "Graduale Romanum (GregoBase #456); assigned in Graduale Romanum 1974, p. 627, sung at p. 445.",
     "usages": [
       {
         "calendar": "1962",
-        "feastKey": "common-confessor-bishop",
+        "feastKey": "chair-peter",
         "part": "introit",
-        "feastTitle": "St. Martin of Tours, Bishop and Confessor",
-        "rank": "Duplex",
-        "dateMD": "11-11"
+        "feastTitle": "The Chair of St. Peter, Apostle",
+        "rank": "Duplex II classis",
+        "dateMD": "2-22"
       },
       {
         "calendar": "1962",
@@ -12983,6 +13623,38 @@ window.CHANT_INDEX = {
         "dateMD": "6-6"
       },
       {
+        "calendar": "1962",
+        "feastKey": "common-martyr-bishop-2",
+        "part": "introit",
+        "feastTitle": "St. Timothy, Bishop and Martyr",
+        "rank": "Duplex",
+        "dateMD": "1-24"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-martyr-bishop-2",
+        "part": "introit",
+        "feastTitle": "St. Simeon, Bishop and Martyr",
+        "rank": "Simplex",
+        "dateMD": "2-18"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "nicholas",
+        "part": "introit",
+        "feastTitle": "St. Nicholas, Bishop and Confessor",
+        "rank": "Duplex",
+        "dateMD": "12-6"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "chair-peter",
+        "part": "introit",
+        "feastTitle": "The Chair of St. Peter, Apostle",
+        "rank": "Feast",
+        "dateMD": "2-22"
+      },
+      {
         "calendar": "modern",
         "feastKey": "common-confessor-bishop",
         "part": "introit",
@@ -13013,10 +13685,18 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Norbert, Bishop",
         "rank": "Optional Memorial",
         "dateMD": "6-6"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "nicholas",
+        "part": "introit",
+        "feastTitle": "St. Nicholas, Bishop",
+        "rank": "Optional Memorial",
+        "dateMD": "12-6"
       }
     ],
     "commentary": {
-      "text": "Statuit ei Dominus draws on Ecclesiasticus 45:30, adjusting the verse in two ways: it inserts \"Dominus\" to make the subject explicit, and it omits the phrase \"et semini ejus\" from the closing line on priestly dignity. Doing so allows a text that was originally about Phinees and his descendants to speak of any bishop. The same Latin text inspired a polyphonic setting, Statuit ei Dominus, op. 30 (1924), by the Belgian composer Jules Van Nuffel.",
+      "text": "Statuit ei Dominus draws on Ecclesiasticus 45:30, adjusting the verse in two ways: it inserts \"Dominus\" to make the subject explicit, and it omits the phrase \"et semini ejus\" from the closing line on priestly dignity, fitting a text that was originally about Phinees and his descendants to any bishop. The surrounding verses, which praise Phinees for standing firm in the shameful fall of the people, stay off the page. The same Latin text inspired a polyphonic setting, Statuit ei Dominus, op. 30 (1924), by the Belgian composer Jules Van Nuffel.",
       "source": "Ecclus. 45:30 (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"Jules Van Nuffel\" (rev. 1370427755)"
     }
   },
@@ -13321,12 +14001,28 @@ window.CHANT_INDEX = {
     "gregobaseId": "477",
     "title": "Tu es sacerdos",
     "part": "alleluia",
-    "mode": "Alleluia · Common of a Bishop Confessor (Paschal Time) · Mode VIII",
+    "mode": "Alleluia · Common of a Martyr Bishop · Mode VIII",
     "gabc": "(c4) AL(d)le(d!gfg//hjh)lú(fg~){ia}.(g.) *(;) ij.(h!jhj./klJ//G.hjI'HG.) (,) (h!jhj./klJ//G.hjI'HG.) (;) (h!jij//ikJH'hg//ig/hhg.) (::) ℣. Tu(fg) es(g) sa(h)cér(ijhhg~)dos(g.) in(ih) ae(j_[hl:1]k_[hl:1]j_[hl:1])tér(jjjvIG'h)num,(h.) (;) se(hi!j'k)cún(kj~)dum(kjikJH'hg.) ór(ih/ij)di(hg)nem(gh/jkj//ikJH'hg.) (;) * Mel(d)chí(d!gfg//hjh)se(fg)dech.(g.) (;) (h!jhj./klJ//G.hjI'HG.) (,) (h!jhj./klJ//G.hjI'HG.) (;) (h!jij//ikJH'hg//ig/hhg.) (::)",
     "latin": "Allelúia. ℣. Tu es sacérdos in aetérnum, secúndum órdinem Melchísedech.",
     "translation": "Alleluia. ℣. You are a priest for ever, according to the order of Melchisedech.",
-    "source": "Graduale Romanum (GregoBase #477)",
+    "source": "Graduale Romanum (GregoBase #477, Solesmes 1961, p. [4]); per Divinum Officium, Commune/C2.txt [Graduale].",
     "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "common-martyr-bishop-2",
+        "part": "alleluia",
+        "feastTitle": "St. Timothy, Bishop and Martyr",
+        "rank": "Duplex",
+        "dateMD": "1-24"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-martyr-bishop-2",
+        "part": "alleluia",
+        "feastTitle": "St. Simeon, Bishop and Martyr",
+        "rank": "Simplex",
+        "dateMD": "2-18"
+      },
       {
         "calendar": "modern",
         "feastKey": "common-confessor-bishop-paschal",
@@ -13336,7 +14032,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Tu es sacerdos quotes only the second half of Psalm 110:4. The full verse in the Clementine Vulgate opens with the divine oath, \"Juravit Dominus, et non pœnitebit eum\" (the Lord has sworn, and will not repent of it), before turning to the priesthood. The chant drops that oath entirely and begins where the verse pivots: \"Tu es sacerdos in æternum secundum ordinem Melchisedech.\" What the singer hears is the declaration of everlasting priesthood, shorn of its preamble.",
+      "text": "Tu es sacerdos quotes only the second half of Psalm 110:4. The full verse in the Clementine Vulgate opens with the divine oath, \"Juravit Dominus, et non pœnitebit eum\" (the Lord has sworn, and will not repent of it), before turning to the priesthood. The chant drops that oath entirely and focuses only on the eternal priesthood of today's bishop. What the singer hears is the declaration of everlasting priesthood, shorn of its preamble.",
       "source": "Ps. 110:4 (Vulgate numbering Ps. 109:4) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
@@ -13495,19 +14191,18 @@ window.CHANT_INDEX = {
     "usages": [
       {
         "calendar": "1962",
-        "feastKey": "common-martyr-3",
-        "part": "offertory",
-        "feastTitle": "St. Valentine, Priest and Martyr",
-        "rank": "Simplex",
-        "dateMD": "2-14"
-      },
-      {
-        "calendar": "1962",
         "feastKey": "matthew",
         "part": "offertory",
         "feastTitle": "St. Matthew, Apostle and Evangelist",
         "rank": "Duplex II classis",
         "dateMD": "9-21"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-martyr-3",
+        "part": "offertory",
+        "feastTitle": "Common of a Martyr (Laetabitur)",
+        "rank": ""
       },
       {
         "calendar": "modern",
@@ -13607,7 +14302,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Suscepimus Deus draws from Psalm 48, reversing the order of its verses: the respond sings verses 10 and 11, while the verse reaches back to verse 9. The psalm's verse 9 closes with the words \"Deus fundavit eam in æternum\" (God hath founded it for ever), but the chant drops that clause, ending instead with \"in monte sancto ejus.\" The end of verse 11 is likewise trimmed, setting aside \"justitia plena est dextera tua\" (thy right hand is full of justice) and leaving the praise of God's name as the final thought.",
+      "text": "Suscepimus Deus draws from Psalm 48, reversing the order of its verses: the respond sings verses 10 and 11, while the verse reaches back to verse 9. The psalm's verse 9 closes with the words \"Deus fundavit eam in æternum\" (God hath founded it for ever), but the chant drops that clause, ending instead with \"in monte sancto ejus.\" The end of verse 11 is likewise trimmed, setting aside \"justitia plena est dextera tua\" (thy right hand is full of justice).",
       "source": "Ps. 48:10-11, 9 (Vulgate numbering Ps. 47:10-11, 9) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
@@ -13689,25 +14384,9 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-virgin-martyr",
         "part": "introit",
-        "feastTitle": "St. Cecilia, Virgin and Martyr",
-        "rank": "Duplex",
-        "dateMD": "11-22"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin-martyr",
-        "part": "introit",
         "feastTitle": "St. Catherine of Alexandria, Virgin and Martyr",
         "rank": "Duplex",
         "dateMD": "11-25"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin-martyr",
-        "part": "introit",
-        "feastTitle": "St. Agatha, Virgin and Martyr",
-        "rank": "Duplex",
-        "dateMD": "2-5"
       },
       {
         "calendar": "modern",
@@ -13732,14 +14411,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Catherine of Alexandria, Virgin and Martyr",
         "rank": "Optional Memorial",
         "dateMD": "11-25"
-      },
-      {
-        "calendar": "modern",
-        "feastKey": "common-virgin-martyr",
-        "part": "introit",
-        "feastTitle": "St. Agatha, Virgin and Martyr",
-        "rank": "Memorial",
-        "dateMD": "2-5"
       }
     ],
     "commentary": {
@@ -13758,6 +14429,70 @@ window.CHANT_INDEX = {
     "translation": "The mouth of the just shall meditate wisdom, and his tongue shall speak judgment. ℣. The law of his God is in his heart: and his steps shall not be supplanted.",
     "source": "Graduale Romanum (GregoBase #511)",
     "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "gradual",
+        "feastTitle": "St. Peter Nolasco, Confessor",
+        "rank": "Duplex",
+        "dateMD": "1-28"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "gradual",
+        "feastTitle": "St. Peter of Alcantara, Confessor",
+        "rank": "Duplex",
+        "dateMD": "10-19"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "gradual",
+        "feastTitle": "St. Didacus, Confessor",
+        "rank": "Semiduplex",
+        "dateMD": "11-13"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "gradual",
+        "feastTitle": "St. Felix of Valois, Confessor",
+        "rank": "Duplex",
+        "dateMD": "11-20"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "gradual",
+        "feastTitle": "St. Francis of Paola, Confessor",
+        "rank": "Simplex",
+        "dateMD": "4-2"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "gradual",
+        "feastTitle": "St. Vincent de Paul, Confessor",
+        "rank": "Duplex",
+        "dateMD": "7-19"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "gradual",
+        "feastTitle": "St. Philip Benizi, Confessor",
+        "rank": "Duplex",
+        "dateMD": "8-23"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "gradual",
+        "feastTitle": "St. Nicholas of Tolentino, Confessor",
+        "rank": "Semiduplex",
+        "dateMD": "9-10"
+      },
       {
         "calendar": "modern",
         "feastKey": "common-confessor-2",
@@ -14076,6 +14811,39 @@ window.CHANT_INDEX = {
       "source": "Ps. 148:2 (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
+  "gb544": {
+    "id": "gb544",
+    "gregobaseId": "544",
+    "title": "Dispersit, dedit pauperibus",
+    "part": "introit",
+    "mode": "Introit · St. Lawrence, Deacon and Martyr · Mode III",
+    "gabc": "(c4) DIs(g)pér(gjHG'j)sit,(j.) *(,) de(jjj_h)dit(h_g) pau(hj~)pé(jv.jjj)ri(gh_G'_3FE'f)bus :(fe..) (:) ju(f)stí(ef!gvFE'fg'h)ti(g)a(g) e(ixg!jjh//fh/ig)jus(g.) (;) ma(ixhg/hiG'F)net(g) in(h) saé(h/jjj)cu(h)lum(gh~) saé(h)cu(h.f!gwhgh)li :(hg..) (:) cor(jv.jjj)nu(hg) e(hi)jus(g.h!iw!jvIH'ijgg/efe.) (;) ex(f)al(f)tá(ef'h)bi(h)tur(h!iwj) in(g) gló(ghG'E)ri(fgF'E)a.(e.) (::)",
+    "latin": "Dispérsit, dedit paupéribus : justítia ejus manet in saéculum saéculi : cornu ejus exaltábitur in glória.",
+    "translation": "He has distributed, he has given to the poor: his justice remains for ever and ever: his horn shall be exalted in glory.",
+    "source": "Graduale Romanum (GregoBase #544)",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "lawrence",
+        "part": "introit",
+        "feastTitle": "St. Lawrence, Deacon and Martyr",
+        "rank": "Duplex II classis",
+        "dateMD": "8-10"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "lawrence",
+        "part": "introit",
+        "feastTitle": "St. Lawrence, Deacon and Martyr",
+        "rank": "Feast",
+        "dateMD": "8-10"
+      }
+    ],
+    "commentary": {
+      "text": "This Introit comes from Psalm 112:9, \"He hath distributed, he hath given to the poor.\" The words fit St. Lawrence, the deacon who by tradition gave the Church's goods to the poor when he was ordered to hand them over to the Roman prefect. St. Paul quotes the same verse in the day's Epistle, 2 Corinthians 9.",
+      "source": "Ps. 112:9 (Vulgate numbering Ps. 111:9) (Douay-Rheims; Latin from the Clementine Vulgate)"
+    }
+  },
   "gb547": {
     "id": "gb547",
     "gregobaseId": "547",
@@ -14146,6 +14914,26 @@ window.CHANT_INDEX = {
       "text": "Venite post me draws its words from Matthew 4:19-20, but it adjusts them. The Vulgate's verse 20 reads \"relictis retibus secuti sunt eum,\" meaning they left their nets and followed him. The antiphon adds \"et navi\" (and ship) and replaces \"eum\" with \"Dominum,\" so that the disciples leave nets and ship and follow the Lord. Sung as the faithful come to receive, the antiphon makes that same call to them.",
       "source": "Matt. 4:19-20 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-11-30 (Missale Romanum formulary)"
     }
+  },
+  "gb553": {
+    "id": "gb553",
+    "gregobaseId": "553",
+    "title": "Benedictus Dominus Deus Israel",
+    "part": "gradual",
+    "mode": "Gradual · Mode VII",
+    "gabc": "(c3) BE(e)ne(e)dí(e/fgf)ctus(e/ffe.) (,) * Dó(ehhi)mi(f)nus(e[ll:1]d/effe.) (;) De(gghf)us(hi) Is(igh)ra(fhG'E)el,(ev.df/hg/hiffe/fe!hhf/hee[ll:1]d.0) (:) qui(ef) fa(de)cit(effefvfe/fhhfh.) (,) mi(ef)ra(e)bí(d!f'h)li(hi)a(igh) ma(fg~)gna(e.) (,) so(de/f_e/fhg___)lus(hig'hvF'E) (,) (ffe/ff//ef!hhhfhvvGF'hee[ll:1]d.0) (:) a(df) saé(f'!hi/kki)cu(ihhvG'E)lo.(f/hhh/ijhhe) (,) (hhjvIH'GE//f!gwh_g/ihh'hvF'Ef_gffe.) (::) ℣. Sus(eh)cí(hi)pi(ijIH')ant(ihhg~) mon(hi/hihi)tes(i_[hl:1]k_[hl:1]i_[hl:1]!jwk_[hl:1]jkvJIji..) (;) pa(i/jg/h_i//ji/jg/h_i)(,)(kkh/jijvHF'gwh!iv.giH'GE)(,)(f!hgh./fh//ghF'De.)(;)(i_[uh:l]jI'//Ef_e//f!gwh!iv.h!kki)(,)([oh:{]k_j/l_[oh:}]klvKI.//kjkvIH'iwj)cem(ijhivHGhg..) (:) pó(iji/kki/jil)pu(kj)lo(jlkk/iji.) (,) tu(ij//hk/jki/jji)o,(i.) (:) et(gh'i~) col(i/jg/h_i//ji/jg/h_i)(,)(kvvI'H)les(ig'hvF'E) (,) (f_egvF'ED'db.) *(;) ju(e)stí(e.f!gwh!ivH//E.fhe/fe)ti(de)am.(e.) (;) (ei/k.i!jwk_[hl:1]i/kkihhf//egFE.) (::)",
+    "latin": "Benedíctus Dóminus Deus Israel, qui facit mirabília magna solus a saéculo. ℣. Suscípiant montes pacem pópulo tuo, et colles justítiam.",
+    "translation": "Blessed be the Lord, the God of Israel, who alone does great wonders from of old. ℣. Let the mountains receive peace for your people, and the hills justice.",
+    "source": "Graduale Romanum (GregoBase #553)",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "epiph-1",
+        "part": "gradual",
+        "feastTitle": "Epiph 1",
+        "rank": ""
+      }
+    ]
   },
   "gb5536": {
     "id": "gb5536",
@@ -14287,7 +15075,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Video caelos apertos draws on Acts 7:55, where Stephen, full of the Holy Spirit, sees the glory of God and Jesus standing on the right hand of God and cries out his vision to the council. The chant compresses his words: where the Vulgate has him say \"Ecce video cælos apertos, et Filium hominis stantem a dextris Dei,\" the chant reads \"Video caelos apertos, et Jesum stantem a dextris virtutis Dei,\" substituting the name Jesus for \"the Son of man\" and adding \"virtutis\" (power) before Dei. The verses marked as the chant's source end at verse 56, the moment the crowd rushes upon him, so the alleluia holds Stephen at the instant of his vision, just before the stoning begins.",
+      "text": "Video caelos apertos draws on Acts 7:55, where Stephen, full of the Holy Spirit, sees the glory of God and Jesus standing on the right hand of God and cries out his vision to the council. The chant compresses his words. Where the Vulgate has him say \"Ecce video cælos apertos, et Filium hominis stantem a dextris Dei,\" the chant reads \"Video caelos apertos, et Jesum stantem a dextris virtutis Dei,\" substituting the name Jesus for \"the Son of man\" and adding \"virtutis\" (power) before Dei. The chant ends just before verse 56, when the crowd rushes upon him, so the alleluia holds Stephen at the instant of his vision.",
       "source": "Acts 7:55-56 (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
@@ -14383,11 +15171,11 @@ window.CHANT_INDEX = {
     "gregobaseId": "570",
     "title": "In omnem terram",
     "part": "offertory",
-    "mode": "Offertory · St. Andrew, Apostle · Mode II",
+    "mode": "Offertory · The Chair of St. Peter, Apostle · Mode II",
     "gabc": "(c4) IN(e!g'h) o(hiH'G)mnem(g.ggg//hihi) ter(ghE'D)(,)(de/ghg___//hi/k_[hl:1]i/j_kh)ram(h.) *(;) ex(jj)í(j_i)vit(jjj_h) so(hjjh)nus(h.) e(gh)ó(hjj'1jjh//kjjh/ig)rum :(g.) (:) et(jj) in(j) fi(kjjh)nes(h) or(g!jjj)bis(j) ter(hig)rae(e!geg.) (;) ver(deg)ba(e/ghg___//ikj'kvJ'IH) e(h)ó(h)rum.(h!iwjjvIHiih.0) (::)",
     "latin": "In omnem terram exívit sonus eórum : et in fines orbis terrae verba eórum.",
     "translation": "Their sound has gone forth into all the earth: and their words unto the ends of the world.",
-    "source": "Graduale Romanum (GregoBase #570)",
+    "source": "Graduale Romanum (GregoBase #570); assigned in Graduale Romanum 1974, pp. 548-550, sung at p. 435.",
     "usages": [
       {
         "calendar": "1962",
@@ -14412,6 +15200,14 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Andrew, Apostle",
         "rank": "Feast",
         "dateMD": "11-30"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "chair-peter",
+        "part": "offertory",
+        "feastTitle": "The Chair of St. Peter, Apostle",
+        "rank": "Feast",
+        "dateMD": "2-22"
       },
       {
         "calendar": "modern",
@@ -14578,8 +15374,8 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Dominabitur a mari joins the promise of dominion from sea to sea with the vision of kings adoring and nations serving. The paired Psalm verses set universal rule beside the Lord's vineyard whose branches cover the hills, giving the acclamation a wide image of his reign.",
-      "source": "Ps. 72:8; Ps. 79:11 (Vulgate numbering Ps. 71:8; Ps. 79:11) (Douay-Rheims; Latin from the Clementine Vulgate)"
+      "text": "Dominabitur a mari comes from Psalm 72, which gives God's anointed ruler a reign from sea to sea and from the river to the ends of the earth. In the verse all the kings of the earth adore him and all nations serve him. On the feast of Christ the King, the Church sings these words of Christ, whose kingship reaches over every earthly king.",
+      "source": "Ps. 72:8; Ps. 79:11 (Vulgate numbering Ps. 71:8; Ps. 79:11) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-10-DU (Missale Romanum formulary)"
     }
   },
   "gb585": {
@@ -14628,81 +15424,25 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-martyr-bishop",
         "part": "communion",
-        "feastTitle": "St. Marcellus, Pope and Martyr",
-        "rank": "Semiduplex",
-        "dateMD": "1-16"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "communion",
-        "feastTitle": "St. Callistus I, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "10-14"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "communion",
-        "feastTitle": "St. Evaristus, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "10-26"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "communion",
-        "feastTitle": "St. Martin I, Pope and Martyr",
-        "rank": "Semiduplex",
-        "dateMD": "11-12"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "communion",
-        "feastTitle": "St. Clement I, Pope and Martyr",
+        "feastTitle": "St. Polycarp, Bishop and Martyr",
         "rank": "Duplex",
-        "dateMD": "11-23"
+        "dateMD": "1-26"
       },
       {
         "calendar": "1962",
         "feastKey": "common-martyr-bishop",
         "part": "communion",
-        "feastTitle": "St. Anicetus, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "4-17"
+        "feastTitle": "St. Eusebius, Bishop and Martyr",
+        "rank": "Semiduplex",
+        "dateMD": "12-16"
       },
       {
         "calendar": "1962",
         "feastKey": "common-martyr-bishop",
         "part": "communion",
-        "feastTitle": "St. Felix I, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "5-30"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "communion",
-        "feastTitle": "St. Silverius, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "6-20"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "communion",
-        "feastTitle": "St. Pius I, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "7-11"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "communion",
-        "feastTitle": "St. Zephyrinus, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "8-26"
+        "feastTitle": "St. Blaise, Bishop and Martyr",
+        "rank": "Duplex",
+        "dateMD": "2-3"
       },
       {
         "calendar": "modern",
@@ -14744,8 +15484,41 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Mitte manum tuam draws on John 20:27, the verse in which Jesus invites Thomas to put his hand to the nail marks, but the antiphon reshapes what it borrows. Where the verse directs Thomas first to his finger and then to the wound in his side, the antiphon folds both gestures into one, directing the hand to the place of the nails, and the side is left aside. The day's Gospel runs from John 20:19 to 31, so those receiving Communion have already heard Thomas's demand in verse 25 and his confession in verse 28. The antiphon returns to the moment just before that confession, holding the congregation at the hinge of the story.",
+      "text": "Mitte manum tuam quotes John 20:27, but quietly reshapes it. The verse includes the finger, the side, and the seeing; the antiphon sets those aside and pairs \"mitte manum tuam\" with \"cognósce loca clavórum,\" a phrase closer to Thomas's own earlier words of doubt in verse 25, closing then with what verse 27 does supply: \"noli esse incrédulus, sed fidélis.\" The day's Epistle, from 1 John 5:4-10, has already proclaimed \"hæc est victória, quæ vincit mundum, fides nostra,\" and the antiphon's final call to faith echoes that theme across the whole Mass.",
       "source": "John 20:27 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pasc1-0 (Missale Romanum formulary)"
+    }
+  },
+  "gb590": {
+    "id": "gb590",
+    "gregobaseId": "590",
+    "title": "Te martyrum",
+    "part": "alleluia",
+    "mode": "Alleluia · Common of Several Martyrs · Mode V",
+    "gabc": "(c4) AL(cd)le(ef!ghhg)lú(gi/jhivH~G~){ia}.(g.) *(;) ij.(gh/ijh.1___jvIHG.f!hfg./egFE'DC.) (,) (cd!ef!ghhvGF'De[ll:1]ddc.) (::) ℣. Te(cd) Már(fe~)ty(fg)rum(gvFEDfg!hvhg.) (,) can(g/hhgfvED)di(dgF'E)dá(cdc___)tus(c.) (:) láu(g/hg!jv.ijhhvGEfg~)dat(g.) (,) ex(cd)ér(ef!ghhg)ci(gi/jhivHG)tus,(g.) (;) * Dó(gh/ijh.1___jvIHG)mi(f!hfg)ne.(egFE'DC.) (,) (cd!ef!ghhvGF'De[ll:1]ddc.) (::)",
+    "latin": "Allelúia. ℣. Te Mártyrum candidátus láudat exércitus, Dómine.",
+    "translation": "Alleluia. ℣. The white-robed army of Martyrs praises you, O Lord.",
+    "source": "Graduale Romanum (GregoBase #590, Solesmes 1961, p. [30]); per Divinum Officium, Commune/C3b.txt [Graduale].",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "common-several-martyrs-3",
+        "part": "alleluia",
+        "feastTitle": "Sts. Protus and Hyacinth, Martyrs",
+        "rank": "Simplex",
+        "dateMD": "9-11"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-several-martyrs-3",
+        "part": "alleluia",
+        "feastTitle": "St. Januarius, Bishop, and Companions, Martyrs",
+        "rank": "Semiduplex",
+        "dateMD": "9-19"
+      }
+    ],
+    "commentary": {
+      "text": "Te martyrum is a line from the Te Deum, the Latin hymn of thanksgiving, with \"Domine\" added at the end. \"Candidatus\" means dressed in white.",
+      "source": "Te Deum."
     }
   },
   "gb591": {
@@ -14993,30 +15766,6 @@ window.CHANT_INDEX = {
       "source": "Ps. 103:20, 1 (Vulgate numbering Ps. 102:20, 1) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
-  "gb613": {
-    "id": "gb613",
-    "gregobaseId": "613",
-    "title": "Omnes gentes quascumque",
-    "part": "communion",
-    "mode": "Communion · Mode I",
-    "gabc": "(c4) O(dfd)mnes(d/ffd/fffhvGF) gen(gff'f)tes(d/ffdev'1//fgddc.) (;) * quas(d)cúm(fdf)que(gfg) fe(g)cí(ixg_[oh:h]f/g/igh)sti,(h.) (,) vé(ixh.g!hwi)ni(h)ent,(h.) (:) et(h) ad(g_[oh:h]f)o(g)rá(ixg/igh)bunt(hgi//hihiggf.0) (;) co(hf/gh!jjh)ram(hghvGF) te,(g./h!jij) Dó(h_f)mi(gf)ne :(f_g//d!f'g) (,) (fh!jvGF'fd/ff/ge'/fgd'/e[ll:1]ddc.) (:) et(d) glo(fe)ri(fg)fi(f)cá(fe)bunt(cd) (,) no(fg/hg)men(h!jj/hjg) tu(fv.dge//f!gwhg)um.(ghffgvFE.) (,) (h_jHG'hvF'D//ff/!gffd.) (::) Quó(d)ni(d)am(dh) ma(h)gnus(hg) es(gh/jh/jggf) tu,(f.) (;) et(f) fá(hj)ci(j_i)ens(jjj) mi(h_g)ra(hg)bí(ixgv.fhg/hiGF.)(,)(hf/gh!jj/k!mmmvKJ'jvH'G)(,)(jkjjh)li(h)a :(hjh/jjjh..) (:) tu(f) es(ghg) De(ixghgh/!hg/!hv./!fh!ivGF'E//f!gwh'!iv)us(hg__) *(,) so(ixhiGF'h!jjvH'G)lus.(hghF'Efg..) (,) (d!ewf!gv.fhGF'ED'efd.1) (::)",
-    "latin": "Omnes gentes, quascúmque fecísti, vénient et adorábunt coram te, Dómine, et glorificábunt nomen tuum : quóniam magnus es tu et fáciens mirabília : tu es Deus solus, allelúja.",
-    "translation": "All the nations you have made shall come and worship before you, O Lord, and shall glorify your name: for you are great, and do wondrous things: you alone are God, alleluia.",
-    "source": "Graduale Romanum (GregoBase #613)",
-    "usages": [
-      {
-        "calendar": "1962",
-        "feastKey": "holy-name",
-        "part": "communion",
-        "feastTitle": "The Most Holy Name of Jesus",
-        "rank": "Feast"
-      }
-    ],
-    "commentary": {
-      "text": "Every nation comes before the Lord in worship and then confesses that God alone does wonderful things. Psalm 86's two consecutive verses give the Communion for the Holy Name its universal praise and alleluia.",
-      "source": "Ps. 86:9-10 (Vulgate numbering Ps. 85:9-10) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Nat2-0.txt [Officium heading]; Divinum Officium, Nat2-0 (Missale Romanum formulary)"
-    }
-  },
   "gb614": {
     "id": "gb614",
     "gregobaseId": "614",
@@ -15099,7 +15848,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Laetabitur justus draws its single verse from the close of a psalm movement about persecutors being overthrown. The two verses immediately before it in Psalm 64 describe the enemies of the just rendered powerless: their tongues made weak, every man afraid, onlookers declaring the works of God. The communion antiphon lifts only that final, resolved verse, so what the psalm presents as a conclusion to the defeat of persecutors becomes, at a martyr's Mass in Paschal Time, a statement of where the martyr now stands. The double alleluia is not in the psalm text and belongs to the Paschal Time form of the chant.",
+      "text": "Laetabitur justus takes only the final verse of Psalm 64. The verses before it describe persecutors whose own tongues fail them while onlookers are struck with fear and declare the works of God. The antiphon includes only that ending, so at a martyr's Mass it describes where the martyr now stands, rejoicing in the Lord. The double alleluia is added because it is Paschal Time.",
       "source": "Ps. 64:11 (Vulgate numbering Ps. 63:11) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
@@ -15204,7 +15953,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Improperium exspectavit cor meum takes Psalm 69:21's lament of a heart awaiting reproach and misery. It looks in vain for someone to grieve and comfort with the sufferer, as the verse says there was none.",
+      "text": "Improperium exspectavit cor meum is the lament of a heart. In Psalm 69 the sufferer's heart awaits reproach and misery, and he looks in vain for anyone to grieve with him or comfort him. On the feast of the Sacred Heart those words become Christ's own, the lament of a Heart that loves and finds no one to console it.",
       "source": "Ps. 69:21 (Vulgate numbering Ps. 68:21) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pent02-5.txt [Officium heading]; Divinum Officium, Pent02-5 (Missale Romanum formulary)"
     }
   },
@@ -15220,6 +15969,86 @@ window.CHANT_INDEX = {
     "source": "Graduale Romanum (GregoBase #629)",
     "usages": [
       {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "introit",
+        "feastTitle": "St. Teresa of Ávila, Virgin",
+        "rank": "Duplex",
+        "dateMD": "10-15"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "introit",
+        "feastTitle": "St. Gertrude, Virgin",
+        "rank": "Duplex",
+        "dateMD": "11-16"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "introit",
+        "feastTitle": "St. Scholastica, Virgin",
+        "rank": "Duplex",
+        "dateMD": "2-10"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "introit",
+        "feastTitle": "St. Catherine of Siena, Virgin",
+        "rank": "Duplex",
+        "dateMD": "4-30"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "introit",
+        "feastTitle": "St. Mary Magdalene de Pazzi, Virgin",
+        "rank": "Semiduplex",
+        "dateMD": "5-29"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "introit",
+        "feastTitle": "St. Angela Merici, Virgin",
+        "rank": "Duplex",
+        "dateMD": "6-1"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "introit",
+        "feastTitle": "St. Juliana Falconieri, Virgin",
+        "rank": "Duplex",
+        "dateMD": "6-19"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "introit",
+        "feastTitle": "St. Martha, Virgin",
+        "rank": "Duplex",
+        "dateMD": "7-29"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "introit",
+        "feastTitle": "St. Clare, Virgin",
+        "rank": "Duplex",
+        "dateMD": "8-12"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "introit",
+        "feastTitle": "St. Rose of Lima, Virgin",
+        "rank": "Duplex",
+        "dateMD": "8-30"
+      },
+      {
         "calendar": "modern",
         "feastKey": "baptism-lord",
         "part": "introit",
@@ -15230,8 +16059,9 @@ window.CHANT_INDEX = {
         "calendar": "modern",
         "feastKey": "common-virgin-not-martyr",
         "part": "introit",
-        "feastTitle": "Common of a Virgin (Dilexisti)",
-        "rank": ""
+        "feastTitle": "St. Scholastica, Virgin",
+        "rank": "Optional Memorial",
+        "dateMD": "2-10"
       }
     ],
     "commentary": {
@@ -15244,20 +16074,12 @@ window.CHANT_INDEX = {
     "gregobaseId": "630",
     "title": "Veritas mea",
     "part": "offertory",
-    "mode": "Offertory · Saint Joseph, Spouse of the Blessed Virgin Mary · Mode II",
+    "mode": "Offertory · St. Nicholas, Bishop · Mode II",
     "gabc": "(f4) VE(hh)ri(hiH'G)tas(ggh~) me(h!jjh/jjhgih)a,(h.) *(;) et(h!jjj) mi(h)se(g)ri(h)cór(h!iwj/kj)di(j)a(jkjji) me(h!iwj)a(jkjji) (,) cum(hg) i(h!iw!jvIH'i)pso :(hg..) (:) et(h) in(jhj') nó(j)mi(kvJH)ne(j_i) me(jijg)o(e!geg.) (;) ex(d)al(e)tá(gh)bi(hg)tur(h') cor(j)nu(jkjji) e(h!iwjij)jus.(ih..) (::)",
-    "latin": "Véritas mea, et misericórdia mea cum ipso : et in nómine meo exaltábitur cornu ejus.",
+    "latin": "Véritas mea et misericórdia mea cum ipso : et in nómine meo exaltábitur cornu ejus.",
     "translation": "My truth and my mercy shall be with him: and in my name shall his horn be exalted.",
-    "source": "Graduale Romanum (GregoBase #630)",
+    "source": "Graduale Romanum (GregoBase #630); assigned in Graduale Romanum 1974, p. 627, sung at p. 483.",
     "usages": [
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "offertory",
-        "feastTitle": "St. Peter Nolasco, Confessor",
-        "rank": "Duplex",
-        "dateMD": "1-28"
-      },
       {
         "calendar": "1962",
         "feastKey": "common-confessor",
@@ -15265,14 +16087,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Edward the Confessor, King",
         "rank": "Semiduplex",
         "dateMD": "10-13"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "offertory",
-        "feastTitle": "St. Peter of Alcantara, Confessor",
-        "rank": "Duplex",
-        "dateMD": "10-19"
       },
       {
         "calendar": "1962",
@@ -15289,22 +16103,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Andrew Avellino, Confessor",
         "rank": "Duplex",
         "dateMD": "11-10"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "offertory",
-        "feastTitle": "St. Didacus, Confessor",
-        "rank": "Semiduplex",
-        "dateMD": "11-13"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "offertory",
-        "feastTitle": "St. Felix of Valois, Confessor",
-        "rank": "Duplex",
-        "dateMD": "11-20"
       },
       {
         "calendar": "1962",
@@ -15334,14 +16132,6 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-confessor",
         "part": "offertory",
-        "feastTitle": "St. Francis of Paola, Confessor",
-        "rank": "Simplex",
-        "dateMD": "4-2"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "offertory",
         "feastTitle": "St. Vincent Ferrer, Confessor",
         "rank": "Duplex",
         "dateMD": "4-5"
@@ -15366,14 +16156,6 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-confessor",
         "part": "offertory",
-        "feastTitle": "St. Vincent de Paul, Confessor",
-        "rank": "Duplex",
-        "dateMD": "7-19"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "offertory",
         "feastTitle": "St. Hyacinth, Confessor",
         "rank": "Duplex",
         "dateMD": "8-17"
@@ -15385,14 +16167,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. John Eudes, Confessor",
         "rank": "Duplex",
         "dateMD": "8-19"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "offertory",
-        "feastTitle": "St. Philip Benizi, Confessor",
-        "rank": "Duplex",
-        "dateMD": "8-23"
       },
       {
         "calendar": "1962",
@@ -15412,11 +16186,19 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "1962",
-        "feastKey": "common-confessor",
+        "feastKey": "common-martyr-bishop-2",
         "part": "offertory",
-        "feastTitle": "St. Nicholas of Tolentino, Confessor",
-        "rank": "Semiduplex",
-        "dateMD": "9-10"
+        "feastTitle": "St. Timothy, Bishop and Martyr",
+        "rank": "Duplex",
+        "dateMD": "1-24"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-martyr-bishop-2",
+        "part": "offertory",
+        "feastTitle": "St. Simeon, Bishop and Martyr",
+        "rank": "Simplex",
+        "dateMD": "2-18"
       },
       {
         "calendar": "1962",
@@ -15425,6 +16207,22 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Joseph, Spouse of the Blessed Virgin Mary",
         "rank": "Duplex I classis",
         "dateMD": "3-19"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "martin-of-tours",
+        "part": "offertory",
+        "feastTitle": "St. Martin of Tours, Bishop and Confessor",
+        "rank": "Duplex",
+        "dateMD": "11-11"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "nicholas",
+        "part": "offertory",
+        "feastTitle": "St. Nicholas, Bishop and Confessor",
+        "rank": "Duplex",
+        "dateMD": "12-6"
       },
       {
         "calendar": "modern",
@@ -15497,6 +16295,14 @@ window.CHANT_INDEX = {
         "feastTitle": "Saint Joseph, Spouse of the Blessed Virgin Mary",
         "rank": "Solemnity",
         "dateMD": "3-19"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "nicholas",
+        "part": "offertory",
+        "feastTitle": "St. Nicholas, Bishop",
+        "rank": "Optional Memorial",
+        "dateMD": "12-6"
       }
     ],
     "commentary": {
@@ -15676,6 +16482,39 @@ window.CHANT_INDEX = {
       "source": "Ps. 147:12 (Vulgate numbering Ps. 147:1) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
+  "gb642": {
+    "id": "gb642",
+    "gregobaseId": "642",
+    "title": "Loquebar Domine",
+    "part": "alleluia",
+    "mode": "Alleluia · St. Agatha, Virgin and Martyr · Mode II",
+    "gabc": "(f3) AL(fe)le(c)lú(ef//e!hhhvGF'gwhf~){ia}.(f.) *(;) ij.(fg!hi/hijjh//jijIH'GF.) (,) (e!hhhvGF'gwhf.1) (::) ℣. Lo(f)qué(fvEC)bar,(ef) Dó(e.f!gwh)mi(hhhvGF)ne,(f.) (;) de(f) te(g)sti(h)mó(i)ni(hij)is(j_h//jijIH'GF.) tu(e.f!gwhf)is(f.) (;) in(f) con(g)spé(h)ctu(i) re(iv.hihh//fhGF'Ef.)(,)(fgh!iv.hihh//fhGF'Ef.)(,)(e!hhhvGF'gwhf)gum,(f.) (:) * et(f) non(f) con(fe)fun(c)dé(ef//e!hhhvGF'gwhf)bar.(f.) (;) (fg!hi/hijjh//jijIH'GF.) (,) (e!hhhvGF'gwhf.1) (::)",
+    "latin": "Allelúia. ℣. Loquébar, Dómine, de testimóniis tuis in conspéctu regum, et non confundébar.",
+    "translation": "Alleluia. ℣. I spoke, O Lord, of your testimonies before kings: and I was not ashamed.",
+    "source": "Graduale Romanum (GregoBase #642, Solesmes 1961, p. 437); assigned in Graduale Romanum 1974, pp. 545-546, sung at p. 528.",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "agatha",
+        "part": "alleluia",
+        "feastTitle": "St. Agatha, Virgin and Martyr",
+        "rank": "Duplex",
+        "dateMD": "2-5"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "agatha",
+        "part": "alleluia",
+        "feastTitle": "St. Agatha, Virgin and Martyr",
+        "rank": "Memorial",
+        "dateMD": "2-5"
+      }
+    ],
+    "commentary": {
+      "text": "Loquebar Domine sings one verse of Psalm 119, about speaking of God's law before kings without shame. The chant adds \"Domine,\" \"O Lord,\" which the psalm verse does not have. According to her legend, St. Agatha held to her faith before Quintianus, who had her tortured.",
+      "source": "Ps. 119:46 (Vulgate numbering Ps. 118:46) (Douay-Rheims; Latin from the Clementine Vulgate); Catholic Encyclopedia, \"St. Agatha.\""
+    }
+  },
   "gb644": {
     "id": "gb644",
     "gregobaseId": "644",
@@ -15724,14 +16563,6 @@ window.CHANT_INDEX = {
         "part": "offertory",
         "feastTitle": "The Most Holy Body and Blood of Christ (Corpus Christi)",
         "rank": "Solemnity"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor-bishop",
-        "part": "offertory",
-        "feastTitle": "St. Martin of Tours, Bishop and Confessor",
-        "rank": "Duplex",
-        "dateMD": "11-11"
       },
       {
         "calendar": "1962",
@@ -16031,6 +16862,31 @@ window.CHANT_INDEX = {
       "source": "Dan. 9:17, 18, 19 (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
+  "gb658": {
+    "id": "gb658",
+    "gregobaseId": "658",
+    "title": "Et si coram hominibus",
+    "part": "communion",
+    "mode": "Communion · Common of Several Martyrs · Mode I",
+    "gabc": "(c4) ET(d) si(d) co(fdf)ram(f) ho(f)mí(ghG'F)ni(gh)bus(h.) *(,) tor(h)mén(jhhg~)ta(h!jjk) pas(h)si(h_[oh:h]i_[oh:h]h_[oh:h]) sunt,(h.) (;) De(h)us(ghg) ten(fe~)tá(f!gwhg)vit(ge/f_e) e(de!fvED'e)os :(e[ll:1]d..) (:) tam(fe~)quam(f) au(ixgiH'G)rum(g.) in(fg) for(hj~)ná(jijh)ce(h.) (,) pro(h)bá(hv.fg'h)vit(hg/h_g) e(fg!hvGF'g)os,(gf..) (:) et(ixhi~) qua(ixhi)si(h) ho(hgge)lo(gh)cáu(fg~)sta(fef.) (,) ac(g)cé(ge)pit(gfgvFE) e(de!fvED'e)os.(e[ll:1]d..) (::)",
+    "latin": "Et si coram homínibus torménta passi sunt, Deus tentávit eos : tamquam aurum in fornáce probávit eos, et quasi holocáusta accépit eos.",
+    "translation": "And though in the sight of men they suffered torments, God has tried them: as gold in the furnace he has proved them, and as holocausts he has received them.",
+    "source": "Graduale Romanum (GregoBase #658, Solesmes 1961, p. [25]); per Divinum Officium, Commune/C3.txt [Communio].",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "common-several-martyrs-2",
+        "part": "communion",
+        "feastTitle": "Sts. Vincent and Anastasius, Martyrs",
+        "rank": "Semiduplex",
+        "dateMD": "1-22"
+      }
+    ],
+    "commentary": {
+      "text": "Et si coram hominibus takes one phrase from each of three verses in Wisdom 3, a chapter about the just who have died. It keeps the two images of verse 6, gold tested in a furnace and an offering burned whole.",
+      "source": "Wis. 3:4-6 (Douay-Rheims; Latin from the Clementine Vulgate)"
+    }
+  },
   "gb659": {
     "id": "gb659",
     "gregobaseId": "659",
@@ -16060,7 +16916,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Heinrich Isaac set this chant polyphonically for SATB voices, and the setting is documented in Laurence Feininger's Monumenta Polyphoniae Liturgicae Sanctae Ecclesiae Romanae. It belongs to the same tradition of setting the full cycle of Proper chants that produced Isaac's Choralis Constantinus.",
+      "text": "Heinrich Isaac set this chant for four voices, in the same tradition of composing the full cycle of Proper chants that produced his Choralis Constantinus. The setting is documented in Laurence Feininger's Monumenta Polyphoniae Liturgicae Sanctae Ecclesiae Romanae.",
       "source": "chantblog, \"St. John the Baptist, June 24: De Ventre Matris Meae\"; CPDL ChoralWiki, \"De ventre matris (Heinrich Isaac).\""
     }
   },
@@ -16069,12 +16925,52 @@ window.CHANT_INDEX = {
     "gregobaseId": "666",
     "title": "Tu es Petrus",
     "part": "communion",
-    "mode": "Communion · Sts. Peter and Paul, Apostles · Mode VI",
+    "mode": "Communion · The Chair of St. Peter, Apostle · Mode VI",
     "gabc": "(c4) TU(f) es(df) Pe(fgff)trus,(cdc.) *(;) et(d) su(ffg)per(f) hanc(f) pe(f_[oh:h]g_[oh:h]f_[oh:h])tram(f.) (;) ae(f)di(fg'h)fi(h_g)cá(g)bo(fgFD.1) (,) Ec(d)clé(ffg)si(f)am(fg/hg/h_g) me(fg!hvGF'g)am.(gf..) (::)",
     "latin": "Tu es Petrus, et super hanc petram aedificábo Ecclésiam meam.",
     "translation": "You are Peter, and upon this rock I will build my Church.",
-    "source": "Graduale Romanum (GregoBase #666)",
+    "source": "Graduale Romanum (GregoBase #666); assigned in Graduale Romanum 1974, pp. 548-550, sung at p. 550.",
     "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "chair-peter",
+        "part": "communion",
+        "feastTitle": "The Chair of St. Peter, Apostle",
+        "rank": "Duplex II classis",
+        "dateMD": "2-22"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "communion",
+        "feastTitle": "St. Marcellus, Pope and Martyr",
+        "rank": "Semiduplex",
+        "dateMD": "1-16"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "communion",
+        "feastTitle": "St. Callistus I, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "10-14"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "communion",
+        "feastTitle": "St. Evaristus, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "10-26"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "communion",
+        "feastTitle": "St. Martin I, Pope and Martyr",
+        "rank": "Semiduplex",
+        "dateMD": "11-12"
+      },
       {
         "calendar": "1962",
         "feastKey": "common-pope",
@@ -16087,9 +16983,49 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-pope",
         "part": "communion",
-        "feastTitle": "St. Anacletus, Pope and Martyr",
-        "rank": "Semiduplex",
-        "dateMD": "7-13"
+        "feastTitle": "St. Gregory the Great, Pope, Confessor and Doctor of the Church",
+        "rank": "Duplex",
+        "dateMD": "3-12"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "communion",
+        "feastTitle": "St. Anicetus, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "4-17"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "communion",
+        "feastTitle": "St. Felix I, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "5-30"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "communion",
+        "feastTitle": "St. Silverius, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "6-20"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "communion",
+        "feastTitle": "St. Pius I, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "7-11"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "communion",
+        "feastTitle": "St. Zephyrinus, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "8-26"
       },
       {
         "calendar": "1962",
@@ -16101,6 +17037,14 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "modern",
+        "feastKey": "chair-peter",
+        "part": "communion",
+        "feastTitle": "The Chair of St. Peter, Apostle",
+        "rank": "Feast",
+        "dateMD": "2-22"
+      },
+      {
+        "calendar": "modern",
         "feastKey": "peter-paul",
         "part": "communion",
         "feastTitle": "Sts. Peter and Paul, Apostles",
@@ -16109,7 +17053,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Tu es Petrus quotes only the opening clause of Matthew 16:18, stopping at \"I will build my Church.\" The verse continues, \"and the gates of hell shall not prevail against it,\" and the following verse adds the promise of the keys of the kingdom of heaven. Both are left aside. The Mass formulary for a pope appoints Matthew 16:13-19 as the Gospel of the day, so the congregation has just heard the full passage, including those omitted lines, before receiving Communion with these words alone on their lips.",
+      "text": "Tu es Petrus quotes only the opening clause of Matthew 16:18, stopping at \"I will build my Church.\" The verse continues, \"and the gates of hell shall not prevail against it,\" and the following verse adds the promise of the keys of the kingdom of heaven. The Mass formulary for a pope appoints Matthew 16:13-19 as the Gospel of the day, so the congregation has just heard the full passage before receiving Communion with these words alone on their lips.",
       "source": "Matt. 16:18 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C4b (Missale Romanum formulary)"
     }
   },
@@ -16131,6 +17075,70 @@ window.CHANT_INDEX = {
         "feastTitle": "Sts. Abdon and Sennen, Martyrs",
         "rank": "Simplex",
         "dateMD": "7-30"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "offertory",
+        "feastTitle": "St. Peter Nolasco, Confessor",
+        "rank": "Duplex",
+        "dateMD": "1-28"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "offertory",
+        "feastTitle": "St. Peter of Alcantara, Confessor",
+        "rank": "Duplex",
+        "dateMD": "10-19"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "offertory",
+        "feastTitle": "St. Didacus, Confessor",
+        "rank": "Semiduplex",
+        "dateMD": "11-13"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "offertory",
+        "feastTitle": "St. Felix of Valois, Confessor",
+        "rank": "Duplex",
+        "dateMD": "11-20"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "offertory",
+        "feastTitle": "St. Francis of Paola, Confessor",
+        "rank": "Simplex",
+        "dateMD": "4-2"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "offertory",
+        "feastTitle": "St. Vincent de Paul, Confessor",
+        "rank": "Duplex",
+        "dateMD": "7-19"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "offertory",
+        "feastTitle": "St. Philip Benizi, Confessor",
+        "rank": "Duplex",
+        "dateMD": "8-23"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "offertory",
+        "feastTitle": "St. Nicholas of Tolentino, Confessor",
+        "rank": "Semiduplex",
+        "dateMD": "9-10"
       },
       {
         "calendar": "modern",
@@ -16278,6 +17286,38 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-pope",
         "part": "introit",
+        "feastTitle": "St. Marcellus, Pope and Martyr",
+        "rank": "Semiduplex",
+        "dateMD": "1-16"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "introit",
+        "feastTitle": "St. Callistus I, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "10-14"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "introit",
+        "feastTitle": "St. Evaristus, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "10-26"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "introit",
+        "feastTitle": "St. Martin I, Pope and Martyr",
+        "rank": "Semiduplex",
+        "dateMD": "11-12"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "introit",
         "feastTitle": "St. Damasus I, Pope and Confessor",
         "rank": "Duplex",
         "dateMD": "12-11"
@@ -16286,9 +17326,49 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-pope",
         "part": "introit",
-        "feastTitle": "St. Anacletus, Pope and Martyr",
-        "rank": "Semiduplex",
-        "dateMD": "7-13"
+        "feastTitle": "St. Gregory the Great, Pope, Confessor and Doctor of the Church",
+        "rank": "Duplex",
+        "dateMD": "3-12"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "introit",
+        "feastTitle": "St. Anicetus, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "4-17"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "introit",
+        "feastTitle": "St. Felix I, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "5-30"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "introit",
+        "feastTitle": "St. Silverius, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "6-20"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "introit",
+        "feastTitle": "St. Pius I, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "7-11"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-pope",
+        "part": "introit",
+        "feastTitle": "St. Zephyrinus, Pope and Martyr",
+        "rank": "Simplex",
+        "dateMD": "8-26"
       }
     ],
     "commentary": {
@@ -16428,19 +17508,18 @@ window.CHANT_INDEX = {
     "usages": [
       {
         "calendar": "1962",
-        "feastKey": "common-martyr-3",
-        "part": "communion",
-        "feastTitle": "St. Valentine, Priest and Martyr",
-        "rank": "Simplex",
-        "dateMD": "2-14"
-      },
-      {
-        "calendar": "1962",
         "feastKey": "lawrence",
         "part": "communion",
         "feastTitle": "St. Lawrence, Deacon and Martyr",
         "rank": "Duplex II classis",
         "dateMD": "8-10"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-martyr-3",
+        "part": "communion",
+        "feastTitle": "Common of a Martyr (Laetabitur)",
+        "rank": ""
       },
       {
         "calendar": "modern",
@@ -16592,30 +17671,6 @@ window.CHANT_INDEX = {
     "source": "Graduale Romanum (GregoBase #699)",
     "usages": [
       {
-        "calendar": "1962",
-        "feastKey": "common-several-martyrs",
-        "part": "communion",
-        "feastTitle": "Sts. Vincent and Anastasius, Martyrs",
-        "rank": "Semiduplex",
-        "dateMD": "1-22"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-several-martyrs",
-        "part": "communion",
-        "feastTitle": "Sts. Protus and Hyacinth, Martyrs",
-        "rank": "Simplex",
-        "dateMD": "9-11"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-several-martyrs",
-        "part": "communion",
-        "feastTitle": "St. Januarius, Bishop, and Companions, Martyrs",
-        "rank": "Semiduplex",
-        "dateMD": "9-19"
-      },
-      {
         "calendar": "modern",
         "feastKey": "common-several-martyrs",
         "part": "communion",
@@ -16633,7 +17688,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Dico autem vobis quotes Luke 12:4 but reshapes it. The verse in Luke reads \"Ne terreamini ab his qui occidunt corpus, et post hæc non habent amplius quid faciant,\" be not afraid of those who kill the body, and after that have no more that they can do. The antiphon replaces \"who kill the body, and after that have no more that they can do\" with the single word \"persequúntur,\" who persecute you, dropping both the specific mention of killing and Luke's explanation of why such enemies need not be feared.",
+      "text": "Dico autem vobis quotes Luke 12:4 but reshapes it. The verse in Luke reads \"Ne terreamini ab his qui occidunt corpus, et post hæc non habent amplius quid faciant,\" be not afraid of those who kill the body, and after that have no more that they can do. The antiphon replaces \"who kill the body, and after that have no more that they can do\" with the single word \"persequúntur,\" who persecute you.",
       "source": "Luke 12:4 (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
@@ -16697,7 +17752,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Exiit sermo draws from two verses of John 21 in reverse order, taking verse 23 as its body and verse 19 as its versicle. The body quotes only the first half of verse 23, the rumor that spread among the disciples, and omits the corrective sentence that follows in scripture: \"Et non dixit ei Jesus: Non moritur, sed: Sic eum volo manere donec veniam.\" That correction is not lost to the worshipper, however, because it appears in full in the day's Gospel, John 21:19-24, sung immediately after the Gradual.",
+      "text": "Exiit sermo draws from two verses of John 21 in reverse order, taking verse 23 as its body and verse 19 as its versicle. The body quotes only the first half of verse 23, the rumor that spread among the disciples, and omits the corrective sentence that follows in scripture: \"Et non dixit ei Jesus: Non moritur, sed: Sic eum volo manere donec veniam.\" That correction is not lost to the worshipper, however, because it appears in full in the day's Gospel, which soon follows.",
       "source": "John 21:23, 19 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-12-27 (Missale Romanum formulary)"
     }
   },
@@ -16724,6 +17779,26 @@ window.CHANT_INDEX = {
       "text": "Videns Dominus flentes draws on John 11 but compresses twelve verses into a single unbroken sentence. The scripture moves from Jesus seeing Mary weep, through the exchange about the stone, through his prayer to the Father, and only then to his cry of Lazare, veni foras and the emergence from the tomb. The antiphon cuts all of that away and runs directly from the weeping to the call to the coming-forth, drawing grief and resurrection into one breath. It also names sisters where John at that point names only Mary as weeping, folding Martha, who appears later at the tomb, back into the opening scene.",
       "source": "Cf. John 11:33-44 (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
+  },
+  "gb705": {
+    "id": "gb705",
+    "gregobaseId": "705",
+    "title": "Fili quid fecisti",
+    "part": "communion",
+    "mode": "Communion · Mode I",
+    "gabc": "(c4) FI(fdf)li,(f.) *(,) quid(f) fe(fe)cí(gh)sti(h) no(hfg)bis(g) sic?(efd.1) (;) e(d!ff)go(d!ff) et(fd~) pa(fh)ter(g) tu(ixhihhg)us(g.) (,) do(g)lén(fefv_E~D~)tes(e_[oh:h][ll:1]d) quae(f)re(gh)bá(hgh)mus(f_[oh:h]g_[oh:h]f_[oh:h]) te.(f.) (:) Et(f) quid(ixhih) est(h) quod(g) me(ixhih) quae(g)re(f)bá(ff/g_[oh:h]f)tis?(f.) (;) ne(f)sci(h)e(g)bá(g!jj)tis(ixh_[oh:h]i_[oh:h]h._[oh:h]) (,) qui(f)a(f) in(gh) his(h) quae(g) Pa(gj)tris(jjj) me(g)i(g.h!iw!jvIH) sunt,(hgh.) (,) o(gh)pór(dg~)tet(g_[uh:l]h) me(fvED) es(d_[oh:h]e_[oh:h]d_[oh:h])se?(d.) (::)",
+    "latin": "Fili, quid fecísti nobis sic? ego et pater tuus doléntes quaerebámus te. Et quid est quod me quaerebátis? nesciebátis, quia in his quae Patris mei sunt, opórtet me esse?",
+    "translation": "Son, why have you done so to us? Your father and I have sought you sorrowing. And how is it that you sought me? Did you not know that I must be about my Father's business?",
+    "source": "Graduale Romanum (GregoBase #705)",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "epiph-1",
+        "part": "communion",
+        "feastTitle": "Epiph 1",
+        "rank": ""
+      }
+    ]
   },
   "gb706": {
     "id": "gb706",
@@ -16942,6 +18017,26 @@ window.CHANT_INDEX = {
       "source": "CPDL ChoralWiki, “Cibavit eos (William Byrd).”"
     }
   },
+  "gb718": {
+    "id": "gb718",
+    "gregobaseId": "718",
+    "title": "Jubilate Deo omnis terra",
+    "part": "offertory",
+    "mode": "Offertory · Mode V",
+    "gabc": "(c3) JU(d)bi(d)lá(gxfhF'Efge)te(d) De(ev.dedde)o(e.) *(;) o(gxgf~)mnis(ghggvE'De.) (,) ter(df'!hvjvIHgxfhg/!ge)(,)(gxgf/ghE'De_[oh:h][ll:1]d)ra :(d) (:) ju(d)bi(d)lá(fhh'1hhf//hihhvF'ED)(,)(fhF'EfhF'Efhhf//hjIH.)(,)(f!hhjvIH'ihh'hf)(,)(gxgvFEfvEDffe/ff//ef!hhf/hjIH'hf.)(,)(f/hhf/he)te(d) De(ev.dedde)o(e.) (;) o(gxf.g!hwi_[oh:h]h)mnis(gxghggvE'De.) (`) ter(gxdf'!hvjvIHfhgge/ggge)(,)(gxgf/ghE'De_[oh:h][ll:1]d)ra,(d.) (:) ser(d)ví(f!hfg)te(ef) Dó(hh/fig/hjI'HivHF)mi(f_[oh:h]g_[oh:h]f_[oh:h])no(f.) (;) in(f) lae(ehf//hjI'HivHF')tí(f)ti(f!gwh_f)a :(f.) (:) in(d)trá(f!hhhi)te(h.) (,) in(f) con(hhi)spé(hi)ctu(h) e(hjI'GhvGF'g)jus(gf..) (;) in(f) ex(f!gwh)sul(fe~)ta(f_e)ti(edf)ó(fhef)ne,(ef..) (;) qui(h_fivH'GE)a(ef) Dó(f!h'i)mi(ihhf)nus(fhE'De.) (;) i(de'f//e.f!gwh)pse(h_g./hg/hf) est(hghF'E) De(efE'D)us.(d.) (::)",
+    "latin": "Jubiláte Deo omnis terra : jubiláte Deo omnis terra, servíte Dómino in laetítia : intráte in conspéctu ejus in exsultatióne, quia Dóminus ipse est Deus.",
+    "translation": "Sing joyfully to God, all the earth: sing joyfully to God, all the earth, serve the Lord with gladness: come in before his presence with exceeding great joy, for the Lord he is God.",
+    "source": "Graduale Romanum (GregoBase #718)",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "epiph-1",
+        "part": "offertory",
+        "feastTitle": "Epiph 1",
+        "rank": ""
+      }
+    ]
+  },
   "gb72": {
     "id": "gb72",
     "gregobaseId": "72",
@@ -16985,86 +18080,6 @@ window.CHANT_INDEX = {
     "source": "Graduale Romanum (GregoBase #722)",
     "usages": [
       {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "offertory",
-        "feastTitle": "St. Teresa of Ávila, Virgin",
-        "rank": "Duplex",
-        "dateMD": "10-15"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "offertory",
-        "feastTitle": "St. Gertrude, Virgin",
-        "rank": "Duplex",
-        "dateMD": "11-16"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "offertory",
-        "feastTitle": "St. Scholastica, Virgin",
-        "rank": "Duplex",
-        "dateMD": "2-10"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "offertory",
-        "feastTitle": "St. Catherine of Siena, Virgin",
-        "rank": "Duplex",
-        "dateMD": "4-30"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "offertory",
-        "feastTitle": "St. Mary Magdalene de Pazzi, Virgin",
-        "rank": "Semiduplex",
-        "dateMD": "5-29"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "offertory",
-        "feastTitle": "St. Angela Merici, Virgin",
-        "rank": "Duplex",
-        "dateMD": "6-1"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "offertory",
-        "feastTitle": "St. Juliana Falconieri, Virgin",
-        "rank": "Duplex",
-        "dateMD": "6-19"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "offertory",
-        "feastTitle": "St. Martha, Virgin",
-        "rank": "Duplex",
-        "dateMD": "7-29"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "offertory",
-        "feastTitle": "St. Clare, Virgin",
-        "rank": "Duplex",
-        "dateMD": "8-12"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "offertory",
-        "feastTitle": "St. Rose of Lima, Virgin",
-        "rank": "Duplex",
-        "dateMD": "8-30"
-      },
-      {
         "calendar": "modern",
         "feastKey": "common-virgin",
         "part": "offertory",
@@ -17103,14 +18118,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Lucy, Virgin and Martyr",
         "rank": "Memorial",
         "dateMD": "12-13"
-      },
-      {
-        "calendar": "modern",
-        "feastKey": "common-virgin",
-        "part": "offertory",
-        "feastTitle": "St. Scholastica, Virgin",
-        "rank": "Optional Memorial",
-        "dateMD": "2-10"
       },
       {
         "calendar": "modern",
@@ -17173,25 +18180,9 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-confessor",
         "part": "alleluia",
-        "feastTitle": "St. Peter Nolasco, Confessor",
-        "rank": "Duplex",
-        "dateMD": "1-28"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "alleluia",
         "feastTitle": "St. Edward the Confessor, King",
         "rank": "Semiduplex",
         "dateMD": "10-13"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "alleluia",
-        "feastTitle": "St. Peter of Alcantara, Confessor",
-        "rank": "Duplex",
-        "dateMD": "10-19"
       },
       {
         "calendar": "1962",
@@ -17208,22 +18199,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Andrew Avellino, Confessor",
         "rank": "Duplex",
         "dateMD": "11-10"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "alleluia",
-        "feastTitle": "St. Didacus, Confessor",
-        "rank": "Semiduplex",
-        "dateMD": "11-13"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "alleluia",
-        "feastTitle": "St. Felix of Valois, Confessor",
-        "rank": "Duplex",
-        "dateMD": "11-20"
       },
       {
         "calendar": "1962",
@@ -17253,14 +18228,6 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-confessor",
         "part": "alleluia",
-        "feastTitle": "St. Francis of Paola, Confessor",
-        "rank": "Simplex",
-        "dateMD": "4-2"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "alleluia",
         "feastTitle": "St. Vincent Ferrer, Confessor",
         "rank": "Duplex",
         "dateMD": "4-5"
@@ -17285,14 +18252,6 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-confessor",
         "part": "alleluia",
-        "feastTitle": "St. Vincent de Paul, Confessor",
-        "rank": "Duplex",
-        "dateMD": "7-19"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "alleluia",
         "feastTitle": "St. Hyacinth, Confessor",
         "rank": "Duplex",
         "dateMD": "8-17"
@@ -17309,14 +18268,6 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-confessor",
         "part": "alleluia",
-        "feastTitle": "St. Philip Benizi, Confessor",
-        "rank": "Duplex",
-        "dateMD": "8-23"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "alleluia",
         "feastTitle": "St. Raymond Nonnatus, Confessor",
         "rank": "Duplex",
         "dateMD": "8-31"
@@ -17328,14 +18279,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. John Mary Vianney, Confessor",
         "rank": "Duplex",
         "dateMD": "8-9"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor",
-        "part": "alleluia",
-        "feastTitle": "St. Nicholas of Tolentino, Confessor",
-        "rank": "Semiduplex",
-        "dateMD": "9-10"
       },
       {
         "calendar": "modern",
@@ -17536,6 +18479,240 @@ window.CHANT_INDEX = {
     "commentary": {
       "text": "Dicit Dominus draws from three verses of Jeremiah 29, skipping verse 13 entirely and condensing each of the three it uses. Verse 11 in the Vulgate opens with the words \"Ego enim scio cogitationes quas ego cogito super vos,\" but the chant trims this to \"Ego cogito cogitationes pacis,\" dropping the \"I know\" and the closing promise of an end and patience. From verse 12, the phrase \"et ibitis: et orabitis me\" is cut, so the going and the praying fall away and only the hearing remains. Verse 14's long enumeration of nations and places from which God will gather the exiles is reduced to three words: \"de cunctis locis.\"",
       "source": "Jer. 29:11, 12, 14 (Douay-Rheims; Latin from the Clementine Vulgate)"
+    }
+  },
+  "gb737": {
+    "id": "gb737",
+    "gregobaseId": "737",
+    "title": "Salus autem justorum",
+    "part": "introit",
+    "mode": "Introit · Common of Several Martyrs · Mode I",
+    "gabc": "(c4) SA(h)lus(f') au(g)tem(d.) *() ju(dcd)stó(fd/fffg)rum(f.) (;) a(fh) Dó(jhhgjvIH)mi(h_[oh:h]i_[oh:h]h_[oh:h])no :(h.) (:) et(h) pro(j)té(jk)ctor(klk) e(j)ó(jkJH'i)rum(h) est(h.) (;) in(hf~) tém(gh)po(h)re(hghvGFD'ewf.) (,) tri(d!fff)bu(fd)la(fe)ti(fge/f_e)ó(de!fvED'e)nis.(e[ll:1]d..) (::)",
+    "latin": "Salus autem justórum a Dómino : et protéctor eórum est in témpore tribulatiónis.",
+    "translation": "But the salvation of the just is from the Lord: and he is their protector in the time of trouble.",
+    "source": "Graduale Romanum (GregoBase #737, Solesmes 1961, p. [28]); per Divinum Officium, Commune/C3b.txt [Introitus].",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "common-several-martyrs-3",
+        "part": "introit",
+        "feastTitle": "Sts. Protus and Hyacinth, Martyrs",
+        "rank": "Simplex",
+        "dateMD": "9-11"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-several-martyrs-3",
+        "part": "introit",
+        "feastTitle": "St. Januarius, Bishop, and Companions, Martyrs",
+        "rank": "Semiduplex",
+        "dateMD": "9-19"
+      }
+    ],
+    "commentary": {
+      "text": "Salus autem comes from the end of Psalm 37, which tells the just not to envy people who do wrong and prosper. The chant takes verse 39 almost unchanged, adding only the word \"est.\"",
+      "source": "Ps. 37:1, 39 (Vulgate numbering Ps. 36:1, 39) (Douay-Rheims; Latin from the Clementine Vulgate)"
+    }
+  },
+  "gb738": {
+    "id": "gb738",
+    "gregobaseId": "738",
+    "title": "Audi filia et vide",
+    "part": "tract",
+    "mode": "Tract · The Annunciation of the Lord · Mode II",
+    "gabc": "(f3) AU(f)di(efE'C) fí(efef)li(gf)a,(f.) *(,) et(ef/hgh) vi(ghG'F)de,(e!fwgf//ghghvGFgf..) (;) et(e) in(fe~)clí(eh)na(h) au(h)rem(hgg) tu(fe)am :(ef/gf/ggf/gh/iffe.) (:) qui(e)a(e) con(gh)cu(f)pí(f)vit(f_e/f!gwh'!iv) rex(hg/hiih.0) (;) spé(ef)ci(eh)em(g/hih) tu(hvGF')am.(f/ggf.0) (::) ℣. Vul(e)tum(f) tu(fh)um(hh//hhh) de(f)pre(f)ca(hg)bún(h)tur(f.) (,) o(f!hh//hhh)mnes(fe/ggf/gh/iffe.) (,) dí(gh'i)vi(hg)tes(fg) ple(f)bis :(fe/ggf/gh/iffe.) (:) fí(gh)li(f)ae(f) re(f_e/f!gwh'!iv)gum(hg/hiih.0) (;) in(ef) ho(ef)nó(eh)re(g/hih) tu(hvGF')o.(f/ggf.0) (::) ℣. Ad(fhg)du(h)cén(i_j_i_2/j_i/j_f)tur(f.) (,) re(h)gi(hi!jvIH'GhvGFgf..) (;) vír(f)gi(hg)nes(hf) post(f) e(f!hh//hhh)am :(fe/ggf/gh/iffe.) (:) pró(gh)xi(f)mae(f) e(f_e/f!gwh'!iv)jus(hg/hiih.0) (;) af(ef)fe(ef)rén(eh)tur(g/hih) ti(hvGF')bi.(f/ggf.0) (::) ℣. Ad(e)du(f)cén(hi)tur(f.) in(e) lae(f)tí(hi)ti(hghvGF'g)a(gf..) (;) et(f) ex(f)sul(hg~)ta(hf)ti(f)ó(f!hh//hhh)ne :(fe/ggf/gh/iffe.) (:) ad(gh~)du(f)cén(f_e/f!gwh'!iv)tur(kxhgi.jkiih.0) (;) in(h/ihhe) tem(fgf)plum(g.) *() re(i_[oh:h]hivHFg.)(,)(h!jijH'GF)gis.(fe/f!hh/ijI'Gh.) (,) (gh!jvIH'hvGFggf.0) (::)",
+    "latin": "Audi fília, et vide, et inclína aurem tuam : quia concupívit rex spéciem tuam. ℣. Vultum tuum deprecabúntur omnes dívites plebis : fíliae regum in honóre tuo. ℣. Adducéntur regi vírgines post eam : próximae ejus afferéntur tibi. ℣. Adducéntur in laetítia et exsultatióne : adducéntur in templum regis.",
+    "translation": "Hearken, O daughter, and see, and incline your ear: for the king has desired your beauty. ℣. All the rich among the people shall entreat your countenance: the daughters of kings are in your honor. ℣. After her shall virgins be brought to the king: her neighbors shall be brought to you. ℣. They shall be brought with gladness and rejoicing: they shall be brought into the temple of the king.",
+    "source": "Graduale Romanum (GregoBase #738, Solesmes 1961, p. [62]); assigned in Graduale Romanum 1974, p. 553, sung at p. 417.",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "annunciation",
+        "part": "tract",
+        "feastTitle": "The Annunciation of the Blessed Virgin Mary",
+        "rank": "Duplex I classis",
+        "dateMD": "3-25"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "tract",
+        "feastTitle": "St. Teresa of Ávila, Virgin",
+        "rank": "Duplex",
+        "dateMD": "10-15"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "tract",
+        "feastTitle": "St. Gertrude, Virgin",
+        "rank": "Duplex",
+        "dateMD": "11-16"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "tract",
+        "feastTitle": "St. Scholastica, Virgin",
+        "rank": "Duplex",
+        "dateMD": "2-10"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "tract",
+        "feastTitle": "St. Catherine of Siena, Virgin",
+        "rank": "Duplex",
+        "dateMD": "4-30"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "tract",
+        "feastTitle": "St. Mary Magdalene de Pazzi, Virgin",
+        "rank": "Semiduplex",
+        "dateMD": "5-29"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "tract",
+        "feastTitle": "St. Angela Merici, Virgin",
+        "rank": "Duplex",
+        "dateMD": "6-1"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "tract",
+        "feastTitle": "St. Juliana Falconieri, Virgin",
+        "rank": "Duplex",
+        "dateMD": "6-19"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "tract",
+        "feastTitle": "St. Martha, Virgin",
+        "rank": "Duplex",
+        "dateMD": "7-29"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "tract",
+        "feastTitle": "St. Clare, Virgin",
+        "rank": "Duplex",
+        "dateMD": "8-12"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "tract",
+        "feastTitle": "St. Rose of Lima, Virgin",
+        "rank": "Duplex",
+        "dateMD": "8-30"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "annunciation",
+        "part": "tract",
+        "feastTitle": "The Annunciation of the Lord",
+        "rank": "Solemnity",
+        "dateMD": "3-25"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-virgin",
+        "part": "tract",
+        "feastTitle": "St. Angela Merici, Virgin",
+        "rank": "Optional Memorial",
+        "dateMD": "1-27"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-virgin",
+        "part": "tract",
+        "feastTitle": "St. Thérèse of the Child Jesus, Virgin and Doctor of the Church",
+        "rank": "Optional Memorial",
+        "dateMD": "10-1"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-virgin",
+        "part": "tract",
+        "feastTitle": "St. Teresa of Jesus (Ávila), Virgin and Doctor of the Church",
+        "rank": "Optional Memorial",
+        "dateMD": "10-15"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-virgin",
+        "part": "tract",
+        "feastTitle": "St. Gertrude, Virgin",
+        "rank": "Optional Memorial",
+        "dateMD": "11-16"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-virgin",
+        "part": "tract",
+        "feastTitle": "St. Lucy, Virgin and Martyr",
+        "rank": "Memorial",
+        "dateMD": "12-13"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-virgin",
+        "part": "tract",
+        "feastTitle": "St. Catherine of Siena, Virgin and Doctor of the Church",
+        "rank": "Optional Memorial",
+        "dateMD": "4-29"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-virgin",
+        "part": "tract",
+        "feastTitle": "St. Mary Magdalene de Pazzi, Virgin",
+        "rank": "Optional Memorial",
+        "dateMD": "5-25"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-virgin",
+        "part": "tract",
+        "feastTitle": "Sts. Martha, Mary and Lazarus",
+        "rank": "Memorial",
+        "dateMD": "7-29"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-virgin",
+        "part": "tract",
+        "feastTitle": "St. Clare, Virgin",
+        "rank": "Memorial",
+        "dateMD": "8-11"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-virgin",
+        "part": "tract",
+        "feastTitle": "St. Rose of Lima, Virgin",
+        "rank": "Optional Memorial",
+        "dateMD": "8-23"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-virgin-not-martyr",
+        "part": "tract",
+        "feastTitle": "St. Scholastica, Virgin",
+        "rank": "Optional Memorial",
+        "dateMD": "2-10"
+      }
+    ],
+    "commentary": {
+      "text": "Audi filia takes its lines from the second half of Psalm 45, a wedding song for a king, but not in the psalm's order. The words about the daughters of kings come from verse 10 and are sung after the rich seek the bride's favor in verse 13.",
+      "source": "Ps. 45:2, 10-13, 15-16 (Vulgate numbering Ps. 44) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
   "gb742": {
@@ -17886,7 +19063,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Confitebuntur caeli draws a single verse from Psalm 89, set at a hinge between two movements in the psalm. The verses just before it speak of God's oath to establish David's seed and throne forever; the verses just after ask who in the clouds can be compared to the Lord, and call God great and terrible above all them that are about him. The chosen verse turns from that covenant faithfulness toward the assembly of saints who declare his wonders, and that turning gives it a natural fitness as the alleluia verse for a martyr's feast.",
+      "text": "Confitebuntur caeli takes a single verse from Psalm 89, which recalls God's covenant with David. The verses just before it promise that David's line and throne will last forever, and a verse soon after calls God \"glorified in the assembly of the saints.\" On a martyr's feast in Paschal Time, the saint being honored stands in that assembly.",
       "source": "Ps. 89:6 (Vulgate numbering Ps. 88:6) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
     }
   },
@@ -17902,12 +19079,11 @@ window.CHANT_INDEX = {
     "source": "Graduale Romanum (GregoBase #764)",
     "usages": [
       {
-        "calendar": "1962",
+        "calendar": "modern",
         "feastKey": "common-martyr-3",
         "part": "gradual",
-        "feastTitle": "St. Valentine, Priest and Martyr",
-        "rank": "Simplex",
-        "dateMD": "2-14"
+        "feastTitle": "Common of a Martyr (Laetabitur)",
+        "rank": ""
       }
     ],
     "commentary": {
@@ -17926,6 +19102,70 @@ window.CHANT_INDEX = {
     "translation": "Alleluia. ℣. Blessed is the man that fears the Lord: he shall delight exceedingly in his commandments.",
     "source": "Graduale Romanum (GregoBase #765)",
     "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "alleluia",
+        "feastTitle": "St. Peter Nolasco, Confessor",
+        "rank": "Duplex",
+        "dateMD": "1-28"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "alleluia",
+        "feastTitle": "St. Peter of Alcantara, Confessor",
+        "rank": "Duplex",
+        "dateMD": "10-19"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "alleluia",
+        "feastTitle": "St. Didacus, Confessor",
+        "rank": "Semiduplex",
+        "dateMD": "11-13"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "alleluia",
+        "feastTitle": "St. Felix of Valois, Confessor",
+        "rank": "Duplex",
+        "dateMD": "11-20"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "alleluia",
+        "feastTitle": "St. Francis of Paola, Confessor",
+        "rank": "Simplex",
+        "dateMD": "4-2"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "alleluia",
+        "feastTitle": "St. Vincent de Paul, Confessor",
+        "rank": "Duplex",
+        "dateMD": "7-19"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "alleluia",
+        "feastTitle": "St. Philip Benizi, Confessor",
+        "rank": "Duplex",
+        "dateMD": "8-23"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "alleluia",
+        "feastTitle": "St. Nicholas of Tolentino, Confessor",
+        "rank": "Semiduplex",
+        "dateMD": "9-10"
+      },
       {
         "calendar": "modern",
         "feastKey": "common-confessor-2",
@@ -17968,8 +19208,600 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "The opening word of this Introit gave the entire Mass for the Dead its common name, \"Requiem.\" That single word stands behind the whole polyphonic Requiem tradition, from Johannes Ockeghem's Requiem, the earliest to survive complete, through settings by Victoria, Mozart, Fauré, and Verdi. Even where a composer sets the later texts freely, the Mass itself is still named for this chant's first word.",
+      "text": "The opening word of this Introit gave the entire Mass for the Dead its common name, \"Requiem.\" That single word stands behind the whole polyphonic Requiem tradition, from Johannes Ockeghem's Requiem, the earliest to survive complete, through settings by Victoria, Mozart, Fauré, and Verdi.",
       "source": "See the Wikipedia “Requiem” overview article for the lineage from Ockeghem onward."
+    }
+  },
+  "gb7670": {
+    "id": "gb7670",
+    "gregobaseId": "7670",
+    "title": "Beatus vir qui timet",
+    "part": "tract",
+    "mode": "Tract · Saint Joseph, Spouse of the Blessed Virgin Mary · Mode VIII",
+    "gabc": "(c4) BE(g)á(g/hih)tus(g/hhg) vir,(g.) (,) * qui(gjj) ti(j_k)met(hvGF'ghhg.) (,) Dó(h!jij)mi(hj)num :(jjjkhhg/hg/jjh/jggf.0) (:) in(f!h'j) man(igh)dá(gfg)tis(gh/jij) (`) e(j.h!iwj)jus(jjjvIHivHGhg..) (;) cu(ixfh/ih/ig)pit(j.) ni(jv.ijg.ixjjvH'GhiGF.)(,)(iyh./jh/ig)mis.(g/hhg.) (::) ℣. Pot(g!hwi'!jv)ens(j) in(j) ter(j)ra(j) e(ij)rit(j.) (,) se(j)men(j) e(j_kJ'//Gh_g/h!iw!jvIHijh)jus :(hg..) (:) ge(f!h'j)ne(igh)rá(gf/gh)ti(g)o(g.) (`) re(gh/jij)ctó(j.h!iwj)rum(jjjvIHivHGhg..) (;) be(h_g/h!iwj)ne(ghG'F)di(f!h'j)cé(j)tur.(jijHG.ixjjvH'GhiGF.) (,) (iyh./jh/ig/hhg.) (::) ℣. Gló(g!hwi'!jv)ri(j)a(j) et(j) di(j)ví(ij)ti(j)ae(j.) (,) in(j) do(j)mo(j) e(j_kJ'//Gh_g/h!iw!jvIHijh)jus :(hg..) (:) et(f!h'j) ju(igh)stí(gf/gh)ti(g)a(gh/jij) (`) e(j.h!iwj)jus(jjjvIHivHGhg..) (;) ma(h_g/h!iwj)net(g_[uh:l]h) (,) * in(f) saé(f.0h!iw!jk)cu(j)lum(j) saé(j)cu(j)li.(jijHGg'g/hggfg.) (,) (jjjkvJ'IH'hg/hjI'HG'ghf.1) (,) (h!iw!jvIH'ihhg.) (::)",
+    "latin": "Beátus vir, qui timet Dóminum : in mandátis ejus cupit nimis. ℣. Potens in terra erit semen ejus : generátio rectórum benedicétur. ℣. Glória et divítiae in domo ejus : et justítia ejus manet in saéculum saéculi.",
+    "translation": "Blessed is the man who fears the Lord: he delights exceedingly in his commandments. ℣. His seed shall be mighty upon earth: the generation of the righteous shall be blessed. ℣. Glory and wealth shall be in his house: and his justice remains for ever and ever.",
+    "source": "Graduale Romanum (GregoBase #7670, Solesmes 1961, p. [8]); assigned in Graduale Romanum 1974, p. 552, sung at p. 481.",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor",
+        "part": "tract",
+        "feastTitle": "St. Edward the Confessor, King",
+        "rank": "Semiduplex",
+        "dateMD": "10-13"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor",
+        "part": "tract",
+        "feastTitle": "St. Bruno, Confessor",
+        "rank": "Duplex",
+        "dateMD": "10-6"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor",
+        "part": "tract",
+        "feastTitle": "St. Andrew Avellino, Confessor",
+        "rank": "Duplex",
+        "dateMD": "11-10"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor",
+        "part": "tract",
+        "feastTitle": "St. John of Matha, Confessor",
+        "rank": "Duplex",
+        "dateMD": "2-8"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor",
+        "part": "tract",
+        "feastTitle": "St. Casimir, Confessor",
+        "rank": "Semiduplex",
+        "dateMD": "3-4"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor",
+        "part": "tract",
+        "feastTitle": "St. John of God, Confessor",
+        "rank": "Duplex",
+        "dateMD": "3-8"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor",
+        "part": "tract",
+        "feastTitle": "St. Vincent Ferrer, Confessor",
+        "rank": "Duplex",
+        "dateMD": "4-5"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor",
+        "part": "tract",
+        "feastTitle": "St. Paschal Baylon, Confessor",
+        "rank": "Duplex",
+        "dateMD": "5-17"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor",
+        "part": "tract",
+        "feastTitle": "St. John Baptist de Rossi, Confessor",
+        "rank": "Duplex",
+        "dateMD": "5-23"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor",
+        "part": "tract",
+        "feastTitle": "St. Hyacinth, Confessor",
+        "rank": "Duplex",
+        "dateMD": "8-17"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor",
+        "part": "tract",
+        "feastTitle": "St. John Eudes, Confessor",
+        "rank": "Duplex",
+        "dateMD": "8-19"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor",
+        "part": "tract",
+        "feastTitle": "St. Raymond Nonnatus, Confessor",
+        "rank": "Duplex",
+        "dateMD": "8-31"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor",
+        "part": "tract",
+        "feastTitle": "St. John Mary Vianney, Confessor",
+        "rank": "Duplex",
+        "dateMD": "8-9"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "tract",
+        "feastTitle": "St. Peter Nolasco, Confessor",
+        "rank": "Duplex",
+        "dateMD": "1-28"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "tract",
+        "feastTitle": "St. Peter of Alcantara, Confessor",
+        "rank": "Duplex",
+        "dateMD": "10-19"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "tract",
+        "feastTitle": "St. Didacus, Confessor",
+        "rank": "Semiduplex",
+        "dateMD": "11-13"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "tract",
+        "feastTitle": "St. Felix of Valois, Confessor",
+        "rank": "Duplex",
+        "dateMD": "11-20"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "tract",
+        "feastTitle": "St. Francis of Paola, Confessor",
+        "rank": "Simplex",
+        "dateMD": "4-2"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "tract",
+        "feastTitle": "St. Vincent de Paul, Confessor",
+        "rank": "Duplex",
+        "dateMD": "7-19"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "tract",
+        "feastTitle": "St. Philip Benizi, Confessor",
+        "rank": "Duplex",
+        "dateMD": "8-23"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-2",
+        "part": "tract",
+        "feastTitle": "St. Nicholas of Tolentino, Confessor",
+        "rank": "Semiduplex",
+        "dateMD": "9-10"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-bishop",
+        "part": "tract",
+        "feastTitle": "St. Gregory Thaumaturgus, Bishop and Confessor",
+        "rank": "Duplex",
+        "dateMD": "11-17"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-bishop",
+        "part": "tract",
+        "feastTitle": "St. Andrew Corsini, Bishop and Confessor",
+        "rank": "Duplex",
+        "dateMD": "2-4"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-bishop",
+        "part": "tract",
+        "feastTitle": "St. Patrick, Bishop and Confessor",
+        "rank": "Duplex",
+        "dateMD": "3-17"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-bishop",
+        "part": "tract",
+        "feastTitle": "St. Antoninus, Bishop and Confessor",
+        "rank": "Duplex",
+        "dateMD": "5-10"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-bishop",
+        "part": "tract",
+        "feastTitle": "St. Ubaldus, Bishop and Confessor",
+        "rank": "Semiduplex",
+        "dateMD": "5-16"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-bishop",
+        "part": "tract",
+        "feastTitle": "St. Norbert, Bishop and Confessor",
+        "rank": "Duplex",
+        "dateMD": "6-6"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. Hilary, Bishop, Confessor and Doctor of the Church",
+        "rank": "Duplex",
+        "dateMD": "1-14"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. Francis de Sales, Bishop, Confessor and Doctor of the Church",
+        "rank": "Duplex",
+        "dateMD": "1-29"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. John of the Cross, Confessor and Doctor of the Church",
+        "rank": "Duplex",
+        "dateMD": "11-24"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. Ambrose, Bishop, Confessor and Doctor of the Church",
+        "rank": "Duplex",
+        "dateMD": "12-7"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. Cyril of Alexandria, Bishop, Confessor and Doctor of the Church",
+        "rank": "Duplex",
+        "dateMD": "2-9"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. Cyril of Jerusalem, Bishop, Confessor and Doctor of the Church",
+        "rank": "Duplex",
+        "dateMD": "3-18"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. Thomas Aquinas, Confessor and Doctor of the Church",
+        "rank": "Duplex",
+        "dateMD": "3-7"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. Anselm, Bishop, Confessor and Doctor of the Church",
+        "rank": "Duplex",
+        "dateMD": "4-21"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. Peter Canisius, Confessor and Doctor of the Church",
+        "rank": "Duplex",
+        "dateMD": "4-27"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. Isidore, Bishop, Confessor and Doctor of the Church",
+        "rank": "Duplex",
+        "dateMD": "4-4"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. Gregory Nazianzen, Bishop, Confessor and Doctor of the Church",
+        "rank": "Duplex",
+        "dateMD": "5-9"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. Anthony of Padua, Confessor and Doctor of the Church",
+        "rank": "Duplex",
+        "dateMD": "6-13"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. Ephraem, Confessor and Doctor of the Church",
+        "rank": "Duplex",
+        "dateMD": "6-18"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-martyr-bishop",
+        "part": "tract",
+        "feastTitle": "St. Polycarp, Bishop and Martyr",
+        "rank": "Duplex",
+        "dateMD": "1-26"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-martyr-bishop",
+        "part": "tract",
+        "feastTitle": "St. Eusebius, Bishop and Martyr",
+        "rank": "Semiduplex",
+        "dateMD": "12-16"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-martyr-bishop",
+        "part": "tract",
+        "feastTitle": "St. Blaise, Bishop and Martyr",
+        "rank": "Duplex",
+        "dateMD": "2-3"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "joseph",
+        "part": "tract",
+        "feastTitle": "St. Joseph, Spouse of the Blessed Virgin Mary",
+        "rank": "Duplex I classis",
+        "dateMD": "3-19"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor",
+        "part": "tract",
+        "feastTitle": "St. Francis of Assisi",
+        "rank": "Optional Memorial",
+        "dateMD": "10-4"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor",
+        "part": "tract",
+        "feastTitle": "St. Bruno, Priest",
+        "rank": "Optional Memorial",
+        "dateMD": "10-6"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor",
+        "part": "tract",
+        "feastTitle": "St. Casimir",
+        "rank": "Optional Memorial",
+        "dateMD": "3-4"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor",
+        "part": "tract",
+        "feastTitle": "St. John of God, Religious",
+        "rank": "Optional Memorial",
+        "dateMD": "3-8"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor",
+        "part": "tract",
+        "feastTitle": "St. Vincent Ferrer, Priest",
+        "rank": "Optional Memorial",
+        "dateMD": "4-5"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor",
+        "part": "tract",
+        "feastTitle": "St. Paschal Baylon, Religious",
+        "rank": "Optional Memorial",
+        "dateMD": "5-17"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor",
+        "part": "tract",
+        "feastTitle": "St. John Eudes, Priest",
+        "rank": "Optional Memorial",
+        "dateMD": "8-19"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor",
+        "part": "tract",
+        "feastTitle": "St. John Vianney, Priest",
+        "rank": "Memorial",
+        "dateMD": "8-4"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor-2",
+        "part": "tract",
+        "feastTitle": "St. Anthony, Abbot",
+        "rank": "Memorial",
+        "dateMD": "1-17"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor-bishop",
+        "part": "tract",
+        "feastTitle": "St. Martin of Tours, Bishop",
+        "rank": "Optional Memorial",
+        "dateMD": "11-11"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor-bishop",
+        "part": "tract",
+        "feastTitle": "Sts. Cyril and Methodius, Bishops",
+        "rank": "Optional Memorial",
+        "dateMD": "2-14"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor-bishop",
+        "part": "tract",
+        "feastTitle": "St. Patrick, Bishop",
+        "rank": "Optional Memorial",
+        "dateMD": "3-17"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor-bishop",
+        "part": "tract",
+        "feastTitle": "St. Norbert, Bishop",
+        "rank": "Optional Memorial",
+        "dateMD": "6-6"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. Hilary, Bishop and Doctor of the Church",
+        "rank": "Optional Memorial",
+        "dateMD": "1-14"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "Sts. Basil the Great and Gregory Nazianzen, Bishops and Doctors of the Church",
+        "rank": "Memorial",
+        "dateMD": "1-2"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. Francis de Sales, Bishop and Doctor of the Church",
+        "rank": "Optional Memorial",
+        "dateMD": "1-29"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. John of the Cross, Priest and Doctor of the Church",
+        "rank": "Memorial",
+        "dateMD": "12-14"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. Peter Canisius, Priest and Doctor of the Church",
+        "rank": "Optional Memorial",
+        "dateMD": "12-21"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. Ambrose, Bishop and Doctor of the Church",
+        "rank": "Optional Memorial",
+        "dateMD": "12-7"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. Cyril of Jerusalem, Bishop and Doctor of the Church",
+        "rank": "Optional Memorial",
+        "dateMD": "3-18"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. Anselm, Bishop and Doctor of the Church",
+        "rank": "Optional Memorial",
+        "dateMD": "4-21"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. Isidore, Bishop and Doctor of the Church",
+        "rank": "Optional Memorial",
+        "dateMD": "4-4"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. Anthony of Padua, Priest and Doctor of the Church",
+        "rank": "Optional Memorial",
+        "dateMD": "6-13"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. Cyril of Alexandria, Bishop and Doctor of the Church",
+        "rank": "Optional Memorial",
+        "dateMD": "6-27"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. Ephrem, Deacon and Doctor of the Church",
+        "rank": "Optional Memorial",
+        "dateMD": "6-9"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-confessor-doctor",
+        "part": "tract",
+        "feastTitle": "St. John Chrysostom, Bishop and Doctor of the Church",
+        "rank": "Optional Memorial",
+        "dateMD": "9-13"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "common-martyr-3",
+        "part": "tract",
+        "feastTitle": "Common of a Martyr (Laetabitur)",
+        "rank": ""
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "joseph",
+        "part": "tract",
+        "feastTitle": "Saint Joseph, Spouse of the Blessed Virgin Mary",
+        "rank": "Solemnity",
+        "dateMD": "3-19"
+      }
+    ],
+    "commentary": {
+      "text": "Beatus vir qui timet sings the first three verses of Psalm 112. The Vulgate psalm says that the man who fears the Lord \"volet nimis\" in his commandments, while the chant has \"cupit nimis.\" Both verbs describe wanting something greatly.",
+      "source": "Ps. 112:1-3 (Vulgate numbering Ps. 111:1-3) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
   "gb768": {
@@ -17977,12 +19809,20 @@ window.CHANT_INDEX = {
     "gregobaseId": "768",
     "title": "Afferentur post eam",
     "part": "offertory",
-    "mode": "Offertory · Common of a Virgin Martyr · Mode I",
+    "mode": "Offertory · St. Agatha, Virgin and Martyr · Mode I",
     "gabc": "(c4) AF(c)fe(d)rén(f)tur(fff/ded.) ()* re(fg)gi(fe/fggf.0) (;) vír(fgffe)gi(de!fvED'e)nes(e[ll:1]d..) (`) post(dg) e(gf)am :(f.) (:) pró(hf/gh!jjh)xi(g)mae(fggf) e(d!ew!fvED)jus(dc/ded.) (;) af(c)fe(d)rén(ffd//fgf/ge/fgd)tur(dV!cd~) ti(d)bi.(dc/d!fffc//fvED'ewfd.1) (::)",
-    "latin": "Afferéntur Regi Vírgines post eam : próximae ejus afferéntur tibi in laetítia et exsultatióne.",
-    "translation": "After her shall virgins be brought to the King: her neighbors shall be brought to you in gladness and rejoicing.",
-    "source": "Graduale Romanum (GregoBase #768)",
+    "latin": "Afferéntur regi vírgines post eam : próximae ejus afferéntur tibi.",
+    "translation": "After her shall virgins be brought to the king: her neighbors shall be brought to you.",
+    "source": "Graduale Romanum (GregoBase #768, Solesmes 1961, p. 437); assigned in Graduale Romanum 1974, pp. 545-546, sung at p. 505.",
     "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "agatha",
+        "part": "offertory",
+        "feastTitle": "St. Agatha, Virgin and Martyr",
+        "rank": "Duplex",
+        "dateMD": "2-5"
+      },
       {
         "calendar": "1962",
         "feastKey": "common-virgin-martyr",
@@ -17995,24 +19835,24 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-virgin-martyr",
         "part": "offertory",
-        "feastTitle": "St. Cecilia, Virgin and Martyr",
-        "rank": "Duplex",
-        "dateMD": "11-22"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin-martyr",
-        "part": "offertory",
         "feastTitle": "St. Catherine of Alexandria, Virgin and Martyr",
         "rank": "Duplex",
         "dateMD": "11-25"
       },
       {
         "calendar": "1962",
-        "feastKey": "common-virgin-martyr",
+        "feastKey": "lucy",
+        "part": "offertory",
+        "feastTitle": "St. Lucy, Virgin and Martyr",
+        "rank": "Semiduplex",
+        "dateMD": "12-13"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "agatha",
         "part": "offertory",
         "feastTitle": "St. Agatha, Virgin and Martyr",
-        "rank": "Duplex",
+        "rank": "Memorial",
         "dateMD": "2-5"
       },
       {
@@ -18030,14 +19870,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Catherine of Alexandria, Virgin and Martyr",
         "rank": "Optional Memorial",
         "dateMD": "11-25"
-      },
-      {
-        "calendar": "modern",
-        "feastKey": "common-virgin-martyr",
-        "part": "offertory",
-        "feastTitle": "St. Agatha, Virgin and Martyr",
-        "rank": "Memorial",
-        "dateMD": "2-5"
       }
     ],
     "commentary": {
@@ -18087,14 +19919,6 @@ window.CHANT_INDEX = {
     "translation": "A crown of gold upon his head, engraved with the seal of holiness, the glory of honor, and a work of might. ℣. For you have gone before him with blessings of sweetness: you have set upon his head a crown of precious stone.",
     "source": "Graduale Romanum (GregoBase #771)",
     "usages": [
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor-bishop",
-        "part": "gradual",
-        "feastTitle": "St. Martin of Tours, Bishop and Confessor",
-        "rank": "Duplex",
-        "dateMD": "11-11"
-      },
       {
         "calendar": "1962",
         "feastKey": "common-confessor-bishop",
@@ -18239,7 +20063,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Sitiéntes veníte ad aquas sets aside the Psalter that supplies nearly every other Ordinary-Time Sunday and instead borrows its invitation from the prophet Isaiah, whose vision of a renewed covenant closing the book's second half calls everyone who thirsts to the waters. The image is close enough to Christ's own words in John's Gospel, inviting anyone thirsty to come to him, that the two passages are commonly read as an echo of one another.",
+      "text": "Sitiéntes veníte ad aquas sets aside the Psalter that supplies nearly every other Ordinary-Time Sunday and instead borrows its invitation from the prophet Isaiah, who calls everyone who thirsts to the waters, even those with no money. In Year A the same passage is the first reading, and the Gospel that follows is the feeding of the five thousand, where the crowd is also fed without paying.",
       "source": "USCCB, Isaiah, chapter 55; New Advent Catholic Encyclopedia, \"Introit.\""
     }
   },
@@ -18293,14 +20117,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Cyril of Alexandria, Bishop, Confessor and Doctor of the Church",
         "rank": "Duplex",
         "dateMD": "2-9"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor-doctor",
-        "part": "offertory",
-        "feastTitle": "St. Gregory the Great, Pope, Confessor and Doctor of the Church",
-        "rank": "Duplex",
-        "dateMD": "3-12"
       },
       {
         "calendar": "1962",
@@ -18504,7 +20320,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Justus ut palma florebit draws on a single verse from Psalm 92, leaving the verse that immediately follows it unsung. That next verse reads, \"Plantati in domo Domini, in atriis domus Dei nostri florebunt\": those planted in the house of the Lord shall flourish in his courts. The chant stops just before the psalm names the place that makes the flourishing possible.",
+      "text": "Justus ut palma florebit draws on a single verse from Psalm 92, leaving the verse that immediately follows it unsung. That next verse reads, \"Plantati in domo Domini, in atriis domus Dei nostri florebunt\": those planted in the house of the Lord shall flourish in his courts.",
       "source": "Ps. 92:13 (Vulgate numbering Ps. 91:13) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
@@ -18523,85 +20339,29 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-martyr-bishop",
         "part": "offertory",
-        "feastTitle": "St. Marcellus, Pope and Martyr",
-        "rank": "Semiduplex",
-        "dateMD": "1-16"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "offertory",
-        "feastTitle": "St. Callistus I, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "10-14"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "offertory",
-        "feastTitle": "St. Evaristus, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "10-26"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "offertory",
-        "feastTitle": "St. Martin I, Pope and Martyr",
-        "rank": "Semiduplex",
-        "dateMD": "11-12"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "offertory",
-        "feastTitle": "St. Clement I, Pope and Martyr",
+        "feastTitle": "St. Polycarp, Bishop and Martyr",
         "rank": "Duplex",
-        "dateMD": "11-23"
+        "dateMD": "1-26"
       },
       {
         "calendar": "1962",
         "feastKey": "common-martyr-bishop",
         "part": "offertory",
-        "feastTitle": "St. Anicetus, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "4-17"
+        "feastTitle": "St. Eusebius, Bishop and Martyr",
+        "rank": "Semiduplex",
+        "dateMD": "12-16"
       },
       {
         "calendar": "1962",
         "feastKey": "common-martyr-bishop",
         "part": "offertory",
-        "feastTitle": "St. Felix I, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "5-30"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "offertory",
-        "feastTitle": "St. Silverius, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "6-20"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "offertory",
-        "feastTitle": "St. Pius I, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "7-11"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-bishop",
-        "part": "offertory",
-        "feastTitle": "St. Zephyrinus, Pope and Martyr",
-        "rank": "Simplex",
-        "dateMD": "8-26"
+        "feastTitle": "St. Blaise, Bishop and Martyr",
+        "rank": "Duplex",
+        "dateMD": "2-3"
       }
     ],
     "commentary": {
-      "text": "Psalm 89 calls David God's servant and names the holy oil of his anointing. The Common of a Martyr Bishop Offertory continues with God's helping hand and strengthening arm, placing the Psalm's promise beside the bishop's witness.",
+      "text": "In Psalm 89 God says that he has found David his servant and anointed him with holy oil, and he promises that his hand will help him and his arm will strengthen him. A bishop is also anointed with holy oil at his consecration, and the promised strength fits a bishop who held firm through martyrdom.",
       "source": "Ps. 89:21-22 (Vulgate numbering Ps. 88:21-22) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry); Divinum Officium, Commune/C2b (Missale Romanum formulary)"
     }
   },
@@ -18665,7 +20425,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Exiit sermo takes its text from John 21:23, the verse where a saying circulating among the early disciples is carefully corrected. The community had understood Jesus to mean that John would not die, but the verse insists Jesus said no such thing: \"So I will have him to remain till I come\" was not a promise of immortality. This same passage, John 21:19-24, is the Gospel read at this Mass, so the communion draws the congregation back to a word they have just heard, with its quiet insistence on what Jesus did and did not say.",
+      "text": "Exiit sermo takes its text from John 21:23, the verse where a saying circulating among the early disciples is carefully corrected. The community had understood Jesus to mean that John would not die, but the verse insists Jesus said no such thing: \"So I will have him to remain till I come\" was not a promise of immortality.",
       "source": "John 21:23 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Sancti-12-27 (Missale Romanum formulary)"
     }
   },
@@ -18960,6 +20720,30 @@ window.CHANT_INDEX = {
       "source": "Ps. 45:8 (Vulgate numbering Ps. 44:8) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C6 (Missale Romanum formulary)"
     }
   },
+  "gb8": {
+    "id": "gb8",
+    "gregobaseId": "8",
+    "title": "Omnes gentes quascumque",
+    "part": "communion",
+    "mode": "Communion · Mode VIII",
+    "gabc": "(c4) O(fg'h)mnes(g) gen(gh)tes(g.) (,) * quas(g)cúm(fg~)que(g) fe(g)cí(ggfg)sti,(d.) (,) vé(d/gfg)ni(ge/fd)ent,(d.) (;) et(gfg) ad(f)o(fghjij)rá(jh/ig)bunt(g.) (,) co(j)ram(jjj) te(ih) Dó(ij'k)mi(ji)ne,(g.) (:) et(g) glo(g)ri(gh)fi(g)cá(gh/ji)bunt(ih/jkj) no(h)men(h) tu(ixh_givHF)um :(f.) (:) quó(gh)ni(g)am(g) ma(g.h!iwjjk)gnus(j) es(hg) tu,(g.) (;) et(gf~) fá(fg'1fg)ci(d)ens(d.) mi(f)ra(ef'g)bí(ge/fd)li(cd)a :(d.) (:) tu(gfg) es(ghggf.0) De(fh/jg)us(gf) so(fh/jh/ig)lus,(g.) (;) al(g)le(g)lú(g.f!gwh_g){ia}.(g.) (::)",
+    "latin": "Omnes gentes, quascúmque fecísti, vénient, et adorábunt coram te, Dómine, et glorificábunt nomen tuum : quóniam magnus es tu, et fáciens mirabília : tu es Deus solus, allelúia.",
+    "translation": "All the nations you have made shall come and worship before you, O Lord, and shall glorify your name: for you are great, and do wondrous things: you alone are God, alleluia.",
+    "source": "Graduale Romanum (GregoBase #8)",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "holy-name",
+        "part": "communion",
+        "feastTitle": "The Most Holy Name of Jesus",
+        "rank": "Feast"
+      }
+    ],
+    "commentary": {
+      "text": "Every nation comes before the Lord in worship and then confesses that God alone does wonderful things. Psalm 86's two consecutive verses give the Communion for the Holy Name its universal praise and alleluia.",
+      "source": "Ps. 86:9-10 (Vulgate numbering Ps. 85:9-10) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Nat2-0.txt [Officium heading]; Divinum Officium, Nat2-0 (Missale Romanum formulary)"
+    }
+  },
   "gb800": {
     "id": "gb800",
     "gregobaseId": "800",
@@ -18980,7 +20764,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Sancti tui florebunt draws its imagery from Osee 14:6-7, though it reshapes what it finds there. In Osee, the words are addressed to Israel as a people, promising that Israel shall spring as the lily and carry the smell of Lebanon. The chant redirects the same images to the martyrs, placing \"your saints\" where Israel stood, and changes the fragrance as well, replacing the smell of Lebanon with the odor of balsam, carried before the Lord.",
+      "text": "Sancti tui florebunt draws its imagery from Osee 14:6-7, though it reshapes what it finds there. In Osee, the words are addressed to Israel as a people, promising that Israel shall spring as the lily and carry the smell of Lebanon. The chant redirects the same images to the martyrs, replacing Israel with \"your saints\" and the smell of Lebanon with the odor of balsam.",
       "source": "Cf. Osee 14:6-7 (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
@@ -19014,6 +20798,26 @@ window.CHANT_INDEX = {
       "text": "Psalm 7 moves through a protestation of innocence, a call for divine judgment over enemies, and a vow of thanksgiving across eighteen verses in all. This Alleluia takes only verse 2, the psalm's opening cry of trust and appeal, leaving everything that follows unsung. Around 530, St. Benedict of Nursia assigned the whole psalm to the Tuesday office of Prime, making it the first of three psalms for that hour, a practice still observed in a number of monasteries.",
       "source": "Ps. 7:2 (Douay-Rheims; Latin from the Clementine Vulgate); Wikipedia, \"Psalm 7\" (rev. 1373246561)"
     }
+  },
+  "gb802": {
+    "id": "gb802",
+    "gregobaseId": "802",
+    "title": "Jubilate Deo omnis terra",
+    "part": "alleluia",
+    "mode": "Alleluia · Mode III",
+    "gabc": "(c4) AL(eef)le(dg)lú(g_[oh:h]i_[oh:h]h_[oh:h]!iwj){ia}.(ijh___/igge.) *(,) ij.(gvgfgjvIG'FEf_gffe.) (::) ℣. Ju(g)bi(g)lá(gi)te(i) De(i.h!iwji)o(iv.hihhg.) (;) o(jv.jjj/gh~)mnis(h') ter(i/jkH'Gi!kjk)ra :(ji..) (:) ser(g)ví(g!jj)te(h!jj) Dó(ghf___/gf/!f'fd)(,)(fhG'Fghg)mi(egff)no(fe..) *(;) in(eef) lae(dg)tí(gj)ti(i/jkH'Gj)a.(i.) (,) (g.h!iwjij//ijihihghGE.) (,) (gvgfgjvIG'FEf_gffe.) (::)",
+    "latin": "Allelúia. ℣. Jubiláte Deo omnis terra : servíte Dómino in laetítia.",
+    "translation": "Alleluia. ℣. Sing joyfully to God, all the earth: serve the Lord with gladness.",
+    "source": "Graduale Romanum (GregoBase #802)",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "epiph-1",
+        "part": "alleluia",
+        "feastTitle": "Epiph 1",
+        "rank": ""
+      }
+    ]
   },
   "gb803": {
     "id": "gb803",
@@ -19168,7 +20972,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Jesus tells his disciples that in a little while they will not see him, and then in another little while they will see him because he goes to the Father. The Communion after Easter repeats his words with alleluias.",
+      "text": "Jesus tells his disciples that in a little while they will not see him, and then in another little while they will see him, because he goes to the Father. In these weeks after Easter his words look ahead to the Ascension. They also fit Communion, when the faithful no longer see the Lord once they have received him but are joined to him.",
       "source": "John 16:16 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pasc3-0.txt [Officium heading]; Divinum Officium, Pasc3-0 (Missale Romanum formulary)"
     }
   },
@@ -19208,12 +21012,28 @@ window.CHANT_INDEX = {
     "gregobaseId": "8201",
     "title": "Inveni David servum meum",
     "part": "gradual",
-    "mode": "Gradual · St. Josaphat, Bishop and Martyr · Mode I",
+    "mode": "Gradual · St. Nicholas, Bishop · Mode I",
     "gabc": "(c4) IN(d_c~)vé(d_eD'Cde)ni(d.) *(,) Da(ff)vid(f_g) ser(ghggf~)vum(fg) me(dfe/f.d!ew!fvE'DC)um,(ddc.) (:) ó(f!gwhgh')le(jhhg)o(g_[uh:l]h) san(hjh/jjj)cto(ih..) (;) un(gh)xi(fg) e(fvED)um :(d.0/[-0.5]ef'!gvF'ED.fgf'gvF'ED.) (:) ma(c_[oh:h])nus(d) e(dhhgh)nim(jh/jjjvIH'jggf.0) (`) me(hfhGF//h_f/gh!iw!jvIH)a(h_[oh:h]i_[oh:h]h._[oh:h]) (;) au(hk)xi(j)li(ij)á(h!iwj)bi(g)tur(fgF'E) (,) e(ggfg'jvH'GFg_[oh:h]f)i,(f.) (:) et(f) brá(ixfh!ivHG)chi(hg)um(g.) me(ghF'Efg!hvhg)um(g.) (;) con(gh)for(h_g~)tá(h)bit(g_[oh:h]f) e(g_[oh:h]dfv.ff!gwh)um.(h_g//ef'!gvF'ED'ewfd.1) (::) ℣. Ni(dh)hil(h) pro(g)fí(gh/jhi)ci(gv.fh!jvHG'h)et(h./jjh/jjgjvvh_[oh:h]i_[oh:h]h._[oh:h]) (;) in(h)i(h)mí(jh/jjh/jj)cus(kjjvIH'jggf.0) (;) in(fh) e(j_0kvJH'jvGF'//hghhghv.)(,)(k_[uh:l]lJ'IH)o,(ixhihih'ivHG'gfg.) (:) et(fh) fí(h!jj/k_[oh:h]j/k_[oh:h]jkvJH')li(h)us(h.) (`) in(h)i(f')qui(h)tá(jv.ijh.1fh!jjh.)(,)(ixfg!ivHG.ef!hvGF'Dfv.)(,)(e!gwhgh)tis(ixhf/higff/ded.) (:) non(dfED'fvED.//de!fg/hjIH'hgh.) (,) (ixfh!ivGF'E/!/!fg!hvhgh) no(g)cé(g)bit(gh) *(,) e(ixjhiGF'h!jjvH'G)i.(hghF'Efg..) (,) (d!ewf!gv.fhGF'ED'ewfd.1) (::)",
-    "latin": "Invéni David servum meum, óleo sancto meo unxi eum : manus enim mea auxiliábitur ei, et bráchium meum confortábit eum. ℣. Nihil profíciet inimícus in eo, et fílius iniquitátis non nocébit ei.",
-    "translation": "I have found David my servant: with my holy oil I have anointed him: for my hand shall help him, and my arm shall strengthen him. ℣. The enemy shall have no advantage over him: nor the son of iniquity hurt him.",
-    "source": "Graduale Romanum (GregoBase #8201, Solesmes 1961) — matches the 1962 Graduale edition; per Sancti/11-14.txt's own [Graduale] block (Ps 88:21-23).",
+    "latin": "Invéni David servum meum, óleo sancto unxi eum : manus enim mea auxiliábitur ei, et bráchium meum confortábit eum. ℣. Nihil profíciet inimícus in eo, et fílius iniquitátis non nocébit ei.",
+    "translation": "I have found David my servant, with holy oil I have anointed him: for my hand shall help him, and my arm shall strengthen him. ℣. The enemy shall have no advantage over him: nor shall the son of iniquity hurt him.",
+    "source": "Graduale Romanum (GregoBase #8201); assigned in Graduale Romanum 1974, p. 627, sung at p. 445.",
     "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "common-martyr-bishop-2",
+        "part": "gradual",
+        "feastTitle": "St. Timothy, Bishop and Martyr",
+        "rank": "Duplex",
+        "dateMD": "1-24"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-martyr-bishop-2",
+        "part": "gradual",
+        "feastTitle": "St. Simeon, Bishop and Martyr",
+        "rank": "Simplex",
+        "dateMD": "2-18"
+      },
       {
         "calendar": "1962",
         "feastKey": "josaphat",
@@ -19221,11 +21041,52 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Josaphat, Bishop and Martyr",
         "rank": "Duplex",
         "dateMD": "11-14"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "nicholas",
+        "part": "gradual",
+        "feastTitle": "St. Nicholas, Bishop and Confessor",
+        "rank": "Duplex",
+        "dateMD": "12-6"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "nicholas",
+        "part": "gradual",
+        "feastTitle": "St. Nicholas, Bishop",
+        "rank": "Optional Memorial",
+        "dateMD": "12-6"
       }
     ],
     "commentary": {
       "text": "Inveni David draws on Psalm 89, beginning at verse 21 where God declares he has found and anointed David. The two preceding verses, which the gradual omits, supply the frame, with God saying he has laid help upon one that is mighty and exalted one chosen out of his people. Sung at the feast of a bishop and martyr, the gradual's assurance that no enemy shall prevail over the anointed one leads directly into the day's Gospel, where Christ calls his disciples to take up the cross and lose their lives for his sake, as recorded in Matthew 16:24-27.",
       "source": "Ps. 89:21-23 (Vulgate numbering Ps. 88:21-23) (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Commune/C2b (Missale Romanum formulary)"
+    }
+  },
+  "gb8252": {
+    "id": "gb8252",
+    "gregobaseId": "8252",
+    "title": "Rogavi pro te",
+    "part": "alleluia",
+    "mode": "Alleluia · The Chair of St. Peter, Apostle · Mode I",
+    "gabc": "(c4) AL(cd~)le(de/ge/feed)lú(eg//fhgefdc!ee){ia}.(d.) *(;) ij.(ixhh/gihghggvF'ED.) (,) (cd/ede//g_[uh:l]hfefg.) (,) (hvGF'EdfED.c/efd.1) (::) ℣. Ro(dh)gá(ixh_g/hi'HG'h)vi(f_e) pro(ef) te,(gvFE) Pe(de)tre,(e.) (;) ut(eg!hv_GF) non(edd) de(c)fí(ef/gf)ci(ed)at(cd) (,) fi(d)des(cd) tu(deed)a :(d.) (:) et(cd) tu(d) a(ef)li(gh)quán(egFE'ed~)do(d.) (,) con(hhghvGF'gvF'ED.ef!gh)vér(egFE'ed~)sus,(d.) (;) con(dede)fír(ixce!gh/igh./egF'ED.)(,)(ixce!gh/igh./egF'ED'dc/ef)ma(ed..) (;) * fra(cd)tres(de/ge/feed) tu(eg//fhgefdc!ee)os.(d.) (;) (ixhh/gihghggvF'ED.) (,) (cd/ede//g_[uh:l]hfefg.) (,) (hvGF'EdfED.c/efd.1) (::)",
+    "latin": "Allelúia. ℣. Rogávi pro te, Petre, ut non defíciat fides tua : et tu aliquándo convérsus, confírma fratres tuos.",
+    "translation": "Alleluia. ℣. I have prayed for you, Peter, that your faith fail not: and you, being once converted, confirm your brethren.",
+    "source": "Graduale Romanum (GregoBase #8252, Solesmes 1961); assigned in Graduale Romanum 1974, pp. 548-550, sung at p. 549.",
+    "usages": [
+      {
+        "calendar": "modern",
+        "feastKey": "chair-peter",
+        "part": "alleluia",
+        "feastTitle": "The Chair of St. Peter, Apostle",
+        "rank": "Feast",
+        "dateMD": "2-22"
+      }
+    ],
+    "commentary": {
+      "text": "Rogavi pro te sings what Christ said to Peter at the Last Supper, in Luke 22:32, and adds the name \"Petre,\" which the Vulgate verse does not have. Peter answers that he is ready to go to prison and to death, and in verse 34 Christ tells him that he will deny him three times before the cock crows.",
+      "source": "Luke 22:32-34 (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
   "gb828": {
@@ -19327,6 +21188,22 @@ window.CHANT_INDEX = {
         "dateMD": "11-1"
       },
       {
+        "calendar": "1962",
+        "feastKey": "common-several-martyrs-3",
+        "part": "offertory",
+        "feastTitle": "Sts. Protus and Hyacinth, Martyrs",
+        "rank": "Simplex",
+        "dateMD": "9-11"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "common-several-martyrs-3",
+        "part": "offertory",
+        "feastTitle": "St. Januarius, Bishop, and Companions, Martyrs",
+        "rank": "Semiduplex",
+        "dateMD": "9-19"
+      },
+      {
         "calendar": "modern",
         "feastKey": "all-saints",
         "part": "offertory",
@@ -19405,6 +21282,14 @@ window.CHANT_INDEX = {
         "dateMD": "8-15"
       },
       {
+        "calendar": "1962",
+        "feastKey": "cecilia",
+        "part": "gradual",
+        "feastTitle": "St. Cecilia, Virgin and Martyr",
+        "rank": "Duplex",
+        "dateMD": "11-22"
+      },
+      {
         "calendar": "modern",
         "feastKey": "assumption",
         "part": "gradual",
@@ -19447,6 +21332,31 @@ window.CHANT_INDEX = {
     "commentary": {
       "text": "Ave Maria gratia plena opens with the angel's greeting in Luke 1:28, which ends at \"benedicta tu in mulieribus.\" The Offertory then adds \"et benedíctus fructus ventris tui,\" a phrase absent from that verse and the surrounding verses supplied in the evidence.",
       "source": "Luke 1:28 (Douay-Rheims; Latin from the Clementine Vulgate)"
+    }
+  },
+  "gb844": {
+    "id": "gb844",
+    "gregobaseId": "844",
+    "title": "Feci judicium",
+    "part": "communion",
+    "mode": "Communion · St. Agatha, Virgin and Martyr · Mode IV",
+    "gabc": "(c4) FE(g)ci(f) ju(e)dí(ghgh)ci(fg)um(g_[oh:h]e_[oh:h]) *(,) et(gef) ju(e[ll:1]d)stí(f)ti(f)am,(ef!hvGFghg') Dó(e)mi(egff)ne,(fe..) (:) non(h) ca(h)lu(h)mni(gf)én(gh)tur(h') mi(h)hi(g') su(f)pér(gh)bi :(g.) (;) ad(e) ó(gef)mni(dc)a(c) man(e)dá(gfg)ta(fgF'D) tu(f!gwhgh)a(h_g) (,) di(gef)ri(e[ll:1]d)gé(fgef)bar,(e[ll:1]d..) (:) o(dh)mnem(h) vi(ixhih)am(g) in(g)i(ghg)qui(f)tá(fgf)tis(f.) (,) ó(eef)di(dc)o(d!ewf) há(e)bu(egff)i.(fe..) (::)",
+    "latin": "Feci judícium et justítiam, Dómine, non calumniéntur mihi supérbi : ad ómnia mandáta tua dirigébar, omnem viam iniquitátis ódio hábui.",
+    "translation": "I have done judgment and justice, O Lord, let not the proud calumniate me: I was directed to all your commandments, I have hated every way of iniquity.",
+    "source": "Graduale Romanum (GregoBase #844, Solesmes 1961, p. [59]); assigned in Graduale Romanum 1974, pp. 545-546, sung at p. 529.",
+    "usages": [
+      {
+        "calendar": "modern",
+        "feastKey": "agatha",
+        "part": "communion",
+        "feastTitle": "St. Agatha, Virgin and Martyr",
+        "rank": "Memorial",
+        "dateMD": "2-5"
+      }
+    ],
+    "commentary": {
+      "text": "Feci judicium takes its words from three verses of Psalm 119, the long psalm about God's law. It joins verse 121, the end of verse 122 and verse 128, and leaves out the lines between them.",
+      "source": "Ps. 119:121-128 (Vulgate numbering Ps. 118:121-128) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
   "gb846": {
@@ -20092,6 +22002,14 @@ window.CHANT_INDEX = {
       },
       {
         "calendar": "1962",
+        "feastKey": "common-several-martyrs-2",
+        "part": "gradual",
+        "feastTitle": "Sts. Vincent and Anastasius, Martyrs",
+        "rank": "Semiduplex",
+        "dateMD": "1-22"
+      },
+      {
+        "calendar": "1962",
         "feastKey": "fabian-sebastian",
         "part": "gradual",
         "feastTitle": "Sts. Fabian and Sebastian, Martyrs",
@@ -20165,41 +22083,9 @@ window.CHANT_INDEX = {
         "calendar": "1962",
         "feastKey": "common-martyr-2",
         "part": "communion",
-        "feastTitle": "St. Timothy, Bishop and Martyr",
-        "rank": "Duplex",
-        "dateMD": "1-24"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-2",
-        "part": "communion",
-        "feastTitle": "St. Polycarp, Bishop and Martyr",
-        "rank": "Duplex",
-        "dateMD": "1-26"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-2",
-        "part": "communion",
-        "feastTitle": "St. Eusebius, Bishop and Martyr",
-        "rank": "Semiduplex",
-        "dateMD": "12-16"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-2",
-        "part": "communion",
-        "feastTitle": "St. Simeon, Bishop and Martyr",
+        "feastTitle": "St. Valentine, Priest and Martyr",
         "rank": "Simplex",
-        "dateMD": "2-18"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-martyr-2",
-        "part": "communion",
-        "feastTitle": "St. Blaise, Bishop and Martyr",
-        "rank": "Duplex",
-        "dateMD": "2-3"
+        "dateMD": "2-14"
       },
       {
         "calendar": "1962",
@@ -20302,30 +22188,6 @@ window.CHANT_INDEX = {
     "translation": "Alleluia. ℣. Let the just feast, and rejoice before God: and be delighted with gladness.",
     "source": "Graduale Romanum (GregoBase #896)",
     "usages": [
-      {
-        "calendar": "1962",
-        "feastKey": "common-several-martyrs",
-        "part": "alleluia",
-        "feastTitle": "Sts. Vincent and Anastasius, Martyrs",
-        "rank": "Semiduplex",
-        "dateMD": "1-22"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-several-martyrs",
-        "part": "alleluia",
-        "feastTitle": "Sts. Protus and Hyacinth, Martyrs",
-        "rank": "Simplex",
-        "dateMD": "9-11"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-several-martyrs",
-        "part": "alleluia",
-        "feastTitle": "St. Januarius, Bishop, and Companions, Martyrs",
-        "rank": "Semiduplex",
-        "dateMD": "9-19"
-      },
       {
         "calendar": "modern",
         "feastKey": "common-several-martyrs",
@@ -20528,7 +22390,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "John 21:24 identifies the beloved disciple as both witness and writer, the Vulgate reading \"qui testimonium perhibet de his, et scripsit hæc,\" who bears testimony of these things and wrote these things. The alleluia verse drops \"et scripsit hæc,\" keeping only the testimony.",
+      "text": "John 21:24 identifies the beloved disciple as both witness and writer, the Vulgate reading \"qui testimonium perhibet de his, et scripsit hæc,\" who bears testimony of these things and wrote these things. The alleluia verse drops \"et scripsit hæc,\" keeping only John's testimony.",
       "source": "John 21:24 (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
@@ -20625,6 +22487,31 @@ window.CHANT_INDEX = {
       "source": "Matt. 2:2 (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
     }
   },
+  "gb919": {
+    "id": "gb919",
+    "gregobaseId": "919",
+    "title": "Mirabilis Deus",
+    "part": "offertory",
+    "mode": "Offertory · Common of Several Martyrs · Mode VIII",
+    "gabc": "(c4) MI(d!ewf)rá(fg/h_g)bi(ghg___)lis(gh~) De(hjI'GhvGF)us(f.) *(;) in(fh) san(hj/kjkvJI'H)ctis(h.) su(hj!kvJH)is :(hjhhg.) (:) De(hj)us(jjj) Is(h!jjj)ra(gh)el,(ixfihhg.) (,) i(g)pse(h) da(iij_hjvIH'hg)bit(ghggf.0) (;) vir(h!iwji~)tú(jv.jjj/kl)tem,(jkjji.) (,) et(g) for(g/jjj)ti(j_i)tú(i!k'l)di(jvIH)nem(hjhhg.) (,) ple(h_g/jkj)bi(jjj_g) su(gjhhg)ae :(ghggf.0) (:) be(fg)ne(h)dí(hjvvH'Gh!iwji)ctus(j.) De(jkj'/ki'jvHG'gfg.)(,)(fgh!jjjg//hjggf!gw!hi)us,(hg..) (:) al(hg~)le(gjg/hggf//g.h!iwj/k_[hl:1]ijvIH'iwj_ihiH'G)lú(gh/jhi){ia}.(hg..) (::)",
+    "latin": "Mirábilis Deus in sanctis suis : Deus Israel, ipse dabit virtútem, et fortitúdinem plebi suae : benedíctus Deus, allelúia.",
+    "translation": "God is wonderful in his saints: the God of Israel himself will give power and strength to his people: blessed be God, alleluia.",
+    "source": "Graduale Romanum (GregoBase #919, Solesmes 1961, p. [24]); per Divinum Officium, Commune/C3.txt [Offertorium].",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "common-several-martyrs-2",
+        "part": "offertory",
+        "feastTitle": "Sts. Vincent and Anastasius, Martyrs",
+        "rank": "Semiduplex",
+        "dateMD": "1-22"
+      }
+    ],
+    "commentary": {
+      "text": "Mirabilis Deus sings the last verse of Psalm 68 word for word and adds an alleluia. The Mass borrows \"in his saints\" for the martyrs of the day, whose strength came from God.",
+      "source": "Ps. 68:36 (Vulgate numbering Ps. 67:36) (Douay-Rheims; Latin from the Clementine Vulgate)"
+    }
+  },
   "gb920": {
     "id": "gb920",
     "gregobaseId": "920",
@@ -20654,7 +22541,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Video caelos apertos draws from Acts 7:55, 58, and 59, omitting verse 56, where the crowd stops their ears and rushes at Stephen, and verse 57, where the stoning begins. The text therefore moves directly from Stephen's vision to his dying prayer, without the intervening violence. The chant also quietly replaces the Vulgate's \"Filium hominis\" with \"Jesum\", so where Acts 7:55 reads \"et Filium hominis stantem a dextris Dei\", the chant names him plainly.",
+      "text": "Video caelos apertos draws from two separate moments in Acts 7: Stephen's vision of the opened heavens in verse 55, and his dying prayer for his killers in verses 58 and 59, passing over verse 57, which names Saul among the bystanders. The closing words, \"quia nésciunt quid fáciunt,\" do not appear in any of those verses; that phrase is not present anywhere in the surrounding passage as the evidence records it.",
       "source": "Acts 7:55-56, 58-59 (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
@@ -20866,86 +22753,6 @@ window.CHANT_INDEX = {
     "source": "Graduale Romanum (GregoBase #938)",
     "usages": [
       {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "introit",
-        "feastTitle": "St. Teresa of Ávila, Virgin",
-        "rank": "Duplex",
-        "dateMD": "10-15"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "introit",
-        "feastTitle": "St. Gertrude, Virgin",
-        "rank": "Duplex",
-        "dateMD": "11-16"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "introit",
-        "feastTitle": "St. Scholastica, Virgin",
-        "rank": "Duplex",
-        "dateMD": "2-10"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "introit",
-        "feastTitle": "St. Catherine of Siena, Virgin",
-        "rank": "Duplex",
-        "dateMD": "4-30"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "introit",
-        "feastTitle": "St. Mary Magdalene de Pazzi, Virgin",
-        "rank": "Semiduplex",
-        "dateMD": "5-29"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "introit",
-        "feastTitle": "St. Angela Merici, Virgin",
-        "rank": "Duplex",
-        "dateMD": "6-1"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "introit",
-        "feastTitle": "St. Juliana Falconieri, Virgin",
-        "rank": "Duplex",
-        "dateMD": "6-19"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "introit",
-        "feastTitle": "St. Martha, Virgin",
-        "rank": "Duplex",
-        "dateMD": "7-29"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "introit",
-        "feastTitle": "St. Clare, Virgin",
-        "rank": "Duplex",
-        "dateMD": "8-12"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-virgin",
-        "part": "introit",
-        "feastTitle": "St. Rose of Lima, Virgin",
-        "rank": "Duplex",
-        "dateMD": "8-30"
-      },
-      {
         "calendar": "modern",
         "feastKey": "common-virgin",
         "part": "introit",
@@ -20984,14 +22791,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Lucy, Virgin and Martyr",
         "rank": "Memorial",
         "dateMD": "12-13"
-      },
-      {
-        "calendar": "modern",
-        "feastKey": "common-virgin",
-        "part": "introit",
-        "feastTitle": "St. Scholastica, Virgin",
-        "rank": "Optional Memorial",
-        "dateMD": "2-10"
       },
       {
         "calendar": "modern",
@@ -21068,11 +22867,11 @@ window.CHANT_INDEX = {
     "gregobaseId": "946",
     "title": "Justus ut palma",
     "part": "alleluia",
-    "mode": "Alleluia · Common of a Doctor · Mode I",
+    "mode": "Alleluia · St. Nicholas, Bishop · Mode I",
     "gabc": "(c4) AL(c)le(d!fdf)lú(ef!gvFEfg~){ia}.(g.) *(;) ij.(hvGFgvFEf_ghvGFgvFE'Cd.) (,) (dfE'DCddc.) (;) (ghF'EDde!f'g/ef/gddc.) (,) (e/gghF'ED//efefd.) (::) ℣. Ju(fhg___)stus(g_[oh:h]e//fgf/gddc.) (,) ut(cd) pal(ef'g~)ma(gv.e!g_4[uh:l]h) flo(fvED)ré(d.c!dw!evDCde)bit,(d.) (:) et(dede) sic(c)ut(e) ce(ixg_[uh:l]h/ig/h_e)(,)(fvEDfe/g_[oh:h]e//fvECe[ll:1]d/fd..)(;)(ixce!g_4[uh:l]h/!ig/!h_e)(,)(fvEDfe/g_[oh:h]e//fvECe[ll:1]d/fd..)(;)(gv.ef/g_[oh:h]e/f_dev.)(,)(gv.ef/g_[oh:h]e/f_dev.c!dwe'!fv)drus(e[ll:1]d..) (:) * mul(c)ti(d!fdf)pli(f)cá(ef!gvFE)bi(fg)tur.(g.) (,) (hvGFgvFEf_ghvGFgvFE'Cd.) (,) (dfE'DCddc.) (;) (ghF'EDde!f'g/ef/gddc.) (,) (e/gghF'ED//efefd.) (::)",
-    "latin": "Allelúia. ℣. Justus ut palma florébit : et sicut cedrus, quae in Líbano est, multiplicábitur.",
-    "translation": "Alleluia. ℣. The just shall flourish like the palm tree: and shall grow up like the cedar that is in Lebanon.",
-    "source": "Graduale Romanum (GregoBase #946)",
+    "latin": "Allelúia. ℣. Justus ut palma florébit, et sicut cedrus multiplicábitur.",
+    "translation": "Alleluia. ℣. The just shall flourish like the palm tree, and shall grow up like the cedar.",
+    "source": "Graduale Romanum (GregoBase #946); assigned in Graduale Romanum 1974, p. 627, sung at p. 516.",
     "usages": [
       {
         "calendar": "1962",
@@ -21113,14 +22912,6 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Cyril of Alexandria, Bishop, Confessor and Doctor of the Church",
         "rank": "Duplex",
         "dateMD": "2-9"
-      },
-      {
-        "calendar": "1962",
-        "feastKey": "common-confessor-doctor",
-        "part": "alleluia",
-        "feastTitle": "St. Gregory the Great, Pope, Confessor and Doctor of the Church",
-        "rank": "Duplex",
-        "dateMD": "3-12"
       },
       {
         "calendar": "1962",
@@ -21185,6 +22976,14 @@ window.CHANT_INDEX = {
         "feastTitle": "St. Ephraem, Confessor and Doctor of the Church",
         "rank": "Duplex",
         "dateMD": "6-18"
+      },
+      {
+        "calendar": "1962",
+        "feastKey": "nicholas",
+        "part": "alleluia",
+        "feastTitle": "St. Nicholas, Bishop and Confessor",
+        "rank": "Duplex",
+        "dateMD": "12-6"
       },
       {
         "calendar": "modern",
@@ -21289,11 +23088,19 @@ window.CHANT_INDEX = {
         "feastTitle": "St. John Chrysostom, Bishop and Doctor of the Church",
         "rank": "Optional Memorial",
         "dateMD": "9-13"
+      },
+      {
+        "calendar": "modern",
+        "feastKey": "nicholas",
+        "part": "alleluia",
+        "feastTitle": "St. Nicholas, Bishop",
+        "rank": "Optional Memorial",
+        "dateMD": "12-6"
       }
     ],
     "commentary": {
-      "text": "Psalm 92 compares the just person to a flourishing palm and a cedar growing in Lebanon. The Common of a Doctor Alleluia gives those two living images to the Church's teacher.",
-      "source": "Ps. 92:13 (Vulgate numbering Ps. 91:13) (Douay-Rheims; Latin from the Clementine Vulgate); Chant of the Day (this project's own chant entry)"
+      "text": "Justus ut palma sings one verse of Psalm 92 and trims it by a word: the psalm says \"the cedar of Lebanon,\" and the Alleluia sings only \"the cedar.\" The next verse explains the picture. These trees flourish because they are planted in the house of the Lord.",
+      "source": "Ps. 92:13-14 (Vulgate numbering Ps. 91:13-14) (Douay-Rheims; Latin from the Clementine Vulgate)"
     }
   },
   "gb947": {
@@ -21387,7 +23194,7 @@ window.CHANT_INDEX = {
       }
     ],
     "commentary": {
-      "text": "Pascha nostrum immolatus est names Christ as the Passover sacrifice and calls the Church to keep the feast with sincerity and truth. The Easter Day Epistle begins by telling the Corinthians to put away the old leaven before giving those words their paschal meaning.",
+      "text": "Pascha nostrum immolatus est comes from the same passage as the day's Epistle, 1 Corinthians 5:7-8. St. Paul calls Christ our Passover, who has been sacrificed, and tells the Church to keep the feast with sincerity and truth. The Passover lamb was sacrificed and then eaten, so the words fit the moment when the faithful come to receive the Lamb of God in Communion.",
       "source": "1 Cor. 5:7-8 (Douay-Rheims; Latin from the Clementine Vulgate); Divinum Officium, Pasc0-0.txt [Officium heading]; Divinum Officium, Pasc0-0 (Missale Romanum formulary)"
     }
   },
@@ -21814,6 +23621,31 @@ window.CHANT_INDEX = {
     "commentary": {
       "text": "De profundis clamavi draws its words from the opening two verses of Psalm 130, one of the six penitential psalms, but reshapes them. The psalm's second verse reads in full, \"Lord, hear my voice. Let thy ears be attentive to the voice of my supplication.\" This Offertory keeps only the first half and changes \"vocem meam\" to \"orationem meam,\" so \"hear my voice\" becomes \"hear my prayer.\" The change suits the Offertory, when the gifts are placed on the altar and, at a High Mass, incensed with the words of Psalm 141, \"let my prayer be directed as incense in thy sight.\"",
       "source": "Ps. 130:1-2 (Vulgate numbering Ps. 129:1-2) (Douay-Rheims; Latin from the Clementine Vulgate)"
+    }
+  },
+  "gb988": {
+    "id": "gb988",
+    "gregobaseId": "988",
+    "title": "Beatus vir sanctus Martinus",
+    "part": "alleluia",
+    "mode": "Alleluia · St. Martin of Tours, Bishop and Confessor · Mode V",
+    "gabc": "(c4) AL(c)le(efg)lú(h_g/h!iw!jvIH'hg~){ia}.(g.) *(;) ij.(ce!fg/h_g/h!iw!jvIHG.jvvvIHG'ivHG.) (,) (jvvvIHG'ivHG.eg'FED'evDC.) (,) (cd!ef!gvvFD'e[ll:1]ddc.) (::) ℣. Be(c)á(efg)tus(h_g/h!iw!jvIH'hg~) vir(g.) (,) san(ghF'Efgf)ctus(g) Mar(g.h!iw!jvIHG)tí(hfg)nus,(g.) (;) ur(gvF~D~)bis(e) Tu(f)ró(e[ll:1]d)nis,(cde) (,) re(fe)qui(ded)é(cdc___)vit :(c.) (:) quem(ghGF'g) sus(g)ce(h!iwj)pé(ji)runt(hg) An(ef/gff)ge(dc)li(c.) (,) at(c)que(d) Arch(e)án(e[ll:1]d/efe)ge(cdc___)li,(c.) (;) Thro(c)ni,(d) Do(e)mi(f)na(g)ti(hih)ó(gef)nes(g.) *(,) et(g.h!iw!jvIHG) Vir(hih)tú(g.)tes.(g.) (;) (ce!fg/h_g/h!iw!jvIHG.jvvvIHG'ivHG.) (,) (jvvvIHG'ivHG.eg'FED'evDC.) (,) (cd!ef!gvvFD'e[ll:1]ddc.) (::)",
+    "latin": "Allelúia. ℣. Beátus vir, sanctus Martínus, urbis Turónis, requiévit : quem suscepérunt Angeli atque Archángeli, Throni, Dominatiónes et Virtútes.",
+    "translation": "Alleluia. ℣. The blessed man, holy Martin of the city of Tours, has gone to his rest: Angels and Archangels, Thrones, Dominations and Virtues have received him.",
+    "source": "Graduale Romanum (GregoBase #988, Solesmes 1961, p. 652); per Divinum Officium, Sancti/11-11.txt [Graduale].",
+    "usages": [
+      {
+        "calendar": "1962",
+        "feastKey": "martin-of-tours",
+        "part": "alleluia",
+        "feastTitle": "St. Martin of Tours, Bishop and Confessor",
+        "rank": "Duplex",
+        "dateMD": "11-11"
+      }
+    ],
+    "commentary": {
+      "text": "Beatus vir sanctus Martinus is not from the Bible. It announces St. Martin's death and names five of the choirs of angels who welcome him. The Missal's text also calls him bishop, \"Episcopus,\" a word the melody in the Graduale leaves out.",
+      "source": "Divinum Officium, Sancti/11-11 (Missale Romanum); Graduale Romanum 1961, p. 652."
     }
   },
   "gb989": {
